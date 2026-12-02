@@ -1,7 +1,7 @@
 // Run with: node --test tests/
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { handleNotion } from '../server/notion.js';
+import { handleNotion, databaseIdFrom } from '../server/notion.js';
 import { fakeNotion } from './fake-notion.mjs';
 
 const env = { NOTION_TOKEN: 'secret', NOTION_DATABASE_ID: 'https://www.notion.so/Study-plan-0123456789abcdef0123456789abcdef?v=1', NOTION_ACCESS_CODE: 'code' };
@@ -75,4 +75,39 @@ test('retries when Notion rate-limits', async () => {
   };
   const res = await handleNotion(post({ action: 'sync', changes: [] }), env, flaky);
   assert.equal(res.status, 200);
+});
+
+test('finds the database inside the page given as NOTION_DATABASE_ID', async () => {
+  const f = fakeNotion({ dbId: 'ffffffffffffffffffffffffffffffff', parentPage: 'aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa', others: [{ id: 'eeee', title: [{ plain_text: 'Other' }], parent: { page_id: 'bbbb' } }] });
+  const res = await handleNotion(post({ action: 'setup', items: items(2) }), { ...env, NOTION_DATABASE_ID: 'https://www.notion.so/My-page-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa' }, f.fetchImpl);
+  assert.equal(res.status, 200);
+  assert.equal(f.pages.length, 2);
+});
+
+test('uses the only shared database when the ID is wrong', async () => {
+  const f = fakeNotion({ dbId: 'ffffffffffffffffffffffffffffffff' });
+  const res = await handleNotion(post({ action: 'sync', changes: [] }), env, f.fetchImpl);
+  assert.equal(res.status, 200);
+});
+
+test('explains when no database is shared with the integration', async () => {
+  const f = fakeNotion({ shared: false });
+  const res = await handleNotion(post({ action: 'sync', changes: [] }), env, f.fetchImpl);
+  assert.equal(res.status, 502);
+  assert.match((await res.json()).error, /cannot see any database.*Connections/);
+});
+
+test('lists the shared databases when the ID matches none of several', async () => {
+  const f = fakeNotion({ dbId: 'ffffffffffffffffffffffffffffffff', others: [{ id: 'eeee', title: [{ plain_text: 'Reading list' }], parent: {} }] });
+  const res = await handleNotion(post({ action: 'sync', changes: [] }), env, f.fetchImpl);
+  assert.match((await res.json()).error, /Study plan, Reading list/);
+});
+
+test('reads the database ID from the forms Notion gives', () => {
+  const id = '0123456789abcdef0123456789abcdef';
+  assert.equal(databaseIdFrom(id), id);
+  assert.equal(databaseIdFrom('01234567-89ab-cdef-0123-456789abcdef'), id);
+  assert.equal(databaseIdFrom(`https://www.notion.so/zuhair/${id}?v=fedcba9876543210fedcba9876543210&pvs=4`), id);
+  assert.equal(databaseIdFrom(`https://www.notion.so/Untitled-${id}`), id);
+  assert.equal(databaseIdFrom(`https://www.notion.so/Table-${id}/`), id);
 });

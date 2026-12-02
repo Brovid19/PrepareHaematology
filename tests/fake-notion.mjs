@@ -1,6 +1,6 @@
 // In-memory stand-in for the parts of the Notion API that server/notion.js uses.
-export function fakeNotion({ titleName = 'Name', columns = {} } = {}) {
-  const db = { properties: { [titleName]: { type: 'title' }, ...columns } };
+export function fakeNotion({ titleName = 'Name', columns = {}, dbId = '0123456789abcdef0123456789abcdef', shared = true, parentPage = null, others = [] } = {}) {
+  const db = { id: dbId, title: [{ plain_text: 'Study plan' }], parent: parentPage ? { type: 'page_id', page_id: parentPage } : { type: 'workspace' }, properties: { [titleName]: { type: 'title' }, ...columns } };
   const pages = [];
   let n = 0, clock = Date.parse('2026-12-02T10:00:00Z');
   const calls = [];
@@ -21,6 +21,9 @@ export function fakeNotion({ titleName = 'Name', columns = {} } = {}) {
     const body = init.body ? JSON.parse(init.body) : null;
     calls.push({ method: init.method, path, body });
     const ok = data => new Response(JSON.stringify(data), { status: 200 });
+    const notFound = () => new Response(JSON.stringify({ message: 'Could not find database' }), { status: 404 });
+    if (path.startsWith('/databases/') && (!shared || path.split('/')[2] !== dbId)) return notFound();
+    if (init.method === 'POST' && path === '/search') return ok({ results: [...(shared ? [db] : []), ...others] });
     if (init.method === 'GET' && path.startsWith('/databases/')) return ok(db);
     if (init.method === 'PATCH' && path.startsWith('/databases/')) {
       for (const [k, v] of Object.entries(body.properties)) db.properties[k] = { type: Object.keys(v)[0] };
