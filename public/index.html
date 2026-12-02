@@ -1053,10 +1053,10 @@
         <!-- Study days -->
         <div class="card">
           <h4 style="margin-bottom:4px;">Study days</h4>
-          <p style="color:var(--text-muted); font-size:var(--fs-sm); margin-bottom:12px;">My day and My week skip your on-call day and share that week's reading across your other study days. On an on-call weekend or a day you can't study, use "I can't study today" on My day.</p>
-          <label class="form-label" for="setting-oncall-day">Weekly on-call day</label>
+          <p style="color:var(--text-muted); font-size:var(--fs-sm); margin-bottom:12px;">My day and My week already skip the on-call days on your rota (shown week by week in the study plan) and share that week's reading across your other study days. If your rota changes, set an extra weekly on-call day here, or use "I can't study today" on My day.</p>
+          <label class="form-label" for="setting-oncall-day">Extra weekly on-call day</label>
           <select class="form-input" id="setting-oncall-day" style="max-width:220px;" onchange="setOnCallDay(this.value)">
-            <option value="">Varies or none</option><option value="1">Monday</option><option value="2">Tuesday</option><option value="3">Wednesday</option><option value="4">Thursday</option><option value="5">Friday</option>
+            <option value="">None (use my rota)</option><option value="1">Monday</option><option value="2">Tuesday</option><option value="3">Wednesday</option><option value="4">Thursday</option><option value="5">Friday</option>
           </select>
         </div>
 
@@ -1748,7 +1748,7 @@
         <input type="checkbox" id="pi-${esc(it.id)}" ${done ? 'checked' : ''} onchange="togglePlanItem('${esc(it.id)}', this.checked)" aria-label="Read: ${esc(it.title)}">
         <span class="sp-body">
           <label class="sp-title" for="pi-${esc(it.id)}">${esc(it.title)}</label>
-          <small>${esc(PLAN_SOURCE_LABEL[it.source] || it.source)}${esc(kind)} · ${esc(planMinutes(it.minutes))}</small>
+          <small>${esc(PLAN_SOURCE_LABEL[it.source] || it.source)}${esc(kind)} · ${esc(planMinutes(it.minutes))}${it.movedFrom != null ? ` · moved from week ${esc(String(it.movedFrom))} (on call)` : ''}</small>
           <span class="sp-actions">
             <a href="${esc(it.url)}" target="_blank" rel="noopener">Open guideline</a>
             ${paper ? `<button class="link-btn" onclick="openPaper('${esc(paper.id)}')">Topic pages in the app</button>` : ''}
@@ -1788,6 +1788,9 @@
       const dow = planDateOf(iso).getDay();
       if (dow === 0) return 'sunday';
       if (planOffDays.has(iso)) return 'off';
+      // On call: the dates on your rota (per week in the plan), plus any extra weekly day set in Settings.
+      const wk = SCHEDULE.weeks[weekIndexFor(iso)];
+      if (wk && (wk.onCall || []).includes(iso)) return 'oncall';
       if (dow === 6) return 'saturday';
       if (dow === getOnCallDay()) return 'oncall';
       return 'study';
@@ -1977,6 +1980,7 @@
               ${c.total ? `<ul class="sp-items">${w.items.map(planItemHtml).join('')}</ul>` : ''}
               ${w.note ? `<p class="sp-sat">${esc(w.note)}</p>` : ''}
               ${w.saturday ? `<p class="sp-sat">Saturday: ${esc(w.saturday)}</p>` : ''}
+              ${(w.onCall || []).length ? `<p class="sp-sat">On call${w.onCallProjected ? ' (projected)' : ''}: ${w.onCall.map(d => esc(planDateOf(d).toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short' }))).join(', ')}</p>` : ''}
             </div>
           </details>`;
         }).join('')}`;
