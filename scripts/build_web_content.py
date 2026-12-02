@@ -38,7 +38,7 @@ SCHEDULE = CONTENT / "schedule.json"
 # Study-plan links may only point at these sources (BSH, UKHCDO, RCOG Green-top, and the journal
 # copies UKHCDO links to).
 SCHEDULE_HOSTS = ("b-s-h.org.uk", "www.ukhcdo.org", "www.rcog.org.uk", "onlinelibrary.wiley.com")
-SCHEDULE_SOURCES = {"BSH", "UKHCDO", "UKHCDO/BSH", "RCOG"}
+SCHEDULE_SOURCES = {"BSH", "UKHCDO", "UKHCDO/BSH", "RCOG", "Textbook"}
 SCHEDULE_KINDS = {"setup", "learn", "leave", "consolidate", "buffer", "mock", "revise", "taper"}
 
 PRACTICE_DOMAINS = {"Haemato-Oncology", "Haemostasis & Thrombosis", "Transfusion Medicine", "General Haematology"}
@@ -247,7 +247,11 @@ def validate_schedule(schedule, guidelines):
                 errors.append(f"{tag}: {it.get('id')}: unknown source {it.get('source')!r}")
             url = it.get("url", "")
             host = url.split("/")[2] if url.startswith("https://") else ""
-            if host not in SCHEDULE_HOSTS:
+            if it.get("source") == "Textbook":
+                # A topic with no approved guideline: a checklist item read from a textbook, with no link.
+                if it.get("type") != "textbook" or url or it.get("paperId"):
+                    errors.append(f"{tag}: {it.get('id')}: a Textbook item has type 'textbook' and no url or paperId")
+            elif host not in SCHEDULE_HOSTS:
                 errors.append(f"{tag}: {it.get('id')}: link must be https on an approved site, got {url!r}")
             if not isinstance(it.get("minutes"), int) or it["minutes"] <= 0:
                 errors.append(f"{tag}: {it.get('id')}: minutes must be a positive whole number")
