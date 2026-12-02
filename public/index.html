@@ -1093,10 +1093,25 @@
           </div>
         </div>
 
+        <!-- Notion sync -->
+        <div class="card">
+          <h4 style="color:var(--text-strong); margin-bottom:12px;">Notion sync</h4>
+          <p style="color:var(--text-muted); font-size:0.85rem; margin-bottom:12px; line-height:1.5;">Keeps your study plan ticks in step with a Notion database, both ways. Ticks made offline are sent when you are back online. If the same item changes in both places, the later change wins. Notion only checks edit times to the minute, so two changes in the same minute may resolve either way.</p>
+          <div class="form-group">
+            <label class="form-label" for="notion-code">Access code</label>
+            <input type="password" id="notion-code" class="form-input" autocomplete="off" />
+          </div>
+          <div style="display:flex; gap:10px; flex-wrap:wrap; margin-bottom:12px;">
+            <button class="btn btn-primary" onclick="connectNotion()">Connect and sync now</button>
+            <button class="btn btn-secondary" id="notion-off-btn" style="display:none;" onclick="disconnectNotion()">Turn off on this device</button>
+          </div>
+          <div id="notion-status" role="status" aria-live="polite" style="font-size:0.8rem; color:var(--text-muted);"></div>
+        </div>
+
         <!-- Maintenance Card -->
         <div class="card">
           <h4 style="color:var(--text-strong); margin-bottom:12px;">Your Data &amp; Progress</h4>
-          <p style="color:var(--text-muted); font-size:0.85rem; margin-bottom:12px; line-height:1.5;">Progress is stored only on this device (no account). Back it up to a file to keep it safe or move it to another device.</p>
+          <p style="color:var(--text-muted); font-size:0.85rem; margin-bottom:12px; line-height:1.5;">Progress is stored only on this device (no account), apart from study plan ticks if you turn on Notion sync above. Back it up to a file to keep it safe or move it to another device.</p>
           <div style="display:flex; gap:10px; flex-wrap:wrap; margin-bottom:12px;">
             <button class="btn btn-primary" onclick="exportProgress()">Back up progress</button>
             <label class="btn btn-secondary" style="cursor:pointer;">
@@ -1740,6 +1755,7 @@
       } catch (e) {}
       if (document.getElementById('tab-plan').classList.contains('active')) renderStudyPlan(true);
       renderMyPlan();
+      notionQueue(id, checked);
     }
     function planItemHtml(it) {
       const done = planDone.has(it.id);
@@ -1770,6 +1786,158 @@
     const DAY_NAMES = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
 
     function isoDay(t) { const d = new Date(t); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; }
+
+    // ================= Notion sync (two-way) =================
+    // Ticks are sent to the site's /api/notion endpoint, which keeps one Notion row per plan item
+    // (server/notion.js). Ticks made while offline wait in a queue and are sent when the app is
+    // back online. On each sync the app takes up ticks made in Notion. If the same item changed in
+    // both places, the later change wins.
+    const NOTION_CODE_KEY = 'prepare_haem_notionCode';
+    const NOTION_PENDING_KEY = 'prepare_haem_notionPending';
+    const NOTION_LAST_KEY = 'prepare_haem_notionLastSync';
+    let notionPending = readJson(NOTION_PENDING_KEY, {}) || {};
+    let notionBusy = false, notionAgain = false, notionTimer = null, notionLastError = '';
+
+    function notionCode() { try { return localStorage.getItem(NOTION_CODE_KEY) || ''; } catch (e) { return ''; } }
+    function notionOn() { return !!notionCode() && !!SCHEDULE; }
+    function notionItems() {
+      if (!SCHEDULE) return [];
+      return SCHEDULE.weeks.flatMap(w => w.items.map(it => ({
+        id: it.id, title: it.title, week: w.week, weekOf: w.start, minutes: it.minutes,
+        source: PLAN_SOURCE_LABEL[it.source] || it.source, type: it.type, url: it.url || '',
+        done: planDone.has(it.id), doneOn: planDoneOn[it.id] || null
+      })));
+    }
+    function notionQueue(id, done) {
+      notionPending[id] = { done, at: Date.now(), doneOn: done ? (planDoneOn[id] || isoDay(Date.now())) : null };
+      writeJson(NOTION_PENDING_KEY, notionPending);
+      if (!notionOn()) return;
+      clearTimeout(notionTimer);
+      notionTimer = setTimeout(() => notionSync(), 1500);
+    }
+    async function notionPost(body) {
+      const res = await fetch('/api/notion', { method: 'POST', headers: { 'content-type': 'application/json', 'x-access-code': notionCode() }, body: JSON.stringify(body) });
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok) { const e = new Error(data.error || `Sync failed (${res.status}).`); e.status = res.status; throw e; }
+      return data;
+    }
+    // Takes up Notion's state for every item with no tick still waiting to be sent.
+    function notionApplyRows(rows) {
+      let changed = false;
+      for (const r of rows || []) {
+        if (notionPending[r.id]) continue;
+        if (r.done && !planDone.has(r.id)) {
+          planDone.add(r.id); planDoneOn[r.id] = r.doneOn || (r.edited ? isoDay(Date.parse(r.edited)) : isoDay(Date.now())); changed = true;
+        } else if (!r.done && planDone.has(r.id)) {
+          planDone.delete(r.id); delete planDoneOn[r.id]; changed = true;
+        }
+      }
+      if (!changed) return;
+      try {
+        localStorage.setItem(PLAN_DONE_KEY, JSON.stringify([...planDone]));
+        localStorage.setItem(PLAN_DONE_ON_KEY, JSON.stringify(planDoneOn));
+      } catch (e) {}
+      const plan = document.getElementById('tab-plan');
+      if (plan && plan.classList.contains('active')) renderStudyPlan(true);
+      renderMyPlan();
+    }
+    async function notionSync({ quiet = true } = {}) {
+      if (!notionOn()) return false;
+      if (!navigator.onLine) { renderNotionStatus(); return false; }
+      if (notionBusy) { notionAgain = true; return false; }
+      notionBusy = true; notionLastError = '';
+      renderNotionStatus('Syncing with Notion…');
+      try {
+        let rows = null;
+        // 1. Send waiting ticks, 50 at a time.
+        for (;;) {
+          const batch = Object.entries(notionPending).slice(0, 50).map(([id, p]) => ({ id, done: p.done, at: p.at, doneOn: p.doneOn }));
+          const data = await notionPost({ action: 'sync', changes: batch });
+          rows = data.rows;
+          // Clear only ticks that were not changed again while the request was out.
+          const missing = [];
+          batch.forEach(c => {
+            const r = (data.results || []).find(x => x.id === c.id);
+            if (r && r.status === 'missing') { missing.push(c.id); return; }
+            if (notionPending[c.id] && notionPending[c.id].at === c.at) delete notionPending[c.id];
+          });
+          writeJson(NOTION_PENDING_KEY, notionPending);
+          // 2. Items with no Notion row yet (first sync, or new plan items): create them.
+          const have = new Set((rows || []).map(r => r.id));
+          const toCreate = notionItems().filter(it => !have.has(it.id));
+          for (let i = 0; i < toCreate.length; i += 25) {
+            const made = await notionPost({ action: 'setup', items: toCreate.slice(i, i + 25) });
+            rows = made.rows;
+          }
+          if (toCreate.length) {
+            // New rows were created with this device's ticks, so those are already in Notion.
+            const created = new Set(toCreate.map(it => it.id));
+            Object.keys(notionPending).forEach(id => { if (created.has(id)) delete notionPending[id]; });
+            writeJson(NOTION_PENDING_KEY, notionPending);
+          }
+          // Ticks for items that are not in the plan any more cannot be sent.
+          missing.forEach(id => { if (!toCreate.some(it => it.id === id) && !SCHEDULE.weeks.some(w => w.items.some(it => it.id === id))) delete notionPending[id]; });
+          writeJson(NOTION_PENDING_KEY, notionPending);
+          if (!batch.length || !Object.keys(notionPending).length || batch.every(c => missing.includes(c.id))) break;
+        }
+        // 3. Take up ticks made in Notion.
+        notionApplyRows(rows);
+        try { localStorage.setItem(NOTION_LAST_KEY, String(Date.now())); } catch (e) {}
+        if (!quiet) toast('Synced with Notion');
+        return true;
+      } catch (e) {
+        notionLastError = e.message || 'Could not sync with Notion.';
+        if (!quiet) toast(notionLastError);
+        return false;
+      } finally {
+        notionBusy = false;
+        renderNotionStatus();
+        if (notionAgain) { notionAgain = false; setTimeout(() => notionSync(), 500); }
+      }
+    }
+    async function connectNotion() {
+      const input = document.getElementById('notion-code');
+      const code = input ? input.value.trim() : '';
+      if (!code) { toast('Type the access code first.'); return; }
+      try { localStorage.setItem(NOTION_CODE_KEY, code); } catch (e) {}
+      // First link: send every tick already on this device, so nothing done here is lost.
+      planDone.forEach(id => { if (!notionPending[id]) notionPending[id] = { done: true, at: Date.now(), doneOn: planDoneOn[id] || null }; });
+      writeJson(NOTION_PENDING_KEY, notionPending);
+      const ok = await notionSync({ quiet: false });
+      if (!ok && notionLastError && /access code/i.test(notionLastError)) { try { localStorage.removeItem(NOTION_CODE_KEY); } catch (e) {} renderNotionStatus(); }
+    }
+    function disconnectNotion() {
+      try { localStorage.removeItem(NOTION_CODE_KEY); localStorage.removeItem(NOTION_LAST_KEY); } catch (e) {}
+      notionPending = {}; writeJson(NOTION_PENDING_KEY, notionPending);
+      notionLastError = '';
+      const input = document.getElementById('notion-code'); if (input) input.value = '';
+      renderNotionStatus();
+      toast('Notion sync turned off on this device');
+    }
+    function renderNotionStatus(busyText) {
+      const el = document.getElementById('notion-status');
+      const off = document.getElementById('notion-off-btn');
+      if (off) off.style.display = notionCode() ? '' : 'none';
+      if (!el) return;
+      const waiting = Object.keys(notionPending).length;
+      let msg;
+      if (busyText) msg = busyText;
+      else if (!notionCode()) msg = 'Not connected on this device.';
+      else if (notionLastError) msg = notionLastError;
+      else {
+        const last = parseInt((() => { try { return localStorage.getItem(NOTION_LAST_KEY); } catch (e) { return ''; } })(), 10);
+        msg = last ? `Connected. Last synced ${new Date(last).toLocaleString('en-GB', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' })}.` : 'Connected.';
+        if (!navigator.onLine) msg += ' Offline: ticks will be sent when you are back online.';
+      }
+      if (waiting && notionCode() && !busyText) msg += ` ${waiting} tick${waiting === 1 ? '' : 's'} waiting to send.`;
+      el.textContent = msg;
+    }
+    window.addEventListener('online', () => notionSync());
+    document.addEventListener('visibilitychange', () => {
+      if (document.visibilityState !== 'visible') return;
+      const last = parseInt((() => { try { return localStorage.getItem(NOTION_LAST_KEY); } catch (e) { return ''; } })(), 10) || 0;
+      if (Date.now() - last > 60 * 1000) notionSync();
+    });
     function addDays(iso, n) { const d = planDateOf(iso); d.setDate(d.getDate() + n); return isoDay(d.getTime()); }
     function getOnCallDay() { const v = parseInt(localStorage.getItem('prepare_haem_onCallDay'), 10); return v >= 1 && v <= 5 ? v : null; }
     function setOnCallDay(v) { saveAppSetting('onCallDay', v || ''); renderMyPlan(); toast(v ? `On-call day set to ${planDateOf('2027-01-0' + (3 + Number(v))).toLocaleDateString('en-GB', { weekday: 'long' })}` : 'On-call day cleared'); }
@@ -4261,6 +4429,10 @@
         const openDraft = sessionStorage.getItem('prepare_haem_openDraft');
         if (openDraft) { sessionStorage.removeItem('prepare_haem_openDraft'); openPaper('draft_' + openDraft); toast('Draft saved on this device'); }
       } catch (e) {}
+
+      try { const nc = document.getElementById('notion-code'); if (nc) nc.value = localStorage.getItem(NOTION_CODE_KEY) || ''; } catch (e) {}
+      renderNotionStatus();
+      setTimeout(() => notionSync(), 1500);
 
       initPwa();
     });

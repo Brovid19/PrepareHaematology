@@ -19,3 +19,12 @@ jobs:
       # Fails if content/*.json has integrity problems (unknown sources, bad answer
       # indexes, mixed domain names) or if public/content.js / sw.js BUILD_ID are stale.
       - run: python3 scripts/build_web_content.py --check
+
+  server-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: node --test tests/*.test.mjs
