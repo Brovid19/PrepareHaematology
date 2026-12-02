@@ -39,7 +39,7 @@ SCHEDULE = CONTENT / "schedule.json"
 # copies UKHCDO links to).
 SCHEDULE_HOSTS = ("b-s-h.org.uk", "www.ukhcdo.org", "www.rcog.org.uk", "onlinelibrary.wiley.com")
 SCHEDULE_SOURCES = {"BSH", "UKHCDO", "UKHCDO/BSH", "RCOG"}
-SCHEDULE_KINDS = {"setup", "learn", "holiday", "consolidate", "buffer", "mock", "revise", "taper"}
+SCHEDULE_KINDS = {"setup", "learn", "leave", "consolidate", "buffer", "mock", "revise", "taper"}
 
 PRACTICE_DOMAINS = {"Haemato-Oncology", "Haemostasis & Thrombosis", "Transfusion Medicine", "General Haematology"}
 GUIDELINE_CATEGORIES = {"Malignant Haematology", "Haemostasis & Thrombosis", "Transfusion Medicine", "General Haematology"}
@@ -253,6 +253,9 @@ def validate_schedule(schedule, guidelines):
                 errors.append(f"{tag}: {it.get('id')}: minutes must be a positive whole number")
             if it.get("paperId") and it["paperId"] not in ids:
                 errors.append(f"{tag}: {it.get('id')}: paperId {it['paperId']!r} is not a paper in content/papers")
+    for l in schedule.get("leave", []):
+        if not (re.match(r"^\d{4}-\d{2}-\d{2}$", l.get("from", "")) and re.match(r"^\d{4}-\d{2}-\d{2}$", l.get("to", ""))) or l["from"] > l["to"]:
+            errors.append(f"schedule leave {l!r}: needs from <= to, both YYYY-MM-DD")
     if errors:
         raise SystemExit("Schedule validation FAILED:\n  " + "\n  ".join(errors))
 
