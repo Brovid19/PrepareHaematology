@@ -661,6 +661,29 @@
     .plan-tasks .task-text small { display: block; color: var(--text-muted); font-size: var(--fs-xs); }
     .plan-tasks .btn { min-height: 38px; padding: 0 12px; }
     .plan-date-row { display: flex; gap: 8px; align-items: flex-end; flex-wrap: wrap; margin-top: 8px; }
+    /* Study plan (content/schedule.json) */
+    .sp-meta { color: var(--text-muted); font-size: var(--fs-sm); margin-top: 4px; }
+    .sp-bar { height: 8px; border-radius: 999px; background: var(--card-border); overflow: hidden; margin: 10px 0 4px; }
+    .sp-bar > span { display: block; height: 100%; background: var(--success); }
+    .sp-items { list-style: none; margin-top: 10px; display: flex; flex-direction: column; gap: 6px; }
+    .sp-items li { display: flex; align-items: flex-start; gap: 10px; padding: 8px 10px; border: 1px solid var(--card-border); border-radius: 10px; background: var(--surface); }
+    .sp-items li.done { opacity: 0.7; }
+    .sp-items li.done .sp-title { text-decoration: line-through; }
+    .sp-items input[type=checkbox] { flex: none; width: 22px; height: 22px; margin-top: 2px; accent-color: var(--success); cursor: pointer; }
+    .sp-items .sp-body { flex: 1; min-width: 0; }
+    .sp-items .sp-title { color: var(--text-strong); font-weight: 600; overflow-wrap: anywhere; }
+    .sp-items small { display: block; color: var(--text-muted); font-size: var(--fs-xs); }
+    .sp-items .sp-actions { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 2px; font-size: var(--fs-sm); }
+    .sp-week { border: 1px solid var(--card-border); border-radius: var(--radius); background: var(--card-bg); margin-bottom: 10px; }
+    .sp-week > summary { cursor: pointer; padding: 12px 14px; display: flex; gap: 10px; align-items: baseline; flex-wrap: wrap; list-style: none; }
+    .sp-week > summary::-webkit-details-marker { display: none; }
+    .sp-week > summary .sp-wk { font-weight: 750; color: var(--text-strong); font-variant-numeric: tabular-nums; min-width: 4.5em; }
+    .sp-week > summary .sp-topic { flex: 1 1 14em; min-width: 0; }
+    .sp-week > summary .sp-count { color: var(--text-muted); font-size: var(--fs-xs); white-space: nowrap; }
+    .sp-week.current { border-color: var(--primary); box-shadow: 0 0 0 1px var(--primary); }
+    .sp-week.past:not(.current) > summary { color: var(--text-muted); }
+    .sp-week .sp-inner { padding: 0 14px 14px; }
+    .sp-week .sp-sat { margin-top: 8px; font-size: var(--fs-sm); color: var(--text-muted); }
     .topic-row { padding: 14px 0; border-bottom: 1px solid var(--card-border); }
     .topic-row:last-of-type { border-bottom: none; }
     .topic-row .head { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
@@ -771,6 +794,8 @@
         <div class="stat-card"><div class="stat-value" id="dash-retention-rate">—</div><div class="stat-label">Recall rate, last 50 reviews</div></div>
       </div>
 
+      <section class="card" id="plan-week" aria-labelledby="plan-week-title" hidden></section>
+
       <section class="card" id="exam-plan" aria-labelledby="exam-plan-title"></section>
 
       <section class="card" aria-labelledby="topic-progress-title" style="position:relative;">
@@ -787,8 +812,14 @@
 
     <!-- TAB 2: LEARN (domains → topics → topic pages) -->
     <div id="tab-summaries" class="tab-panel">
-      <nav class="sub-nav" aria-label="Learn"><button data-tab="summaries" onclick="switchTab('summaries'); openLearnHome();">Topics</button><button data-tab="library" onclick="switchTab('library')">Source PDFs</button></nav>
+      <nav class="sub-nav" aria-label="Learn"><button data-tab="summaries" onclick="switchTab('summaries'); openLearnHome();">Topics</button><button data-tab="plan" onclick="switchTab('plan')">Study plan</button><button data-tab="library" onclick="switchTab('library')">Source PDFs</button></nav>
       <div id="learn-root"></div>
+    </div>
+
+    <!-- LEARN: STUDY PLAN (week-by-week schedule from content/schedule.json) -->
+    <div id="tab-plan" class="tab-panel">
+      <nav class="sub-nav" aria-label="Learn"><button data-tab="summaries" onclick="switchTab('summaries'); openLearnHome();">Topics</button><button data-tab="plan" onclick="switchTab('plan')">Study plan</button><button data-tab="library" onclick="switchTab('library')">Source PDFs</button></nav>
+      <div id="plan-root"></div>
     </div>
 
     <!-- TAB 3: FLASHCARDS -->
@@ -928,7 +959,7 @@
 
     <!-- TAB 8: SOURCE PDF LIBRARY (papers are listed from the content; RCPath papers below) -->
     <div id="tab-library" class="tab-panel">
-      <nav class="sub-nav" aria-label="Learn"><button data-tab="summaries" onclick="switchTab('summaries'); openLearnHome();">Topics</button><button data-tab="library" onclick="switchTab('library')">Source PDFs</button></nav>
+      <nav class="sub-nav" aria-label="Learn"><button data-tab="summaries" onclick="switchTab('summaries'); openLearnHome();">Topics</button><button data-tab="plan" onclick="switchTab('plan')">Study plan</button><button data-tab="library" onclick="switchTab('library')">Source PDFs</button></nav>
       <div style="max-width:850px; margin:0 auto;">
         <h3 style="color:var(--text-strong); margin-bottom:12px;">Source guidelines &amp; RCPath papers</h3>
         <p style="color:var(--text-muted); font-size:0.9rem; margin-bottom:12px;">The source documents behind the study content. Each PDF is kept for offline reading once opened.</p>
@@ -1354,12 +1385,12 @@
     // App Navigation
     // Each tab belongs to one of the five primary sections (bottom bar on phones).
     const TAB_SECTION = {
-      dashboard: 'today', summaries: 'learn', library: 'learn',
+      dashboard: 'today', summaries: 'learn', plan: 'learn', library: 'learn',
       practice: 'questions', mock: 'questions', weakspots: 'questions',
       flashcards: 'cards', settings: 'more', install: 'more'
     };
     const TAB_TITLE = {
-      dashboard: 'Today', summaries: 'Learn', library: 'Source PDFs', practice: 'Practice questions',
+      dashboard: 'Today', summaries: 'Learn', plan: 'Study plan', library: 'Source PDFs', practice: 'Practice questions',
       mock: 'Timed mock exam', weakspots: 'Weak spots', flashcards: 'Flashcards', settings: 'Settings', install: 'Install & offline'
     };
 
@@ -1385,6 +1416,7 @@
       }
       if (tabId === 'practice' && !practiceSession) renderPracticeSetup();
       if (tabId === 'mock') refreshMockIntro();
+      if (tabId === 'plan') renderStudyPlan();
       window.scrollTo({ top: 0 });
     }
 
@@ -1410,6 +1442,7 @@
       const masteredCards = flashcards.filter(c => (c.intervalDays || 1) >= 21);
 
       document.getElementById('dash-due-count').innerText = dueCards.length;
+      renderPlanWeek();
       renderToday(dueCards.length);
       document.getElementById('dash-mastered-count').innerText = masteredCards.length;
       const dailyGoal = parseInt(localStorage.getItem('prepare_haem_dailyGoal')) || 20;
@@ -1628,6 +1661,127 @@
       }
     }
 
+
+    // ================= Study plan (content/schedule.json) =================
+    // The week-by-week timetable: dates, topics and the guidelines to read, with study time.
+    // Ticks are stored on this device under prepare_haem_planDone (included in backups).
+    const SCHEDULE = CONTENT.schedule || null;
+    const PLAN_DONE_KEY = 'prepare_haem_planDone';
+    let planDone = new Set(readJson(PLAN_DONE_KEY, []));
+    const PLAN_SOURCE_LABEL = { 'BSH': 'BSH', 'UKHCDO': 'UKHCDO', 'UKHCDO/BSH': 'UKHCDO and BSH', 'RCOG': 'RCOG Green-top' };
+
+    function planDateOf(iso) { return new Date(`${iso}T00:00:00`); }
+    function fmtPlanDate(iso, withYear) {
+      return planDateOf(iso).toLocaleDateString('en-GB', withYear ? { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' } : { day: 'numeric', month: 'short' });
+    }
+    function planMinutes(mins) {
+      const h = Math.floor(mins / 60), m = mins % 60;
+      return h ? `${h} h${m ? ' ' + m + ' min' : ''}` : `${m} min`;
+    }
+    // Index of the week that contains today (-1 before the plan starts; the last week after it ends).
+    function currentPlanWeekIndex() {
+      if (!SCHEDULE) return -1;
+      const today = startOfDay(Date.now());
+      let idx = -1;
+      SCHEDULE.weeks.forEach((w, i) => { if (startOfDay(planDateOf(w.start).getTime()) <= today) idx = i; });
+      return idx;
+    }
+    function planItemCounts(w) {
+      const done = w.items.filter(it => planDone.has(it.id));
+      return { done: done.length, total: w.items.length,
+               minsLeft: w.items.filter(it => !planDone.has(it.id)).reduce((a, it) => a + it.minutes, 0) };
+    }
+    function togglePlanItem(id, checked) {
+      if (checked) planDone.add(id); else planDone.delete(id);
+      try { localStorage.setItem(PLAN_DONE_KEY, JSON.stringify([...planDone])); } catch (e) {}
+      if (document.getElementById('tab-plan').classList.contains('active')) renderStudyPlan(true);
+      renderPlanWeek();
+    }
+    function planItemHtml(it) {
+      const done = planDone.has(it.id);
+      const paper = it.paperId && approvedGuidelines.find(g => g.id === it.paperId);
+      const kind = it.type === 'guideline' ? '' : ` · ${it.type}`;
+      return `<li class="${done ? 'done' : ''}">
+        <input type="checkbox" id="pi-${esc(it.id)}" ${done ? 'checked' : ''} onchange="togglePlanItem('${esc(it.id)}', this.checked)" aria-label="Read: ${esc(it.title)}">
+        <span class="sp-body">
+          <label class="sp-title" for="pi-${esc(it.id)}">${esc(it.title)}</label>
+          <small>${esc(PLAN_SOURCE_LABEL[it.source] || it.source)}${esc(kind)} · ${esc(planMinutes(it.minutes))}</small>
+          <span class="sp-actions">
+            <a href="${esc(it.url)}" target="_blank" rel="noopener">Open guideline</a>
+            ${paper ? `<button class="link-btn" onclick="openPaper('${esc(paper.id)}')">Topic pages in the app</button>` : ''}
+          </span>
+        </span>
+      </li>`;
+    }
+
+    // Today tab: this week's topic and reading.
+    function renderPlanWeek() {
+      const el = document.getElementById('plan-week');
+      if (!el) return;
+      if (!SCHEDULE || !SCHEDULE.weeks.length) { el.hidden = true; return; }
+      el.hidden = false;
+      const i = currentPlanWeekIndex();
+      if (i < 0) {
+        const first = SCHEDULE.weeks[0];
+        el.innerHTML = `<h3 id="plan-week-title" style="font-size:var(--fs-lg);">Your study plan starts ${esc(fmtPlanDate(first.start, true))}</h3>
+          <p class="sp-meta">${esc(first.topic)}</p>
+          <button class="btn btn-secondary" style="margin-top:10px;" onclick="switchTab('plan')">See the whole plan</button>`;
+        return;
+      }
+      const w = SCHEDULE.weeks[i];
+      const c = planItemCounts(w);
+      const label = w.week === 0 ? 'Set-up week' : `Week ${w.week}`;
+      el.innerHTML = `
+        <div class="plan-head">
+          <h3 id="plan-week-title" style="font-size:var(--fs-lg);">This week: ${esc(label)}</h3>
+          <span class="badge badge-primary">${esc(w.phase)}</span>
+        </div>
+        <p style="margin-top:4px;">${esc(w.topic)}</p>
+        <p class="sp-meta">${c.total ? `${c.done} of ${c.total} read · ${c.minsLeft ? planMinutes(c.minsLeft) + ' of reading left' : 'reading done'}` : esc(w.note || 'No set reading this week')}${w.saturday ? ` · Saturday: ${esc(w.saturday)}` : ''}</p>
+        ${c.total ? `<ul class="sp-items">${w.items.map(planItemHtml).join('')}</ul>` : ''}
+        <button class="btn btn-secondary" style="margin-top:12px;" onclick="switchTab('plan')">See the whole plan</button>`;
+    }
+
+    // Learn › Study plan: every week, current week open.
+    function renderStudyPlan(keepOpen) {
+      const root = document.getElementById('plan-root');
+      if (!root) return;
+      if (!SCHEDULE) { root.innerHTML = '<p class="sp-meta">No study plan is included in this build.</p>'; return; }
+      const open = new Set(keepOpen ? [...root.querySelectorAll('details[open]')].map(d => d.dataset.week) : []);
+      const cur = currentPlanWeekIndex();
+      if (!keepOpen) open.add(String(SCHEDULE.weeks[Math.max(0, cur)].week));
+      const all = SCHEDULE.weeks.flatMap(w => w.items);
+      const doneN = all.filter(it => planDone.has(it.id)).length;
+      const minsLeft = all.filter(it => !planDone.has(it.id)).reduce((a, it) => a + it.minutes, 0);
+      const pct = all.length ? Math.round(doneN / all.length * 100) : 0;
+      const today = startOfDay(Date.now());
+      root.innerHTML = `
+        <div class="page-head"><h2>${esc(SCHEDULE.title || 'Study plan')}</h2>
+          <p class="sp-meta">Exam: ${esc(fmtPlanDate(SCHEDULE.examDate, true))}${SCHEDULE.examDateIsEstimate ? ' (estimate)' : ''}. ${esc(SCHEDULE.examNote || '')}</p></div>
+        <section class="card">
+          <h3 style="font-size:var(--fs-lg);">${doneN} of ${all.length} guidelines read</h3>
+          <div class="sp-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${pct}" aria-label="Guidelines read"><span style="width:${pct}%"></span></div>
+          <p class="sp-meta">${esc(planMinutes(minsLeft))} of guideline reading left.</p>
+          ${SCHEDULE.weeklyPattern ? `<details style="margin-top:8px;"><summary style="cursor:pointer; color:var(--primary); font-weight:600; font-size:var(--fs-sm);">Your weekly pattern</summary><ul style="margin:8px 0 0 18px; font-size:var(--fs-sm);">${SCHEDULE.weeklyPattern.map(x => `<li>${esc(x)}</li>`).join('')}</ul></details>` : ''}
+        </section>
+        ${SCHEDULE.weeks.map((w, i) => {
+          const c = planItemCounts(w);
+          const next = SCHEDULE.weeks[i + 1];
+          const past = next && startOfDay(planDateOf(next.start).getTime()) <= today;
+          const label = w.week === 0 ? 'Set-up' : `Week ${w.week}`;
+          return `<details class="sp-week${i === cur ? ' current' : ''}${past ? ' past' : ''}" data-week="${w.week}" ${open.has(String(w.week)) ? 'open' : ''}>
+            <summary><span class="sp-wk">${esc(label)}</span><span class="sp-topic">${esc(w.topic)}</span>
+              <span class="sp-count">${esc(fmtPlanDate(w.start))}${c.total ? ` · ${c.done}/${c.total} read` : ''}${i === cur ? ' · this week' : ''}</span></summary>
+            <div class="sp-inner">
+              <span class="badge ${w.kind === 'holiday' || w.kind === 'buffer' ? 'badge-amber' : (w.kind === 'mock' ? 'badge-red' : 'badge-blue')}">${esc(w.phase)}</span>
+              ${c.total ? `<ul class="sp-items">${w.items.map(planItemHtml).join('')}</ul>` : ''}
+              ${w.note ? `<p class="sp-sat">${esc(w.note)}</p>` : ''}
+              ${w.saturday ? `<p class="sp-sat">Saturday: ${esc(w.saturday)}</p>` : ''}
+            </div>
+          </details>`;
+        }).join('')}`;
+    }
+
     // ================= Exam planner =================
     function getExamDate() {
       const v = localStorage.getItem('prepare_haem_examDate');
@@ -1660,7 +1814,8 @@
           <div class="plan-date-row">
             <div><label class="form-label" for="plan-exam-date">Exam date</label><input type="date" class="form-input" id="plan-exam-date" min="${todayIso}" style="max-width:220px;"></div>
             <button class="btn btn-primary" onclick="setExamDate(document.getElementById('plan-exam-date').value)">Save</button>
-          </div>`;
+          </div>
+          ${SCHEDULE && SCHEDULE.examDate >= todayIso ? `<p style="margin-top:10px; font-size:var(--fs-sm);"><button class="link-btn" onclick="setExamDate('${esc(SCHEDULE.examDate)}')">Use your study plan's date, ${esc(fmtPlanDate(SCHEDULE.examDate, true))}${SCHEDULE.examDateIsEstimate ? ' (estimate)' : ''}</button></p>` : ''}`;
         return;
       }
       const today0 = startOfDay(Date.now());

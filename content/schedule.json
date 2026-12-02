@@ -1,0 +1,1249 @@
+{
+  "title": "FRCPath Part 1 Haematology, Autumn 2027",
+  "examDate": "2027-09-21",
+  "examDateIsEstimate": true,
+  "examNote": "Autumn 2027 dates were not published when this plan was made. 21 Sep 2027 is an estimate (it could be 28 Sep). Check the RCPath examinations calendar and the application window (estimated late May to early July 2027).",
+  "weeklyPattern": [
+    "Four weekdays, 2 h each: 20 min flashcards, 70 min guideline reading, 30 min questions",
+    "Saturday, 2.5 h: 30 min questions, 45 min essay practice, 75 min guideline catch-up",
+    "Sunday and your on-call day off. On an on-call weekend, skip the Saturday block"
+  ],
+  "weeks": [
+    {
+      "week": 0,
+      "start": "2026-12-02",
+      "kind": "setup",
+      "phase": "Set-up",
+      "domain": null,
+      "topic": "Download past papers and the sample MCQ/EMQs; tag app decks by the four areas",
+      "saturday": "Untimed baseline: 30 mixed app questions, note weakest area",
+      "items": []
+    },
+    {
+      "week": 1,
+      "start": "2026-12-07",
+      "kind": "learn",
+      "phase": "Learn: Onc",
+      "domain": "Haemato-Oncology",
+      "topic": "MPN I: polycythaemia vera, essential thrombocythaemia, reactive thrombocytosis, eosinophilia",
+      "saturday": "Week recap questions",
+      "items": [
+        {
+          "id": "diagnosis-and-management-of-polycythaemia-vera",
+          "title": "Polycythaemia vera",
+          "source": "BSH",
+          "type": "guideline",
+          "url": "https://b-s-h.org.uk/guidelines/guidelines/diagnosis-and-management-of-polycythaemia-vera",
+          "minutes": 75
+        },
+        {
+          "id": "modification-of-diagnostic-criteria-for-essential-thrombocyt",
+          "title": "ET diagnostic criteria",
+          "source": "BSH",
+          "type": "guideline",
+          "url": "https://b-s-h.org.uk/guidelines/guidelines/modification-of-diagnostic-criteria-for-essential-thrombocythaemia",
+          "minutes": 30
+        },
+        {
+          "id": "investigation-and-management-of-thrombocytosis-without-jak2",
+          "title": "Thrombocytosis without JAK2, CALR or MPL",
+          "source": "BSH",
+          "type": "guideline",
+          "url": "https://b-s-h.org.uk/guidelines/guidelines/investigation-and-management-of-thrombocytosis-without-jak2-calr-or-mpl-mutations-guideline",
+          "minutes": 60
+        },
+        {
+          "id": "investigation-and-management-of-eosinophilia",
+          "title": "Eosinophilia",
+          "source": "BSH",
+          "type": "guideline",
+          "url": "https://b-s-h.org.uk/guidelines/guidelines/investigation-and-management-of-eosinophilia",
+          "minutes": 60
+        }
+      ]
+    },
+    {
+      "week": 2,
+      "start": "2026-12-14",
+      "kind": "learn",
+      "phase": "Learn: Onc",
+      "domain": "Haemato-Oncology",
+      "topic": "MPN II: myelofibrosis; molecular testing in MPN and MDS/MPN",
+      "saturday": "Week recap questions",
+      "items": [
+        {
+          "id": "diagnosis-and-evaluation-of-prognosis-of-myelofibrosis",
+          "title": "Myelofibrosis: diagnosis and prognosis",
+          "source": "BSH",
+          "type": "guideline",
+          "url": "https://b-s-h.org.uk/guidelines/guidelines/diagnosis-and-evaluation-of-prognosis-of-myelofibrosis",
+          "minutes": 60
+        },
+        {
+          "id": "the-management-of-myelofibrosis-a-british-society-for-haemat",
+          "title": "Myelofibrosis: management",
+          "source": "BSH",
+          "type": "guideline",
+          "url": "https://b-s-h.org.uk/guidelines/guidelines/the-management-of-myelofibrosis-a-british-society-for-haematology-guideline",
+          "minutes": 75
+        },
+        {
+          "id": "use-of-genetic-tests-to-diagnose-and-manage-patients-with-my",
+          "title": "Genetic tests in MPN and MDS/MPN",
+          "source": "BSH",
+          "type": "guideline",
+          "url": "https://b-s-h.org.uk/guidelines/guidelines/use-of-genetic-tests-to-diagnose-and-manage-patients-with-myeloproliferative-and-myeloproliferativemyelodysplastic-neoplasms-and-related-disorders",
+          "minutes": 60
+        }
+      ]
+    },
+    {
+      "week": 3,
+      "start": "2026-12-21",
+      "kind": "holiday",
+      "phase": "Holiday",
+      "domain": null,
+      "topic": "December holiday: no study",
+      "saturday": "Off",
+      "items": []
+    },
+    {
+      "week": 4,
+      "start": "2026-12-28",
+      "kind": "holiday",
+      "phase": "Holiday",
+      "domain": null,
+      "topic": "December holiday: no study",
+      "saturday": "Off",
+      "items": []
+    },
+    {
+      "week": 5,
+      "start": "2027-01-04",
+      "kind": "learn",
+      "phase": "Learn: Onc",
+      "domain": "Haemato-Oncology",
+      "topic": "MDS and MDS/MPN; AML diagnosis",
+      "saturday": "First timed essay (onc)",
+      "items": [
+        {
+          "id": "guidelines-for-the-diagnosis-and-evaluation-of-prognosis-of",
+          "title": "MDS: diagnosis and prognosis",
+          "source": "BSH",
+          "type": "guideline",
+          "url": "https://b-s-h.org.uk/guidelines/guidelines/guidelines-for-the-diagnosis-and-evaluation-of-prognosis-of-adult-myelodysplastic-syndromes",
+          "minutes": 75
+        },
+        {
+          "id": "guidelines-for-the-management-of-adult-myelodysplastic-syndr",
+          "title": "MDS: management",
+          "source": "BSH",
+          "type": "guideline",
+          "url": "https://b-s-h.org.uk/guidelines/guidelines/guidelines-for-the-management-of-adult-myelodysplastic-syndromes",
+          "minutes": 75
+        },
+        {
+          "id": "recommendations-for-laboratory-testing-of-uk-patients-with-a",
+          "title": "AML laboratory testing",
+          "source": "BSH",
+          "type": "good practice paper",
+          "url": "https://b-s-h.org.uk/guidelines/guidelines/recommendations-for-laboratory-testing-of-uk-patients-with-acute-myeloid-leukaemia-a-british-society-for-haematology-good-practice-paper",
+          "minutes": 45,
+          "paperId": "bsh_aml_lab_testing_2023"
+        }
+      ]
+    },
+    {
+      "week": 6,
+      "start": "2027-01-11",
+      "kind": "learn",
+      "phase": "Learn: Onc",
+      "domain": "Haemato-Oncology",
+      "topic": "CML; AML management; tumour lysis syndrome; APL and ALL from textbook",
+      "saturday": "Essay (onc)",
+      "items": [
+        {
+          "id": "guideline-on-the-diagnosis-and-management-of-chronic-myeloid",
+          "title": "Chronic myeloid leukaemia",
+          "source": "BSH",
+          "type": "guideline",
+          "url": "https://b-s-h.org.uk/guidelines/guidelines/guideline-on-the-diagnosis-and-management-of-chronic-myeloid-leukaemia",
+          "minutes": 75
+        },
+        {
+          "id": "management-of-older-patients-with-frailty-and-acute-myeloid",
+          "title": "AML in older patients with frailty",
+          "source": "BSH",
+          "type": "good practice paper",
+          "url": "https://b-s-h.org.uk/guidelines/guidelines/management-of-older-patients-with-frailty-and-acute-myeloid-leukaemia-a-british-society-for-haematology-good-practice-paper",
+          "minutes": 45
+        },
+        {
+          "id": "management-of-aml-in-pregnancy",
+          "title": "AML in pregnancy",
+          "source": "BSH",
+          "type": "guideline",
+          "url": "https://b-s-h.org.uk/guidelines/guidelines/management-of-aml-in-pregnancy",
+          "minutes": 45,
+          "paperId": "bcsh_aml_pregnancy_2015"
+        },
+        {
+          "id": "updated-guidelines-for-the-diagnosis-and-management-of-tumou",
+          "title": "Tumour lysis syndrome",
+          "source": "BSH",
+          "type": "guideline",
+          "url": "https://b-s-h.org.uk/guidelines/guidelines/updated-guidelines-for-the-diagnosis-and-management-of-tumour-lysis-syndrome-in-adults-and-children",
+          "minutes": 45
+        }
+      ]
+    },
+    {
+      "week": 7,
+      "start": "2027-01-18",
+      "kind": "learn",
+      "phase": "Learn: Onc",
+      "domain": "Haemato-Oncology",
+      "topic": "CLL, hairy cell leukaemia and marginal zone lymphoma",
+      "saturday": "Essay (onc)",
+      "items": [
+        {
+          "id": "2025-british-society-for-haematology-guideline-for-the-treat",
+          "title": "CLL treatment (2025)",
+          "source": "BSH",
+          "type": "guideline",
+          "url": "https://b-s-h.org.uk/guidelines/guidelines/2025-british-society-for-haematology-guideline-for-the-treatment-of-chronic-lymphocytic-leukaemia",
+          "minutes": 75
+        },
+        {
+          "id": "gpp-richter-transformation-of-chronic-lymphocytic-leukaemia",
+          "title": "Richter transformation",
+          "source": "BSH",
+          "type": "good practice paper",
+          "url": "https://b-s-h.org.uk/guidelines/guidelines/gpp-richter-transformation-of-chronic-lymphocytic-leukaemia",
+          "minutes": 45
+        },
+        {
+          "id": "guideline-for-diagnosis-and-management-of-hairy-cell-leukaem",
+          "title": "Hairy cell leukaemia and HCL-v",
+          "source": "BSH",
+          "type": "guideline",
+          "url": "https://b-s-h.org.uk/guidelines/guidelines/guideline-for-diagnosis-and-management-of-hairy-cell-leukaemia-hcl-and-hairy-cell-variant-hcl-v",
+          "minutes": 60
+        },
+        {
+          "id": "diagnosis-and-management-of-marginal-zone-lymphomas",
+          "title": "Marginal zone lymphomas",
+          "source": "BSH",
+          "type": "guideline",
+          "url": "https://b-s-h.org.uk/guidelines/guidelines/diagnosis-and-management-of-marginal-zone-lymphomas",
+          "minutes": 60
+        }
+      ]
+    },
+    {
+      "week": 8,
+      "start": "2027-01-25",
+      "kind": "learn",
+      "phase": "Learn: Onc",
+      "domain": "Haemato-Oncology",
+      "topic": "Paraproteins: Waldenström, MGUS, smouldering myeloma, AL amyloidosis",
+      "saturday": "Essay (onc)",
+      "items": [
+        {
+          "id": "guidelines-on-the-diagnosis-and-management-of-waldenstroem-m",
+          "title": "Waldenström macroglobulinaemia",
+          "source": "BSH",
+          "type": "guideline",
+          "url": "https://b-s-h.org.uk/guidelines/guidelines/guidelines-on-the-diagnosis-and-management-of-waldenstroem-macroglobulinaemia",
+          "minutes": 60
+        },
+        {
+          "id": "investigation-and-management-of-monoclonal-gammopathy-of-und",
+          "title": "MGUS",
+          "source": "BSH",
+          "type": "guideline",
+          "url": "https://b-s-h.org.uk/guidelines/guidelines/investigation-and-management-of-monoclonal-gammopathy-of-undermined-significance",
+          "minutes": 60
+        },
+        {
+          "id": "diagnosis-and-management-of-smouldering-myeloma",
+          "title": "Smouldering myeloma",
+          "source": "BSH",
+          "type": "guideline",
+          "url": "https://b-s-h.org.uk/guidelines/guidelines/diagnosis-and-management-of-smouldering-myeloma",
+          "minutes": 45
+        },
+        {
+          "id": "early-diagnosis-of-al-amyloidosis-in-haematology-cardiology",
+          "title": "Early diagnosis of AL amyloidosis",
+          "source": "BSH",
+          "type": "guideline",
+          "url": "https://b-s-h.org.uk/guidelines/guidelines/early-diagnosis-of-al-amyloidosis-in-haematology-cardiology-neurology-renal-and-general-clinics-guideline",
+          "minutes": 45,
+          "paperId": "bsh_amyloidosis_2026"
+        }
+      ]
+    },
+    {
+      "week": 9,
+      "start": "2027-02-01",
+      "kind": "learn",
+      "phase": "Learn: Onc",
+      "domain": "Haemato-Oncology",
+      "topic": "Lymphomas I: large B-cell (first-line and relapsed or refractory), Hodgkin",
+      "saturday": "Essay (onc)",
+      "items": [
+        {
+          "id": "the-management-of-newly-diagnosed-large-b-cell-lymphoma",
+          "title": "Newly diagnosed large B-cell lymphoma",
+          "source": "BSH",
+          "type": "guideline",
+          "url": "https://b-s-h.org.uk/guidelines/guidelines/the-management-of-newly-diagnosed-large-b-cell-lymphoma",
+          "minutes": 75
+        },
+        {
+          "id": "management-of-relapsed-or-refractory-large-b-cell-lymphoma",
+          "title": "Relapsed or refractory large B-cell lymphoma",
+          "source": "BSH",
+          "type": "guideline",
+          "url": "https://b-s-h.org.uk/guidelines/guidelines/management-of-relapsed-or-refractory-large-b-cell-lymphoma",
+          "minutes": 60
+        },
+        {
+          "id": "guideline-for-the-first-line-management-of-classical-hodgkin",
+          "title": "Classical Hodgkin first-line",
+          "source": "BSH",
+          "type": "guideline",
+          "url": "https://b-s-h.org.uk/guidelines/guidelines/guideline-for-the-first-line-management-of-classical-hodgkin-lymphoma",
+          "minutes": 60
+        }
+      ]
+    },
+    {
+      "week": 10,
+      "start": "2027-02-08",
+      "kind": "learn",
+      "phase": "Learn: Onc",
+      "domain": "Haemato-Oncology",
+      "topic": "Lymphomas II: follicular, mantle cell, mature T- and NK-cell (short week before holiday)",
+      "saturday": "Off (holiday starts Sat 13 Feb)",
+      "items": [
+        {
+          "id": "guideline-on-the-investigation-and-management-of-follicular",
+          "title": "Follicular lymphoma",
+          "source": "BSH",
+          "type": "guideline",
+          "url": "https://b-s-h.org.uk/guidelines/guidelines/guideline-on-the-investigation-and-management-of-follicular-lymphoma",
+          "minutes": 75
+        },
+        {
+          "id": "diagnosis-and-management-of-mantle-cell-lymphoma",
+          "title": "Mantle cell lymphoma",
+          "source": "BSH",
+          "type": "guideline",
+          "url": "https://b-s-h.org.uk/guidelines/guidelines/diagnosis-and-management-of-mantle-cell-lymphoma",
+          "minutes": 60
+        },
+        {
+          "id": "guidelines-for-the-management-of-mature-t-and-natural-killer",
+          "title": "Mature T- and NK-cell lymphomas",
+          "source": "BSH",
+          "type": "guideline",
+          "url": "https://b-s-h.org.uk/guidelines/guidelines/guidelines-for-the-management-of-mature-t-and-natural-killer-cell-lymphomas-excluding-cutaneous-t-cell-lymphoma",
+          "minutes": 75
+        }
+      ]
+    },
+    {
+      "week": 11,
+      "start": "2027-02-15",
+      "kind": "holiday",
+      "phase": "Holiday",
+      "domain": null,
+      "topic": "February holiday: no study",
+      "saturday": "Off",
+      "items": []
+    },
+    {
+      "week": 12,
+      "start": "2027-02-22",
+      "kind": "learn",
+      "phase": "Learn: Onc",
+      "domain": "Haemato-Oncology",
+      "topic": "CNS lymphoma and CNS prophylaxis; high-risk myeloma (Mon 22 still holiday, so start Tue)",
+      "saturday": "Essay (onc)",
+      "items": [
+        {
+          "id": "diagnosis-and-management-of-primary-central-nervous-system-d",
+          "title": "Primary CNS DLBCL",
+          "source": "BSH",
+          "type": "guideline",
+          "url": "https://b-s-h.org.uk/guidelines/guidelines/diagnosis-and-management-of-primary-central-nervous-system-diffuse-large-b-cell-lymphoma",
+          "minutes": 60
+        },
+        {
+          "id": "management-of-secondary-central-nervous-system-lymphoma-a-br",
+          "title": "Secondary CNS lymphoma",
+          "source": "BSH",
+          "type": "good practice paper",
+          "url": "https://b-s-h.org.uk/guidelines/guidelines/management-of-secondary-central-nervous-system-lymphoma-a-british-society-for-haematology-good-practice-paper",
+          "minutes": 45
+        },
+        {
+          "id": "central-nervous-system-prophylaxis-in-large-b-cell-lymphoma",
+          "title": "CNS prophylaxis in large B-cell lymphoma",
+          "source": "BSH",
+          "type": "good practice paper",
+          "url": "https://b-s-h.org.uk/guidelines/guidelines/central-nervous-system-prophylaxis-in-large-b-cell-lymphoma-a-british-society-for-haematology-good-practice-paper",
+          "minutes": 30
+        },
+        {
+          "id": "diagnosis-and-initial-treatment-of-transplant-eligible-high",
+          "title": "High-risk transplant-eligible myeloma",
+          "source": "BSH",
+          "type": "guideline",
+          "url": "https://b-s-h.org.uk/guidelines/guidelines/diagnosis-and-initial-treatment-of-transplant-eligible-high-risk-myeloma-patients",
+          "minutes": 60
+        }
+      ]
+    },
+    {
+      "week": 13,
+      "start": "2027-03-01",
+      "kind": "learn",
+      "phase": "Learn: H&T",
+      "domain": "Haemostasis & Thrombosis",
+      "topic": "Platelet disorders: HIT, TTP and TMAs, inherited platelet disorders; ITP from textbook",
+      "saturday": "Review onc: half of the RCPath sample questions, untimed",
+      "items": [
+        {
+          "id": "diagnosis-and-management-of-heparin-induced-thrombocytopenia",
+          "title": "Heparin-induced thrombocytopenia, 3rd ed",
+          "source": "BSH",
+          "type": "guideline",
+          "url": "https://b-s-h.org.uk/guidelines/guidelines/diagnosis-and-management-of-heparin-induced-thrombocytopenia-third-edition",
+          "minutes": 60
+        },
+        {
+          "id": "diagnosis-and-management-of-thrombotic-thrombocytopenic-purp",
+          "title": "TTP and TMAs",
+          "source": "BSH",
+          "type": "guideline",
+          "url": "https://b-s-h.org.uk/guidelines/guidelines/diagnosis-and-management-of-thrombotic-thrombocytopenic-purpura-and-thrombotic-microangiopathies",
+          "minutes": 75
+        },
+        {
+          "id": "j-1365-2141-2006-06343-x",
+          "title": "Inherited platelet disorders",
+          "source": "UKHCDO",
+          "type": "guideline",
+          "url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1365-2141.2006.06343.x/pdf",
+          "minutes": 60
+        }
+      ]
+    },
+    {
+      "week": 14,
+      "start": "2027-03-08",
+      "kind": "learn",
+      "phase": "Learn: H&T",
+      "domain": "Haemostasis & Thrombosis",
+      "topic": "Inherited bleeding I: VWD and rare coagulation disorders",
+      "saturday": "Essay (H&T)",
+      "items": [
+        {
+          "id": "guideline-for-laboratory-diagnosis-and-monitoring-of-von-wil",
+          "title": "VWD laboratory diagnosis",
+          "source": "BSH",
+          "type": "guideline",
+          "url": "https://b-s-h.org.uk/guidelines/guidelines/guideline-for-laboratory-diagnosis-and-monitoring-of-von-willebrand-disease-a-joint-guideline-from-the-ukhcdo-and-the-bsh",
+          "minutes": 60
+        },
+        {
+          "id": "diagnosis-and-management-of-von-willebrand-disease",
+          "title": "VWD diagnosis and management",
+          "source": "BSH",
+          "type": "guideline",
+          "url": "https://b-s-h.org.uk/guidelines/guidelines/diagnosis-and-management-of-von-willebrand-disease",
+          "minutes": 60
+        },
+        {
+          "id": "bjh-13058",
+          "title": "Rare coagulation disorders",
+          "source": "UKHCDO",
+          "type": "guideline",
+          "url": "https://onlinelibrary.wiley.com/doi/10.1111/bjh.13058/pdf",
+          "minutes": 75
+        },
+        {
+          "id": "2024-07-09-addendum-on-genetic-testing-rare-coagulation-diso",
+          "title": "Genetic testing in rare coagulation disorders (2024)",
+          "source": "BSH",
+          "type": "addendum",
+          "url": "https://b-s-h.org.uk/media/5c0nzc0v/2024-07-09-addendum-on-genetic-testing-rare-coagulation-disorders.pdf",
+          "minutes": 20
+        }
+      ]
+    },
+    {
+      "week": 15,
+      "start": "2027-03-15",
+      "kind": "learn",
+      "phase": "Learn: H&T",
+      "domain": "Haemostasis & Thrombosis",
+      "topic": "Inherited bleeding II: haemophilia A and B, prophylaxis, inhibitors, emicizumab",
+      "saturday": "Essay (H&T)",
+      "items": [
+        {
+          "id": "guidelines-on-the-use-of-prophylactic-factor-replacement-for",
+          "title": "Prophylactic factor replacement in haemophilia A and B",
+          "source": "UKHCDO",
+          "type": "guideline",
+          "url": "https://www.ukhcdo.org/wp-content/uploads/2020/10/Guidelines-on-the-use-of-prophylactic-factor-replacement-for-children-and-adults-with-Haemophilia-A-and-B.-A-British-Society-for-Haematology-Guideline..pdf",
+          "minutes": 75
+        },
+        {
+          "id": "bjh-12091",
+          "title": "FVIII and FIX inhibitors in congenital haemophilia",
+          "source": "UKHCDO",
+          "type": "guideline",
+          "url": "https://onlinelibrary.wiley.com/doi/10.1111/bjh.12091/pdf",
+          "minutes": 60
+        },
+        {
+          "id": "laboratory-coagulation-tests-and-emicizumab-treatment-a-unit",
+          "title": "Coagulation tests and emicizumab",
+          "source": "UKHCDO",
+          "type": "guideline",
+          "url": "https://www.ukhcdo.org/wp-content/uploads/2020/10/Laboratory-coagulation-tests-and-emicizumab-treatment-A-United-Kingdom-Haemophilia-Centre-Doctors-Organisation-guideline.pdf",
+          "minutes": 45
+        }
+      ]
+    },
+    {
+      "week": 16,
+      "start": "2027-03-22",
+      "kind": "learn",
+      "phase": "Learn: H&T",
+      "domain": "Haemostasis & Thrombosis",
+      "topic": "Anticoagulants and coagulation lab tests (short week: finish by Thu; Easter from Fri 26)",
+      "saturday": "Off (Easter)",
+      "items": [
+        {
+          "id": "oral-anticoagulation-with-warfarin-4th-edition",
+          "title": "Oral anticoagulation with warfarin, 4th ed",
+          "source": "BSH",
+          "type": "guideline",
+          "url": "https://b-s-h.org.uk/guidelines/guidelines/oral-anticoagulation-with-warfarin-4th-edition",
+          "minutes": 60
+        },
+        {
+          "id": "guideline-on-laboratory-aspects-of-assays-used-in-haemostasi",
+          "title": "Laboratory aspects of haemostasis assays",
+          "source": "BSH",
+          "type": "guideline",
+          "url": "https://b-s-h.org.uk/guidelines/guidelines/guideline-on-laboratory-aspects-of-assays-used-in-haemostasis-and-thrombosis",
+          "minutes": 75
+        }
+      ]
+    },
+    {
+      "week": 17,
+      "start": "2027-03-29",
+      "kind": "learn",
+      "phase": "Learn: H&T",
+      "domain": "Haemostasis & Thrombosis",
+      "topic": "Acquired bleeding: acquired inhibitors, DIC, bleeding on antithrombotics (Easter Monday off, start Tue)",
+      "saturday": "Essay (H&T)",
+      "items": [
+        {
+          "id": "bjh-70200",
+          "title": "Acquired coagulation factor inhibitors (2025)",
+          "source": "UKHCDO/BSH",
+          "type": "guideline",
+          "url": "https://onlinelibrary.wiley.com/doi/epdf/10.1111/bjh.70200",
+          "minutes": 60
+        },
+        {
+          "id": "guidelines-for-the-diagnosis-and-management-of-disseminated",
+          "title": "DIC",
+          "source": "BSH",
+          "type": "guideline",
+          "url": "https://b-s-h.org.uk/guidelines/guidelines/guidelines-for-the-diagnosis-and-management-of-disseminated-intravascular-coagulation",
+          "minutes": 45
+        },
+        {
+          "id": "management-of-bleeding-in-patients-on-antithrombotic-agents",
+          "title": "Bleeding on antithrombotics",
+          "source": "BSH",
+          "type": "guideline",
+          "url": "https://b-s-h.org.uk/guidelines/guidelines/management-of-bleeding-in-patients-on-antithrombotic-agents",
+          "minutes": 60
+        }
+      ]
+    },
+    {
+      "week": 18,
+      "start": "2027-04-05",
+      "kind": "learn",
+      "phase": "Learn: H&T",
+      "domain": "Haemostasis & Thrombosis",
+      "topic": "Thrombosis: thrombophilia, APS, cancer-associated VTE",
+      "saturday": "Essay (H&T)",
+      "items": [
+        {
+          "id": "guidelines-for-thrombophilia-testing",
+          "title": "Thrombophilia testing",
+          "source": "BSH",
+          "type": "guideline",
+          "url": "https://b-s-h.org.uk/guidelines/guidelines/guidelines-for-thrombophilia-testing",
+          "minutes": 45
+        },
+        {
+          "id": "guidelines-on-the-investigation-and-management-of-antiphosph",
+          "title": "Antiphospholipid syndrome",
+          "source": "BSH",
+          "type": "guideline",
+          "url": "https://b-s-h.org.uk/guidelines/guidelines/guidelines-on-the-investigation-and-management-of-antiphospholipid-syndrome",
+          "minutes": 60
+        },
+        {
+          "id": "cancer-associated-venous-thrombosis-in-adults-second-edition",
+          "title": "Cancer-associated VTE, 2nd ed",
+          "source": "BSH",
+          "type": "guideline",
+          "url": "https://b-s-h.org.uk/guidelines/guidelines/cancer-associated-venous-thrombosis-in-adults-second-edition",
+          "minutes": 60
+        },
+        {
+          "id": "2023-11-15-bsh-addendum1-travel-related-thrombosis",
+          "title": "Travel-related venous thrombosis (2023)",
+          "source": "BSH",
+          "type": "addendum",
+          "url": "https://b-s-h.org.uk/media/exvd4gap/2023-11-15-bsh-addendum1-travel-related-thrombosis.pdf",
+          "minutes": 20
+        }
+      ]
+    },
+    {
+      "week": 19,
+      "start": "2027-04-12",
+      "kind": "learn",
+      "phase": "Learn: Transfusion",
+      "domain": "Transfusion Medicine",
+      "topic": "Administration, reactions and haemovigilance; laboratory quality (IT systems, validation and change control); donor selection and production from textbook",
+      "saturday": "Review H&T: rest of the RCPath sample questions, untimed",
+      "items": [
+        {
+          "id": "the-administration-of-blood-components",
+          "title": "Administration of blood components",
+          "source": "BSH",
+          "type": "guideline",
+          "url": "https://b-s-h.org.uk/guidelines/guidelines/the-administration-of-blood-components",
+          "minutes": 75
+        },
+        {
+          "id": "guideline-on-the-investigation-and-management-of-acute-trans",
+          "title": "Acute transfusion reactions",
+          "source": "BSH",
+          "type": "guideline",
+          "url": "https://b-s-h.org.uk/guidelines/guidelines/guideline-on-the-investigation-and-management-of-acute-transfusion-reactions",
+          "minutes": 60
+        },
+        {
+          "id": "apheresis-procedures-for-the-treatment-of-patients-and-for-t",
+          "title": "Apheresis procedures",
+          "source": "BSH",
+          "type": "guideline",
+          "url": "https://b-s-h.org.uk/guidelines/guidelines/apheresis-procedures-for-the-treatment-of-patients-and-for-the-collection-of-cellular-therapy-products",
+          "minutes": 60
+        },
+        {
+          "id": "guidelines-for-the-specification-implementation-and-manageme",
+          "title": "IT systems in hospital transfusion laboratories",
+          "source": "BSH",
+          "type": "guideline",
+          "url": "https://b-s-h.org.uk/guidelines/guidelines/guidelines-for-the-specification-implementation-and-management-of-it-systems-in-hospital-transfusion-laboratories",
+          "minutes": 60
+        },
+        {
+          "id": "guidelines-for-validation-and-qualification-including-change",
+          "title": "Validation and qualification, including change control, for hospital transfusion laboratories",
+          "source": "BSH",
+          "type": "guideline",
+          "url": "https://b-s-h.org.uk/guidelines/guidelines/guidelines-for-validation-and-qualification-including-change-control-for-hospital-transfusion-laboratories",
+          "minutes": 45
+        }
+      ]
+    },
+    {
+      "week": 20,
+      "start": "2027-04-19",
+      "kind": "learn",
+      "phase": "Learn: Transfusion",
+      "domain": "Transfusion Medicine",
+      "topic": "Product selection: plasma, cryoprecipitate, red cells, special requirements; neonatal and paediatric transfusion",
+      "saturday": "Essay (transfusion)",
+      "items": [
+        {
+          "id": "spectrum-of-fresh-frozen-plasma-and-cryoprecipitate-products",
+          "title": "FFP and cryoprecipitate",
+          "source": "BSH",
+          "type": "guideline",
+          "url": "https://b-s-h.org.uk/guidelines/guidelines/spectrum-of-fresh-frozen-plasma-and-cryoprecipitate-products-their-handling-and-use-in-various-patient-groups-in-the-absence-of-major-bleeding",
+          "minutes": 75
+        },
+        {
+          "id": "guidelines-on-the-use-of-irradiated-blood-components",
+          "title": "Irradiated blood components",
+          "source": "BSH",
+          "type": "guideline",
+          "url": "https://b-s-h.org.uk/guidelines/guidelines/guidelines-on-the-use-of-irradiated-blood-components",
+          "minutes": 60
+        },
+        {
+          "id": "bsh-position-paper-on-the-esicm-guideline-transfusion-strate",
+          "title": "Red cells in non-bleeding critically ill adults",
+          "source": "BSH",
+          "type": "guideline",
+          "url": "https://b-s-h.org.uk/guidelines/guidelines/bsh-position-paper-on-the-esicm-guideline-transfusion-strategies-in-non-bleeding-critically-ill-adults",
+          "minutes": 30
+        },
+        {
+          "id": "guidelines-on-transfusion-for-fetuses-neonates-and-older-chi",
+          "title": "Transfusion for fetuses, neonates and older children",
+          "source": "BSH",
+          "type": "guideline",
+          "url": "https://b-s-h.org.uk/guidelines/guidelines/guidelines-on-transfusion-for-fetuses-neonates-and-older-children",
+          "minutes": 75
+        },
+        {
+          "id": "addendum-for-gl-on-transfusion-for-fetuses-neonates-and-olde",
+          "title": "Paediatric transfusion (2020)",
+          "source": "BSH",
+          "type": "addendum",
+          "url": "https://b-s-h.org.uk/media/18619/addendum-for-gl-on-transfusion-for-fetuses-neonates-and-older-children-aug-21-2020.pdf",
+          "minutes": 20
+        },
+        {
+          "id": "cytomegalovirus-serological-testing-in-potential-allogeneic",
+          "title": "CMV serology in potential allogeneic SCT recipients",
+          "source": "BSH",
+          "type": "guideline",
+          "url": "https://b-s-h.org.uk/guidelines/guidelines/cytomegalovirus-serological-testing-in-potential-allogeneic-haematopoietic-stem-cell-transplant-recipients",
+          "minutes": 30
+        }
+      ]
+    },
+    {
+      "week": 21,
+      "start": "2027-04-26",
+      "kind": "learn",
+      "phase": "Learn: Transfusion",
+      "domain": "Transfusion Medicine",
+      "topic": "Blood bank techniques and pregnancy (grouping, antibody ID, crossmatch, HDFN); sickle cell transfusion; anti-CD38 interference",
+      "saturday": "Essay (transfusion)",
+      "items": [
+        {
+          "id": "guidelines-for-pre-transfusion-compatibility-procedures-in-b",
+          "title": "Pre-transfusion compatibility procedures",
+          "source": "BSH",
+          "type": "guideline",
+          "url": "https://b-s-h.org.uk/guidelines/guidelines/guidelines-for-pre-transfusion-compatibility-procedures-in-blood-transfusion-laboratories",
+          "minutes": 75
+        },
+        {
+          "id": "monoclonal-antibodies-addendum",
+          "title": "Patients on targeted monoclonal antibodies (pre-transfusion testing)",
+          "source": "BSH",
+          "type": "addendum",
+          "url": "https://b-s-h.org.uk/media/15725/monoclonal-antibodies-addendum.pdf",
+          "minutes": 20
+        },
+        {
+          "id": "guideline-for-the-investigation-and-management-of-red-cell-a",
+          "title": "Red cell antibodies in pregnancy",
+          "source": "BSH",
+          "type": "guideline",
+          "url": "https://b-s-h.org.uk/guidelines/guidelines/guideline-for-the-investigation-and-management-of-red-cell-antibodies-in-pregnancy",
+          "minutes": 75
+        },
+        {
+          "id": "guideline-for-the-use-of-anti-d-immunoglobulin-for-the-preve",
+          "title": "Anti-D immunoglobulin for prevention of HDFN",
+          "source": "BSH",
+          "type": "guideline",
+          "url": "https://b-s-h.org.uk/guidelines/guidelines/guideline-for-the-use-of-anti-d-immunoglobulin-for-the-prevention-of-haemolytic-disease-of-the-fetus-and-newborn",
+          "minutes": 60
+        },
+        {
+          "id": "guidelines-on-red-cell-transfusion-in-sickle-cell-disease-pa",
+          "title": "Red cell transfusion in sickle cell disease, part I",
+          "source": "BSH",
+          "type": "guideline",
+          "url": "https://b-s-h.org.uk/guidelines/guidelines/guidelines-on-red-cell-transfusion-in-sickle-cell-disease-part-i-principles-and-laboratory-aspects",
+          "minutes": 60
+        },
+        {
+          "id": "guidelines-on-red-cell-transfusion-in-sickle-cell-disease-pa-2",
+          "title": "Red cell transfusion in sickle cell disease, part II",
+          "source": "BSH",
+          "type": "guideline",
+          "url": "https://b-s-h.org.uk/guidelines/guidelines/guidelines-on-red-cell-transfusion-in-sickle-cell-disease-part-ii-indications-for-transfusion",
+          "minutes": 60
+        }
+      ]
+    },
+    {
+      "week": 22,
+      "start": "2027-05-03",
+      "kind": "learn",
+      "phase": "Learn: Transfusion",
+      "domain": "Transfusion Medicine",
+      "topic": "Major haemorrhage (adult and obstetric) and patient blood management",
+      "saturday": "Essay (transfusion)",
+      "items": [
+        {
+          "id": "haematological-management-of-major-haemorrhage-2022",
+          "title": "Haematological management of major haemorrhage (2022)",
+          "source": "BSH",
+          "type": "guideline",
+          "url": "https://b-s-h.org.uk/guidelines/guidelines/haematological-management-of-major-haemorrhage-2022",
+          "minutes": 75
+        },
+        {
+          "id": "2025-07-22-addendum-management-of-major-haemorrhage",
+          "title": "Major haemorrhage (2025)",
+          "source": "BSH",
+          "type": "addendum",
+          "url": "https://b-s-h.org.uk/media/y5ujyjnw/2025-07-22-addendum-management-of-major-haemorrhage.pdf",
+          "minutes": 20
+        },
+        {
+          "id": "prevention-and-management-of-postpartum-haemorrhage-green-to",
+          "title": "GTG 52 Postpartum haemorrhage",
+          "source": "RCOG",
+          "type": "guideline",
+          "url": "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/prevention-and-management-of-postpartum-haemorrhage-green-top-guideline-no-52/",
+          "minutes": 75
+        },
+        {
+          "id": "blood-transfusions-in-obstetrics-green-top-guideline-no-47",
+          "title": "GTG 47 Blood transfusion in obstetrics",
+          "source": "RCOG",
+          "type": "guideline",
+          "url": "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/blood-transfusions-in-obstetrics-green-top-guideline-no-47/",
+          "minutes": 60
+        }
+      ]
+    },
+    {
+      "week": 23,
+      "start": "2027-05-10",
+      "kind": "learn",
+      "phase": "Learn: General",
+      "domain": "General Haematology",
+      "topic": "Iron metabolism, underproduction anaemias and preoperative anaemia",
+      "saturday": "Essay (general)",
+      "items": [
+        {
+          "id": "good-practice-paper-for-the-laboratory-diagnosis-of-iron-def",
+          "title": "Laboratory diagnosis of iron deficiency",
+          "source": "BSH",
+          "type": "good practice paper",
+          "url": "https://b-s-h.org.uk/guidelines/guidelines/good-practice-paper-for-the-laboratory-diagnosis-of-iron-deficiency-in-adults-excluding-pregnancy-and-children",
+          "minutes": 45
+        },
+        {
+          "id": "diagnosis-of-b12-and-folate-deficiency",
+          "title": "B12 and folate deficiency",
+          "source": "BSH",
+          "type": "guideline",
+          "url": "https://b-s-h.org.uk/guidelines/guidelines/diagnosis-of-b12-and-folate-deficiency",
+          "minutes": 60
+        },
+        {
+          "id": "identification-and-management-of-preoperative-anaemia-in-adu",
+          "title": "Preoperative anaemia",
+          "source": "BSH",
+          "type": "guideline",
+          "url": "https://b-s-h.org.uk/guidelines/guidelines/identification-and-management-of-preoperative-anaemia-in-adults-a-british-society-for-haematology-guideline-update",
+          "minutes": 60
+        }
+      ]
+    },
+    {
+      "week": 24,
+      "start": "2027-05-17",
+      "kind": "learn",
+      "phase": "Learn: General",
+      "domain": "General Haematology",
+      "topic": "Autoimmune haemolytic anaemia, haemoglobinopathies and G6PD deficiency; membrane and other enzyme disorders from textbook",
+      "saturday": "Essay (general)",
+      "items": [
+        {
+          "id": "the-diagnosis-and-management-of-primary-autoimmune-haemolyti",
+          "title": "Primary autoimmune haemolytic anaemia",
+          "source": "BSH",
+          "type": "guideline",
+          "url": "https://b-s-h.org.uk/guidelines/guidelines/the-diagnosis-and-management-of-primary-autoimmune-haemolytic-anaemia",
+          "minutes": 75
+        },
+        {
+          "id": "management-of-drug-induced-immune-and-secondary-autoimmune-h",
+          "title": "Drug-induced immune and secondary AIHA",
+          "source": "BSH",
+          "type": "guideline",
+          "url": "https://b-s-h.org.uk/guidelines/guidelines/management-of-drug-induced-immune-and-secondary-autoimmune-haemolytic-anaemia",
+          "minutes": 60
+        },
+        {
+          "id": "significant-haemoglobinopathies-a-guideline-for-screening-an",
+          "title": "Significant haemoglobinopathies: screening and diagnosis",
+          "source": "BSH",
+          "type": "guideline",
+          "url": "https://b-s-h.org.uk/guidelines/guidelines/significant-haemoglobinopathies-a-guideline-for-screening-and-diagnosis",
+          "minutes": 75
+        },
+        {
+          "id": "laboratory-diagnosis-of-g6pd-deficiency",
+          "title": "Laboratory diagnosis of G6PD deficiency",
+          "source": "BSH",
+          "type": "guideline",
+          "url": "https://b-s-h.org.uk/guidelines/guidelines/laboratory-diagnosis-of-g6pd-deficiency",
+          "minutes": 45
+        }
+      ]
+    },
+    {
+      "week": 25,
+      "start": "2027-05-24",
+      "kind": "learn",
+      "phase": "Learn: General",
+      "domain": "General Haematology",
+      "topic": "Bone marrow failure; paediatric haematology; gynaecological bleeding",
+      "saturday": "Essay (general)",
+      "items": [
+        {
+          "id": "guidelines-for-the-diagnosis-and-management-of-adult-aplasti",
+          "title": "Adult aplastic anaemia",
+          "source": "BSH",
+          "type": "guideline",
+          "url": "https://b-s-h.org.uk/guidelines/guidelines/guidelines-for-the-diagnosis-and-management-of-adult-aplastic-anaemia",
+          "minutes": 75
+        },
+        {
+          "id": "bjh-18361",
+          "title": "Bruising and bleeding in child protection",
+          "source": "UKHCDO",
+          "type": "guideline",
+          "url": "https://onlinelibrary.wiley.com/doi/10.1111/bjh.18361",
+          "minutes": 45
+        },
+        {
+          "id": "hae-14643",
+          "title": "Gynaecological management of inherited bleeding disorders",
+          "source": "UKHCDO",
+          "type": "guideline",
+          "url": "https://onlinelibrary.wiley.com/doi/10.1111/hae.14643",
+          "minutes": 45
+        },
+        {
+          "id": "implementation-and-value-of-providing-a-multidisciplinary-ha",
+          "title": "Multidisciplinary haematology and gynaecology service",
+          "source": "BSH",
+          "type": "good practice paper",
+          "url": "https://b-s-h.org.uk/guidelines/guidelines/implementation-and-value-of-providing-a-multidisciplinary-haematology-and-gynaecology-service-for-individuals-with-bleeding-and-thrombotic-disorders",
+          "minutes": 30,
+          "paperId": "bsh_haem_gynae_2026"
+        }
+      ]
+    },
+    {
+      "week": 26,
+      "start": "2027-05-31",
+      "kind": "learn",
+      "phase": "Learn: General",
+      "domain": "General Haematology",
+      "topic": "Obstetric haematology: VTE in pregnancy, inherited bleeding disorders in pregnancy; infection and systemic disease from textbook",
+      "saturday": "Essay (general)",
+      "items": [
+        {
+          "id": "reducing-the-risk-of-thrombosis-and-embolism-during-pregnanc",
+          "title": "GTG 37a Reducing the risk of VTE in pregnancy",
+          "source": "RCOG",
+          "type": "guideline",
+          "url": "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/reducing-the-risk-of-thrombosis-and-embolism-during-pregnancy-and-the-puerperium-green-top-guideline-no-37a/",
+          "minutes": 75
+        },
+        {
+          "id": "thrombosis-and-embolism-during-pregnancy-and-the-puerperium",
+          "title": "GTG 37b Acute management of VTE in pregnancy",
+          "source": "RCOG",
+          "type": "guideline",
+          "url": "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/thrombosis-and-embolism-during-pregnancy-and-the-puerperium-acute-management-green-top-guideline-no-37b/",
+          "minutes": 60
+        },
+        {
+          "id": "management-of-inherited-bleeding-disorders-in-pregnancy-gree",
+          "title": "GTG 71 Inherited bleeding disorders in pregnancy",
+          "source": "RCOG",
+          "type": "guideline",
+          "url": "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/management-of-inherited-bleeding-disorders-in-pregnancy-green-top-guideline-no-71/",
+          "minutes": 75
+        }
+      ]
+    },
+    {
+      "week": 27,
+      "start": "2027-06-07",
+      "kind": "learn",
+      "phase": "Learn (light) and buffer",
+      "domain": "General Haematology",
+      "topic": "Lab haematology and lab management (QC, EQA, ISO 15189, governance, business cases), then catch-up. Apply for Autumn 2027 when the window opens",
+      "saturday": "Essay (lab management task, e.g. SOP), or off",
+      "items": [
+        {
+          "id": "br-j-haematol-2025-jennings-reporting-haemostasis-assays-in",
+          "title": "Reporting haemostasis assays in IU/dL",
+          "source": "UKHCDO",
+          "type": "guideline",
+          "url": "https://www.ukhcdo.org/wp-content/uploads/2025/11/Br-J-Haematol-2025-Jennings-Reporting-haemostasis-assays-in-IU-dL-A-recommendation-for-harmonisation-from-the-British-jennings-2024.pdf",
+          "minutes": 30
+        },
+        {
+          "id": "laboratory-measurement-of-factor-replacement-therapies-in-th",
+          "title": "Lab measurement of factor replacement therapies",
+          "source": "UKHCDO",
+          "type": "guideline",
+          "url": "https://www.ukhcdo.org/wp-content/uploads/2020/10/Laboratory-measurement-of-factor-replacement-therapies-in-the-treatment-of-congenital-haemophilia.-A-UK-Haemophilia-Centre-Doctors-Organisation-guideline..pdf",
+          "minutes": 45
+        }
+      ]
+    },
+    {
+      "week": 28,
+      "start": "2027-06-14",
+      "kind": "consolidate",
+      "phase": "Consolidate",
+      "domain": null,
+      "topic": "Second pass: general and lab haematology",
+      "saturday": "Two timed essays (90 min)",
+      "items": [],
+      "note": "Re-read your notes, not whole guidelines"
+    },
+    {
+      "week": 29,
+      "start": "2027-06-21",
+      "kind": "consolidate",
+      "phase": "Consolidate",
+      "domain": null,
+      "topic": "Second pass: transfusion, plus two new transfusion guidelines",
+      "saturday": "Two timed essays",
+      "items": [
+        {
+          "id": "guidelines-for-the-use-of-platelet-transfusions",
+          "title": "Use of platelet transfusions",
+          "source": "BSH",
+          "type": "guideline",
+          "url": "https://b-s-h.org.uk/guidelines/guidelines/guidelines-for-the-use-of-platelet-transfusions",
+          "minutes": 75
+        },
+        {
+          "id": "the-use-of-viscoelastic-haemostatic-assays-in-the-management",
+          "title": "Viscoelastic haemostatic assays in major bleeding",
+          "source": "BSH",
+          "type": "guideline",
+          "url": "https://b-s-h.org.uk/guidelines/guidelines/the-use-of-viscoelastic-haemostatic-assays-in-the-management-of-major-bleeding",
+          "minutes": 45
+        }
+      ],
+      "note": "Then re-read notes"
+    },
+    {
+      "week": 30,
+      "start": "2027-06-28",
+      "kind": "consolidate",
+      "phase": "Consolidate",
+      "domain": null,
+      "topic": "Second pass: haemostasis & thrombosis",
+      "saturday": "Two timed essays",
+      "items": [],
+      "note": "Re-read notes"
+    },
+    {
+      "week": 31,
+      "start": "2027-07-05",
+      "kind": "consolidate",
+      "phase": "Consolidate",
+      "domain": null,
+      "topic": "Second pass: haematological oncology, plus three new haem-onc guidelines",
+      "saturday": "Mid-point check: 60 app questions, timed",
+      "items": [
+        {
+          "id": "management-of-relapsed-multiple-myeloma-a-british-society-of",
+          "title": "Relapsed multiple myeloma",
+          "source": "BSH",
+          "type": "guideline",
+          "url": "https://b-s-h.org.uk/guidelines/guidelines/management-of-relapsed-multiple-myeloma-a-british-society-of-haematology-and-uk-myeloma-society-guideline",
+          "minutes": 75
+        },
+        {
+          "id": "advanced-imaging-for-earlier-diagnosis-and-morbidity-prevent",
+          "title": "Advanced imaging in myeloma",
+          "source": "BSH",
+          "type": "good practice paper",
+          "url": "https://b-s-h.org.uk/guidelines/guidelines/advanced-imaging-for-earlier-diagnosis-and-morbidity-prevention-in-multiple-myeloma-a-british-society-of-haematology-and-uk-myeloma-society-good-practice-paper",
+          "minutes": 45
+        },
+        {
+          "id": "diagnosis-and-management-of-monoclonal-gammopathy-of-renal-s",
+          "title": "Monoclonal gammopathy of renal significance",
+          "source": "BSH",
+          "type": "guideline",
+          "url": "https://b-s-h.org.uk/guidelines/guidelines/diagnosis-and-management-of-monoclonal-gammopathy-of-renal-significance",
+          "minutes": 45
+        },
+        {
+          "id": "front-line-management-of-post-transplantation-lymphoprolifer",
+          "title": "Post-transplant lymphoproliferative disorder",
+          "source": "BSH",
+          "type": "guideline",
+          "url": "https://b-s-h.org.uk/guidelines/guidelines/front-line-management-of-post-transplantation-lymphoproliferative-disorder-in-adult-solid-organ-recipient-patients",
+          "minutes": 60
+        }
+      ],
+      "note": "Then re-read notes"
+    },
+    {
+      "week": 32,
+      "start": "2027-07-12",
+      "kind": "consolidate",
+      "phase": "Consolidate",
+      "domain": null,
+      "topic": "Your two weakest areas from app scores",
+      "saturday": "Two timed essays",
+      "items": [],
+      "note": "Re-read the guidelines you score worst on"
+    },
+    {
+      "week": 33,
+      "start": "2027-07-19",
+      "kind": "consolidate",
+      "phase": "Consolidate",
+      "domain": null,
+      "topic": "Therapeutics and cross-cutting: chemotherapy, growth factors, SCT, anticoagulants, statistics, ethics, research methods",
+      "saturday": "Two timed essays",
+      "items": [
+        {
+          "id": "peri-operative-management-of-anticoagulation-and-antiplatele",
+          "title": "Peri-operative anticoagulation and antiplatelet therapy",
+          "source": "BSH",
+          "type": "guideline",
+          "url": "https://b-s-h.org.uk/guidelines/guidelines/peri-operative-management-of-anticoagulation-and-antiplatelet-therapy",
+          "minutes": 60
+        },
+        {
+          "id": "addendum-to-the-guideline-on-peri-operative-management-of-an",
+          "title": "Peri-operative management addendum",
+          "source": "BSH",
+          "type": "addendum",
+          "url": "https://b-s-h.org.uk/media/19825/addendum-to-the-guideline-on-peri-operative-management-of-anticoagulation-and-antiplatelet-therapy.pdf",
+          "minutes": 20
+        },
+        {
+          "id": "assessment-of-fitness-for-bleomycin-use-and-management-of-bl",
+          "title": "Bleomycin fitness and pulmonary toxicity in Hodgkin lymphoma",
+          "source": "BSH",
+          "type": "guideline",
+          "url": "https://b-s-h.org.uk/guidelines/guidelines/assessment-of-fitness-for-bleomycin-use-and-management-of-bleomycin-pulmonary-toxicity-in-patients-with-classical-hodgkin-lymphoma",
+          "minutes": 30
+        }
+      ],
+      "note": "Then re-read notes"
+    },
+    {
+      "week": 34,
+      "start": "2027-07-26",
+      "kind": "buffer",
+      "phase": "Buffer",
+      "domain": null,
+      "topic": "Summer break: flashcards only",
+      "saturday": "Off",
+      "items": []
+    },
+    {
+      "week": 35,
+      "start": "2027-08-02",
+      "kind": "mock",
+      "phase": "Mock",
+      "domain": null,
+      "topic": "1 h 15 a day: mixed questions plus flashcards",
+      "saturday": "Mock A, Paper 2: 125 questions, 3 h",
+      "items": []
+    },
+    {
+      "week": 36,
+      "start": "2027-08-09",
+      "kind": "mock",
+      "phase": "Mock",
+      "domain": null,
+      "topic": "Fix the gaps Mock A Paper 2 showed",
+      "saturday": "Mock A, Paper 1: four essays, 3 h",
+      "items": [],
+      "note": "As needed"
+    },
+    {
+      "week": 37,
+      "start": "2027-08-16",
+      "kind": "revise",
+      "phase": "Revise",
+      "domain": null,
+      "topic": "Targeted revision of weakest themes; high-yield summary sheets",
+      "saturday": "Two timed essays",
+      "items": [],
+      "note": "As needed"
+    },
+    {
+      "week": 38,
+      "start": "2027-08-23",
+      "kind": "buffer",
+      "phase": "Buffer",
+      "domain": null,
+      "topic": "Catch-up, or flashcards only if on track",
+      "saturday": "Off or catch-up",
+      "items": []
+    },
+    {
+      "week": 39,
+      "start": "2027-08-30",
+      "kind": "mock",
+      "phase": "Mock",
+      "domain": null,
+      "topic": "1 h 15 a day: mixed questions plus flashcards",
+      "saturday": "Mock B, Paper 2, 3 h",
+      "items": []
+    },
+    {
+      "week": 40,
+      "start": "2027-09-06",
+      "kind": "mock",
+      "phase": "Mock",
+      "domain": null,
+      "topic": "Fix the gaps Mock B Paper 2 showed",
+      "saturday": "Mock B, Paper 1, 3 h",
+      "items": [],
+      "note": "As needed"
+    },
+    {
+      "week": 41,
+      "start": "2027-09-13",
+      "kind": "taper",
+      "phase": "Taper",
+      "domain": null,
+      "topic": "45 to 60 min a day: flashcards and summary sheets only, no new material",
+      "saturday": "Light review, then rest",
+      "items": []
+    }
+  ]
+}

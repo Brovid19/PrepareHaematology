@@ -5,6 +5,7 @@ Build the PWA's study content.
 Source of truth (edit these):
     content/papers/*.json     one file per paper: guideline metadata, its full recommendations
                               (verbatim, graded, with PDF page) and its topic summary pages
+    content/schedule.json     week-by-week study plan: dates, topics, guideline links and study time
     content/questions.json    MCQ / EMQ / essay questions (each linked to a topic, optionally a recommendation)
     content/flashcards.json   spaced-repetition flashcards (each linked to a topic, optionally a recommendation)
 
@@ -33,6 +34,12 @@ OUT = PUBLIC / "content.js"
 SW = PUBLIC / "sw.js"
 PDF_DIR = PUBLIC / "assets" / "aistudio"
 PAPERS = CONTENT / "papers"
+SCHEDULE = CONTENT / "schedule.json"
+# Study-plan links may only point at these sources (BSH, UKHCDO, RCOG Green-top, and the journal
+# copies UKHCDO links to).
+SCHEDULE_HOSTS = ("b-s-h.org.uk", "www.ukhcdo.org", "www.rcog.org.uk", "onlinelibrary.wiley.com")
+SCHEDULE_SOURCES = {"BSH", "UKHCDO", "UKHCDO/BSH", "RCOG"}
+SCHEDULE_KINDS = {"setup", "learn", "holiday", "consolidate", "buffer", "mock", "revise", "taper"}
 
 PRACTICE_DOMAINS = {"Haemato-Oncology", "Haemostasis & Thrombosis", "Transfusion Medicine", "General Haematology"}
 GUIDELINE_CATEGORIES = {"Malignant Haematology", "Haemostasis & Thrombosis", "Transfusion Medicine", "General Haematology"}
@@ -211,6 +218,45 @@ def validate(guidelines, topics, questions, flashcards):
         raise SystemExit("Content validation FAILED:\n  " + "\n  ".join(errors))
 
 
+def validate_schedule(schedule, guidelines):
+    """content/schedule.json: the week-by-week study plan and the guidelines to read each week."""
+    errors = []
+    ids = {g["id"] for g in guidelines}
+    if not re.match(r"^\d{4}-\d{2}-\d{2}$", schedule.get("examDate", "")):
+        errors.append("schedule: examDate must be YYYY-MM-DD")
+    seen_items, prev = set(), None
+    for w in schedule.get("weeks", []):
+        tag = f"schedule week {w.get('week')}"
+        for k in ("week", "start", "kind", "phase", "topic"):
+            if w.get(k) in (None, ""):
+                errors.append(f"{tag}: missing {k}")
+        if w.get("kind") not in SCHEDULE_KINDS:
+            errors.append(f"{tag}: unknown kind {w.get('kind')!r}")
+        if w.get("domain") is not None and w["domain"] not in PRACTICE_DOMAINS:
+            errors.append(f"{tag}: unknown domain {w['domain']!r}")
+        if prev is not None and w.get("start", "") <= prev:
+            errors.append(f"{tag}: start dates must increase")
+        prev = w.get("start", "")
+        for it in w.get("items", []):
+            if it.get("id") in seen_items:
+                errors.append(f"{tag}: duplicate item id {it.get('id')!r}")
+            seen_items.add(it.get("id"))
+            if not KEBAB.match(it.get("id") or ""):
+                errors.append(f"{tag}: item id must be kebab-case: {it.get('id')!r}")
+            if it.get("source") not in SCHEDULE_SOURCES:
+                errors.append(f"{tag}: {it.get('id')}: unknown source {it.get('source')!r}")
+            url = it.get("url", "")
+            host = url.split("/")[2] if url.startswith("https://") else ""
+            if host not in SCHEDULE_HOSTS:
+                errors.append(f"{tag}: {it.get('id')}: link must be https on an approved site, got {url!r}")
+            if not isinstance(it.get("minutes"), int) or it["minutes"] <= 0:
+                errors.append(f"{tag}: {it.get('id')}: minutes must be a positive whole number")
+            if it.get("paperId") and it["paperId"] not in ids:
+                errors.append(f"{tag}: {it.get('id')}: paperId {it['paperId']!r} is not a paper in content/papers")
+    if errors:
+        raise SystemExit("Schedule validation FAILED:\n  " + "\n  ".join(errors))
+
+
 def lines(value):
     return "\n".join(value) if isinstance(value, list) else (value or "")
 
@@ -294,6 +340,10 @@ def build():
     questions, flashcards = load("questions"), load("flashcards")
     validate(guidelines, topics, questions, flashcards)
     payload = to_web(guidelines, topics, questions, flashcards)
+    if SCHEDULE.exists():
+        schedule = json.loads(SCHEDULE.read_text(encoding="utf-8"))
+        validate_schedule(schedule, guidelines)
+        payload["schedule"] = schedule
     js = (
         "// GENERATED FILE - DO NOT EDIT BY HAND.\n"
         "// Source of truth: content/*.json. Regenerate with: python3 scripts/build_web_content.py\n"
