@@ -57,7 +57,7 @@ const isoDay = v => (typeof v === 'string' && /^\d{4}-\d{2}-\d{2}/.test(v) ? v.s
 const text = (v, max) => String(v == null ? '' : v).slice(0, max);
 
 class NotionError extends Error {
-  constructor(status, message) { super(message); this.status = status; }
+  constructor(status, message, notionStatus) { super(message); this.status = status; this.notionStatus = notionStatus; }
 }
 
 function notionClient(env, fetchImpl) {
@@ -83,11 +83,47 @@ function notionClient(env, fetchImpl) {
         let message = data.message || `Notion returned ${res.status}.`;
         if (res.status === 401) message = 'Notion did not accept the integration token (NOTION_TOKEN).';
         if (res.status === 404) message = 'Notion could not find the database. Check NOTION_DATABASE_ID, and share the database with the integration (••• menu, Connections).';
-        throw new NotionError(502, message);
+        throw new NotionError(502, message, res.status);
       }
       return data;
     }
   };
+}
+
+// The 32-character ID from a bare ID, a dashed ID, or a Notion link such as
+// notion.so/workspace/Study-plan-<id>?v=<view>. The ID is the hex run at the end of the path,
+// so a title ending in a hex letter (Untitled, Table) is not taken as part of it.
+export function databaseIdFrom(value) {
+  const path = String(value || '').trim().split(/[?#]/)[0].replace(/\/+$/, '');
+  const dashed = path.match(/[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i);
+  if (dashed) return bare(dashed[0]);
+  const tail = path.match(/[0-9a-f]{32}$/i);
+  if (tail) return tail[0];
+  return bare(path);
+}
+
+const titleOf = db => (db.title || []).map(t => t.plain_text).join('') || 'Untitled';
+const bare = id => String(id || '').replace(/-/g, '');
+
+// The database to use. If NOTION_DATABASE_ID is not a database the integration can open (for
+// example it is the page that holds an inline database), looks through the databases shared
+// with the integration: a database inside that page, or else the only one shared, is used.
+async function resolveDatabase(call, dbId) {
+  try {
+    await call('GET', `/databases/${dbId}`);
+    return dbId;
+  } catch (e) {
+    if (!(e instanceof NotionError) || e.notionStatus !== 404) throw e;
+  }
+  const found = await call('POST', '/search', { filter: { property: 'object', value: 'database' }, page_size: 100 });
+  const dbs = (found.results || []).filter(d => !d.archived && !d.in_trash);
+  const inside = dbs.find(d => d.parent && bare(d.parent.page_id) === bare(dbId));
+  if (inside) return bare(inside.id);
+  if (dbs.length === 1) return bare(dbs[0].id);
+  if (!dbs.length) {
+    throw new NotionError(502, 'The Notion integration cannot see any database yet. In Notion, open the database as a full page, choose the ••• menu, then Connections, and add the integration.');
+  }
+  throw new NotionError(502, `NOTION_DATABASE_ID does not match a database the integration can open. It can see: ${dbs.map(titleOf).join(', ')}. Set NOTION_DATABASE_ID to the link of the one to use.`);
 }
 
 // Finds the title column and adds any missing sync columns. Returns the title column's name.
@@ -205,11 +241,11 @@ export async function handleNotion(request, env, fetchImpl = fetch) {
   try { body = await request.json(); } catch (e) { return json(400, { error: 'The request could not be read.' }); }
   const call = notionClient(env, fetchImpl);
   // Accepts the bare ID or the database's full Notion link.
-  const raw = String(env.NOTION_DATABASE_ID).replace(/-/g, '');
-  const dbId = (raw.match(/[0-9a-f]{32}/i) || [raw.trim()])[0];
+  const dbId = databaseIdFrom(env.NOTION_DATABASE_ID);
   try {
-    if (body.action === 'setup') return await setup(call, dbId, body);
-    if (body.action === 'sync') return await sync(call, dbId, body);
+    const id = await resolveDatabase(call, dbId);
+    if (body.action === 'setup') return await setup(call, id, body);
+    if (body.action === 'sync') return await sync(call, id, body);
     return json(400, { error: 'Unknown action.' });
   } catch (e) {
     if (e instanceof NotionError) return json(e.status, { error: e.message });

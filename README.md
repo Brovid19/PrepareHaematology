@@ -92,7 +92,7 @@ To turn it on:
 | Variable | Purpose |
 |---|---|
 | `NOTION_TOKEN` | The integration's secret (required) |
-| `NOTION_DATABASE_ID` | The database's ID, or just paste its link (required) |
+| `NOTION_DATABASE_ID` | The database's link or ID (required). If it points at the page holding the database, or at nothing the integration can open, the database shared with the integration is used, and the error names the ones it can see |
 | `NOTION_ACCESS_CODE` | Code typed in the app. If unset, `SYNTH_ACCESS_CODE` is used |
 
 4. In the app, open *Settings → Notion sync*, type the access code and press *Connect and sync now*. Do this on each device you use.
