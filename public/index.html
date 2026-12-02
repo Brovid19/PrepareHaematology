@@ -684,6 +684,33 @@
     .sp-week.past:not(.current) > summary { color: var(--text-muted); }
     .sp-week .sp-inner { padding: 0 14px 14px; }
     .sp-week .sp-sat { margin-top: 8px; font-size: var(--fs-sm); color: var(--text-muted); }
+    /* My day / My week on Today */
+    .my-plan { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 16px; margin-bottom: 16px; align-items: start; }
+    @media (max-width: 860px) { .my-plan { grid-template-columns: minmax(0, 1fr); } }
+    .my-plan > section { margin-bottom: 0; }
+    .my-day { border-color: var(--primary); box-shadow: 0 0 0 1px var(--primary), var(--shadow); }
+    .my-day .eyebrow, .my-week .eyebrow { font-size: var(--fs-sm); font-weight: 650; color: var(--primary); }
+    .md-blocks { list-style: none; display: flex; flex-direction: column; gap: 10px; margin-top: 12px; }
+    .md-block { border: 1px solid var(--card-border); border-radius: 10px; background: var(--surface); padding: 12px; }
+    .md-block-head { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .md-block-head .t { font-weight: 700; color: var(--text-strong); flex: 1 1 auto; }
+    .md-block-head .m { color: var(--text-muted); font-size: var(--fs-sm); white-space: nowrap; }
+    .md-block-head .btn { min-height: 36px; padding: 0 12px; }
+    .md-block > p { color: var(--text-muted); font-size: var(--fs-sm); margin-top: 4px; }
+    .md-block .sp-items { margin-top: 8px; }
+    .md-rest { margin-top: 10px; color: var(--text-muted); }
+    .md-foot { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; margin-top: 12px; font-size: var(--fs-sm); }
+    .mw-days { list-style: none; display: flex; flex-direction: column; gap: 6px; margin-top: 10px; }
+    .mw-days li { display: grid; grid-template-columns: 3.4em minmax(0, 1fr); gap: 10px; padding: 8px 10px; border-radius: 10px; border: 1px solid var(--card-border); background: var(--surface); }
+    .mw-days li.today { border-color: var(--primary); box-shadow: 0 0 0 1px var(--primary); }
+    .mw-days li.past { opacity: 0.7; }
+    .mw-days .d { font-weight: 750; color: var(--text-strong); line-height: 1.2; }
+    .mw-days .d small { display: block; font-weight: 500; color: var(--text-muted); font-size: var(--fs-xs); }
+    .mw-days .what { font-size: var(--fs-sm); min-width: 0; }
+    .mw-days .what .k { font-weight: 650; color: var(--text-strong); }
+    .mw-days .what ul { list-style: none; margin-top: 2px; }
+    .mw-days .what li { display: block; border: 0; padding: 0; background: none; box-shadow: none; color: var(--text-muted); overflow-wrap: anywhere; }
+    .mw-days .what li.done { text-decoration: line-through; }
     .topic-row { padding: 14px 0; border-bottom: 1px solid var(--card-border); }
     .topic-row:last-of-type { border-bottom: none; }
     .topic-row .head { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
@@ -772,6 +799,10 @@
   <main id="main" tabindex="-1">
     <!-- TAB 1: TODAY -->
     <div id="tab-dashboard" class="tab-panel active">
+      <div class="my-plan" id="my-plan" hidden>
+        <section class="card my-day" id="my-day" aria-labelledby="my-day-title"></section>
+        <section class="card my-week" id="my-week" aria-labelledby="my-week-title"></section>
+      </div>
       <div class="today-grid">
         <section class="next-step" aria-labelledby="next-step-title">
           <span class="eyebrow" id="next-step-eyebrow">Your next step</span>
@@ -793,8 +824,6 @@
         <div class="stat-card"><div class="stat-value" id="dash-mastered-count">0</div><div class="stat-label">Cards mastered (21+ day interval)</div></div>
         <div class="stat-card"><div class="stat-value" id="dash-retention-rate">—</div><div class="stat-label">Recall rate, last 50 reviews</div></div>
       </div>
-
-      <section class="card" id="plan-week" aria-labelledby="plan-week-title" hidden></section>
 
       <section class="card" id="exam-plan" aria-labelledby="exam-plan-title"></section>
 
@@ -1019,6 +1048,16 @@
             <button class="btn btn-primary" onclick="setExamDate(document.getElementById('setting-exam-date').value)">Save date</button>
             <button class="btn btn-secondary" onclick="setExamDate('')">Clear</button>
           </div>
+        </div>
+
+        <!-- Study days -->
+        <div class="card">
+          <h4 style="margin-bottom:4px;">Study days</h4>
+          <p style="color:var(--text-muted); font-size:var(--fs-sm); margin-bottom:12px;">My day and My week skip your on-call day and share that week's reading across your other study days. On an on-call weekend or a day you can't study, use "I can't study today" on My day.</p>
+          <label class="form-label" for="setting-oncall-day">Weekly on-call day</label>
+          <select class="form-input" id="setting-oncall-day" style="max-width:220px;" onchange="setOnCallDay(this.value)">
+            <option value="">Varies or none</option><option value="1">Monday</option><option value="2">Tuesday</option><option value="3">Wednesday</option><option value="4">Thursday</option><option value="5">Friday</option>
+          </select>
         </div>
 
         <!-- Study preferences -->
@@ -1442,7 +1481,7 @@
       const masteredCards = flashcards.filter(c => (c.intervalDays || 1) >= 21);
 
       document.getElementById('dash-due-count').innerText = dueCards.length;
-      renderPlanWeek();
+      renderMyPlan();
       renderToday(dueCards.length);
       document.getElementById('dash-mastered-count').innerText = masteredCards.length;
       const dailyGoal = parseInt(localStorage.getItem('prepare_haem_dailyGoal')) || 20;
@@ -1692,10 +1731,14 @@
                minsLeft: w.items.filter(it => !planDone.has(it.id)).reduce((a, it) => a + it.minutes, 0) };
     }
     function togglePlanItem(id, checked) {
-      if (checked) planDone.add(id); else planDone.delete(id);
-      try { localStorage.setItem(PLAN_DONE_KEY, JSON.stringify([...planDone])); } catch (e) {}
+      if (checked) { planDone.add(id); planDoneOn[id] = isoDay(Date.now()); }
+      else { planDone.delete(id); delete planDoneOn[id]; }
+      try {
+        localStorage.setItem(PLAN_DONE_KEY, JSON.stringify([...planDone]));
+        localStorage.setItem(PLAN_DONE_ON_KEY, JSON.stringify(planDoneOn));
+      } catch (e) {}
       if (document.getElementById('tab-plan').classList.contains('active')) renderStudyPlan(true);
-      renderPlanWeek();
+      renderMyPlan();
     }
     function planItemHtml(it) {
       const done = planDone.has(it.id);
@@ -1714,32 +1757,189 @@
       </li>`;
     }
 
-    // Today tab: this week's topic and reading.
-    function renderPlanWeek() {
-      const el = document.getElementById('plan-week');
-      if (!el) return;
-      if (!SCHEDULE || !SCHEDULE.weeks.length) { el.hidden = true; return; }
-      el.hidden = false;
-      const i = currentPlanWeekIndex();
-      if (i < 0) {
+
+    // ================= My day / My week =================
+    // Each study day follows the plan's day pattern (weekday: flashcards, reading, questions;
+    // Saturday: questions, essay, reading catch-up). The week's unread guidelines are shared out
+    // in order across the study days left this week, so a missed day rolls forward on its own.
+    const PLAN_DONE_ON_KEY = 'prepare_haem_planDoneOn';
+    const PLAN_OFF_KEY = 'prepare_haem_offDays';
+    let planDoneOn = readJson(PLAN_DONE_ON_KEY, {}) || {};
+    let planOffDays = new Set(readJson(PLAN_OFF_KEY, []) || []);
+    const DAY_NAMES = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+
+    function isoDay(t) { const d = new Date(t); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; }
+    function addDays(iso, n) { const d = planDateOf(iso); d.setDate(d.getDate() + n); return isoDay(d.getTime()); }
+    function getOnCallDay() { const v = parseInt(localStorage.getItem('prepare_haem_onCallDay'), 10); return v >= 1 && v <= 5 ? v : null; }
+    function setOnCallDay(v) { saveAppSetting('onCallDay', v || ''); renderMyPlan(); toast(v ? `On-call day set to ${planDateOf('2027-01-0' + (3 + Number(v))).toLocaleDateString('en-GB', { weekday: 'long' })}` : 'On-call day cleared'); }
+    function leaveOn(iso) { return (SCHEDULE && SCHEDULE.leave || []).find(l => iso >= l.from && iso <= l.to) || null; }
+    function weekIndexFor(iso) {
+      if (!SCHEDULE) return -1;
+      let idx = -1;
+      SCHEDULE.weeks.forEach((w, i) => { if (w.start <= iso) idx = i; });
+      return idx;
+    }
+    // What kind of day is it? study | saturday | leave | sunday | oncall | off | before | after
+    function dayKind(iso) {
+      if (!SCHEDULE || !SCHEDULE.weeks.length) return 'none';
+      if (iso < SCHEDULE.weeks[0].start) return 'before';
+      if (iso > SCHEDULE.examDate) return 'after';
+      if (leaveOn(iso)) return 'leave';
+      const dow = planDateOf(iso).getDay();
+      if (dow === 0) return 'sunday';
+      if (planOffDays.has(iso)) return 'off';
+      if (dow === 6) return 'saturday';
+      if (dow === getOnCallDay()) return 'oncall';
+      return 'study';
+    }
+    function readingMinutes(kind) {
+      const pat = (SCHEDULE && SCHEDULE.dayPlan) || {};
+      const blocks = kind === 'saturday' ? pat.saturday : pat.weekday;
+      const r = (blocks || []).find(b => b.kind === 'reading');
+      return r ? r.minutes : (kind === 'saturday' ? 75 : 70);
+    }
+    // Days (Mon..Sun, clipped to the plan week) with the guidelines each one holds.
+    function planWeekDays(wi, todayIso) {
+      const w = SCHEDULE.weeks[wi];
+      const next = SCHEDULE.weeks[wi + 1];
+      const monday = addDays(w.start, -((planDateOf(w.start).getDay() + 6) % 7));
+      const days = [];
+      for (let k = 0; k < 7; k++) {
+        const iso = addDays(monday, k);
+        if (iso < w.start || (next && iso >= next.start)) continue;
+        days.push({ iso, kind: dayKind(iso), items: [] });
+      }
+      // Already read: shown on the day they were ticked (or today, if ticked in an earlier week).
+      w.items.filter(it => planDone.has(it.id)).forEach(it => {
+        const on = planDoneOn[it.id];
+        const d = days.find(x => x.iso === on) || days.find(x => x.iso === todayIso);
+        if (d) d.items.push(it);
+      });
+      // Still to read: share out from today (or the week's start, for a future week).
+      const open = days.filter(d => d.iso >= todayIso && (d.kind === 'study' || d.kind === 'saturday'));
+      const todo = w.items.filter(it => !planDone.has(it.id));
+      // Never double up: what does not fit in the days left carries over to a buffer week.
+      let di = 0, used = 0;
+      const unplaced = [];
+      todo.forEach(it => {
+        while (di < open.length && used > 0 && used + it.minutes > readingMinutes(open[di].kind) + 15) { di++; used = 0; }
+        if (di >= open.length) { unplaced.push(it); return; }
+        open[di].items.push(it); used += it.minutes;
+      });
+      return { week: w, days, unplaced };
+    }
+    function toggleOffToday(iso) {
+      if (planOffDays.has(iso)) planOffDays.delete(iso); else planOffDays.add(iso);
+      try { localStorage.setItem(PLAN_OFF_KEY, JSON.stringify([...planOffDays])); } catch (e) {}
+      renderMyPlan();
+    }
+    function startPlanQuestions(domain) {
+      practiceSetup.domain = domain && practiceQuestions.some(q => q.domain === domain) ? domain : 'All';
+      switchTab('practice');
+      renderPracticeSetup();
+    }
+    function fmtDay(iso) { return planDateOf(iso).toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long' }); }
+    function nextStudyDay(fromIso) {
+      for (let k = 1; k <= 60; k++) {
+        const iso = addDays(fromIso, k);
+        const kd = dayKind(iso);
+        if (kd === 'study' || kd === 'saturday') return iso;
+        if (kd === 'after') return null;
+      }
+      return null;
+    }
+
+    function renderMyPlan() {
+      const wrap = document.getElementById('my-plan');
+      if (!wrap) return;
+      if (!SCHEDULE || !SCHEDULE.weeks.length) { wrap.hidden = true; return; }
+      wrap.hidden = false;
+      const today = isoDay(Date.now());
+      const kind = dayKind(today);
+      const dayEl = document.getElementById('my-day');
+      const weekEl = document.getElementById('my-week');
+      if (kind === 'before' || kind === 'after') {
         const first = SCHEDULE.weeks[0];
-        el.innerHTML = `<h3 id="plan-week-title" style="font-size:var(--fs-lg);">Your study plan starts ${esc(fmtPlanDate(first.start, true))}</h3>
-          <p class="sp-meta">${esc(first.topic)}</p>
-          <button class="btn btn-secondary" style="margin-top:10px;" onclick="switchTab('plan')">See the whole plan</button>`;
+        dayEl.innerHTML = `<span class="eyebrow">My day</span><h2 id="my-day-title" style="font-size:var(--fs-xl);">${kind === 'before' ? `Your plan starts ${esc(fmtDay(first.start))}` : 'Your study plan has finished'}</h2>
+          <p class="md-rest">${kind === 'before' ? esc(first.topic) : 'Good luck with the exam.'}</p>`;
+        weekEl.innerHTML = `<span class="eyebrow">My week</span><p class="md-rest"><button class="link-btn" onclick="switchTab('plan')">See the whole plan</button></p>`;
         return;
       }
-      const w = SCHEDULE.weeks[i];
-      const c = planItemCounts(w);
-      const label = w.week === 0 ? 'Set-up week' : `Week ${w.week}`;
-      el.innerHTML = `
-        <div class="plan-head">
-          <h3 id="plan-week-title" style="font-size:var(--fs-lg);">This week: ${esc(label)}</h3>
-          <span class="badge badge-primary">${esc(w.phase)}</span>
-        </div>
-        <p style="margin-top:4px;">${esc(w.topic)}</p>
-        <p class="sp-meta">${c.total ? `${c.done} of ${c.total} read · ${c.minsLeft ? planMinutes(c.minsLeft) + ' of reading left' : 'reading done'}` : esc(w.note || 'No set reading this week')}${w.saturday ? ` · Saturday: ${esc(w.saturday)}` : ''}</p>
-        ${c.total ? `<ul class="sp-items">${w.items.map(planItemHtml).join('')}</ul>` : ''}
-        <button class="btn btn-secondary" style="margin-top:12px;" onclick="switchTab('plan')">See the whole plan</button>`;
+      const wi = weekIndexFor(today);
+      const plan = planWeekDays(wi, today);
+      const w = plan.week;
+      const todayRow = plan.days.find(d => d.iso === today) || { items: [], kind };
+      const weekLabel = w.week === 0 ? 'Set-up week' : `Week ${w.week}`;
+      const due = flashcards.filter(c => (c.dueDate || 0) <= Date.now()).length;
+      const lv = leaveOn(today);
+
+      // ---- My day ----
+      let body;
+      const restMsg = {
+        leave: `${lv ? esc(lv.label) : 'Leave'} until ${esc(fmtDay(lv ? lv.to : today))}. No study today.`,
+        sunday: 'Rest day. A 10-minute flashcard review is optional, never required.',
+        oncall: 'On-call day: rest. If it is quiet, 10 minutes of flashcards is optional.',
+        off: 'Marked as a day off. Today’s reading has moved to your next study days.'
+      }[kind];
+      if (restMsg) {
+        const nx = nextStudyDay(today);
+        body = `<p class="md-rest">${restMsg}</p>${nx ? `<p class="md-rest">Next study day: ${esc(fmtDay(nx))}.</p>` : ''}`;
+      } else {
+        const pat = (SCHEDULE.dayPlan && (kind === 'saturday' ? SCHEDULE.dayPlan.saturday : SCHEDULE.dayPlan.weekday)) || [];
+        const readItems = todayRow.items;
+        const readMins = readItems.filter(it => !planDone.has(it.id)).reduce((a, it) => a + it.minutes, 0);
+        const blocks = pat.map(b => {
+          if (b.kind === 'flashcards') return `<li class="md-block"><div class="md-block-head"><span class="t">Flashcards</span><span class="m">${b.minutes} min</span>
+              <button class="btn btn-secondary" onclick="setSessionMode('DUE_FOR_REVIEW'); switchTab('flashcards')">Review</button></div>
+              <p>${due ? `${due} card${due === 1 ? '' : 's'} due. Due reviews first, then new cards for this week’s topic.` : 'Nothing due. Add or learn new cards for this week’s topic.'}</p></li>`;
+          if (b.kind === 'questions') return `<li class="md-block"><div class="md-block-head"><span class="t">Questions</span><span class="m">${b.minutes} min</span>
+              <button class="btn btn-secondary" onclick="startPlanQuestions(${w.domain ? `'${esc(w.domain)}'` : 'null'})">Practise</button></div>
+              <p>${kind === 'saturday' ? 'Mixed questions on this week’s topic and older topics.' : `About 20 questions${w.domain ? ' on ' + esc(w.domain) : ''}, reading every explanation.`}</p></li>`;
+          if (b.kind === 'essay') return `<li class="md-block"><div class="md-block-head"><span class="t">Saturday task</span><span class="m">${b.minutes} min</span></div>
+              <p>${esc(w.saturday || 'One timed essay')}</p></li>`;
+          if (b.kind === 'reading') {
+            const title = kind === 'saturday' ? 'Guideline catch-up' : 'Guideline reading';
+            const list = readItems.length ? `<ul class="sp-items">${readItems.map(planItemHtml).join('')}</ul>` : '';
+            const none = readItems.length ? '' : `<p>${w.items.length ? 'This week’s guidelines are done. Use the time for textbook background or weak flashcards.' : esc(w.note || w.topic)}</p>`;
+            return `<li class="md-block"><div class="md-block-head"><span class="t">${title}</span><span class="m">${readItems.length ? (readMins ? planMinutes(readMins) + ' left' : 'done') : b.minutes + ' min'}</span></div>${list}${none}</li>`;
+          }
+          return '';
+        }).join('');
+        const total = pat.reduce((a, b) => a + b.minutes, 0);
+        body = `<p class="sp-meta">${esc(weekLabel)}: ${esc(w.topic)} · about ${esc(planMinutes(total))} today</p><ul class="md-blocks">${blocks}</ul>`;
+      }
+      const canToggleOff = kind === 'study' || kind === 'saturday' || kind === 'off';
+      dayEl.innerHTML = `
+        <span class="eyebrow">My day</span>
+        <h2 id="my-day-title" style="font-size:var(--fs-xl);">${esc(fmtDay(today))}</h2>
+        ${body}
+        <div class="md-foot">
+          ${canToggleOff ? `<button class="link-btn" onclick="toggleOffToday('${today}')">${kind === 'off' ? 'I can study today after all' : 'I can’t study today (on call or unwell)'}</button>` : ''}
+        </div>`;
+
+      // ---- My week ----
+      const kindLabel = { study: 'Study', saturday: 'Saturday block', leave: 'Leave', sunday: 'Rest', oncall: 'On call', off: 'Day off' };
+      const readTotal = w.items.reduce((a, it) => a + it.minutes, 0);
+      const readDone = w.items.filter(it => planDone.has(it.id)).length;
+      weekEl.innerHTML = `
+        <span class="eyebrow">My week</span>
+        <h2 id="my-week-title" style="font-size:var(--fs-xl);">${esc(weekLabel)}</h2>
+        <p style="margin-top:2px;">${esc(w.topic)}</p>
+        <p class="sp-meta">${w.items.length ? `${readDone} of ${w.items.length} guidelines read · ${esc(planMinutes(readTotal))} of reading this week` : esc(w.phase)}</p>
+        <ul class="mw-days">
+          ${plan.days.map(d => {
+            const dt = planDateOf(d.iso);
+            const studyDay = d.kind === 'study' || d.kind === 'saturday';
+            const items = d.items.length ? `<ul>${d.items.map(it => `<li class="${planDone.has(it.id) ? 'done' : ''}">${esc(it.title)} (${it.minutes} min)</li>`).join('')}</ul>` : '';
+            const extra = studyDay && !d.items.length ? `<ul><li>${d.iso < today && w.items.length ? 'No guidelines ticked off' : (d.kind === 'saturday' ? esc(w.saturday || 'Questions and essay') : (w.items.length ? 'Questions, flashcards and textbook background' : esc(w.topic)))}</li></ul>` : '';
+            return `<li class="${d.iso === today ? 'today' : ''}${d.iso < today ? ' past' : ''}">
+              <span class="d">${DAY_NAMES[dt.getDay()]}<small>${dt.getDate()} ${dt.toLocaleDateString('en-GB', { month: 'short' })}</small></span>
+              <span class="what"><span class="k">${esc(kindLabel[d.kind] || '')}${d.iso === today ? ' · today' : ''}</span>${items}${extra}</span>
+            </li>`;
+          }).join('')}
+        </ul>
+        ${plan.unplaced.length ? `<p class="sp-meta" style="margin-top:8px;">Carried over (no room left this week, so don\u2019t double up): ${plan.unplaced.map(it => esc(it.title)).join(', ')}. Catch up in your next buffer week.</p>` : ''}
+        <div class="md-foot"><button class="btn btn-secondary" onclick="switchTab('plan')">See the whole plan</button></div>`;
     }
 
     // Learn › Study plan: every week, current week open.
@@ -1773,7 +1973,7 @@
             <summary><span class="sp-wk">${esc(label)}</span><span class="sp-topic">${esc(w.topic)}</span>
               <span class="sp-count">${esc(fmtPlanDate(w.start))}${c.total ? ` · ${c.done}/${c.total} read` : ''}${i === cur ? ' · this week' : ''}</span></summary>
             <div class="sp-inner">
-              <span class="badge ${w.kind === 'holiday' || w.kind === 'buffer' ? 'badge-amber' : (w.kind === 'mock' ? 'badge-red' : 'badge-blue')}">${esc(w.phase)}</span>
+              <span class="badge ${w.kind === 'leave' || w.kind === 'buffer' ? 'badge-amber' : (w.kind === 'mock' ? 'badge-red' : 'badge-blue')}">${esc(w.phase)}</span>
               ${c.total ? `<ul class="sp-items">${w.items.map(planItemHtml).join('')}</ul>` : ''}
               ${w.note ? `<p class="sp-sat">${esc(w.note)}</p>` : ''}
               ${w.saturday ? `<p class="sp-sat">Saturday: ${esc(w.saturday)}</p>` : ''}
@@ -4028,6 +4228,8 @@
           const loc = document.getElementById('setting-voice-locale');
           if (loc) loc.value = savedLocale;
         }
+        const onCallSel = document.getElementById('setting-oncall-day');
+        if (onCallSel) onCallSel.value = localStorage.getItem('prepare_haem_onCallDay') || '';
         const savedExam = localStorage.getItem('prepare_haem_examDate');
         const examInput = document.getElementById('setting-exam-date');
         if (examInput && savedExam) examInput.value = savedExam;

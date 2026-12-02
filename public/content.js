@@ -7317,6 +7317,58 @@ window.PREPARE_CONTENT = {
   "examDate": "2027-09-21",
   "examDateIsEstimate": true,
   "examNote": "Autumn 2027 dates were not published when this plan was made. 21 Sep 2027 is an estimate (it could be 28 Sep). Check the RCPath examinations calendar and the application window (estimated late May to early July 2027).",
+  "leave": [
+   {
+    "from": "2026-12-05",
+    "to": "2026-12-16",
+    "label": "Leave"
+   },
+   {
+    "from": "2026-12-23",
+    "to": "2026-12-28",
+    "label": "Christmas leave"
+   },
+   {
+    "from": "2027-02-16",
+    "to": "2027-02-23",
+    "label": "February leave"
+   },
+   {
+    "from": "2027-03-25",
+    "to": "2027-03-29",
+    "label": "Easter leave"
+   }
+  ],
+  "dayPlan": {
+   "weekday": [
+    {
+     "kind": "flashcards",
+     "minutes": 20
+    },
+    {
+     "kind": "reading",
+     "minutes": 70
+    },
+    {
+     "kind": "questions",
+     "minutes": 30
+    }
+   ],
+   "saturday": [
+    {
+     "kind": "questions",
+     "minutes": 30
+    },
+    {
+     "kind": "essay",
+     "minutes": 45
+    },
+    {
+     "kind": "reading",
+     "minutes": 75
+    }
+   ]
+  },
   "weeklyPattern": [
    "Four weekdays, 2 h each: 20 min flashcards, 70 min guideline reading, 30 min questions",
    "Saturday, 2.5 h: 30 min questions, 45 min essay practice, 75 min guideline catch-up",
@@ -7329,17 +7381,27 @@ window.PREPARE_CONTENT = {
     "kind": "setup",
     "phase": "Set-up",
     "domain": null,
-    "topic": "Download past papers and the sample MCQ/EMQs; tag app decks by the four areas",
-    "saturday": "Untimed baseline: 30 mixed app questions, note weakest area",
+    "topic": "Download past papers and the sample MCQ/EMQs; tag app decks by the four areas (study Wed to Fri; leave from Sat 5 Dec)",
+    "saturday": "Off (leave)",
     "items": []
    },
    {
     "week": 1,
     "start": "2026-12-07",
+    "kind": "leave",
+    "phase": "Leave",
+    "domain": null,
+    "topic": "Leave (5 to 16 December): no study",
+    "saturday": "Off",
+    "items": []
+   },
+   {
+    "week": 2,
+    "start": "2026-12-14",
     "kind": "learn",
     "phase": "Learn: Onc",
     "domain": "Haemato-Oncology",
-    "topic": "MPN I: polycythaemia vera, essential thrombocythaemia, reactive thrombocytosis, eosinophilia",
+    "topic": "MPN I: polycythaemia vera, essential thrombocythaemia, reactive thrombocytosis, eosinophilia (leave until Wed 16; study Thu, Fri and Sat)",
     "saturday": "Week recap questions",
     "items": [
      {
@@ -7377,13 +7439,13 @@ window.PREPARE_CONTENT = {
     ]
    },
    {
-    "week": 2,
-    "start": "2026-12-14",
+    "week": 3,
+    "start": "2026-12-21",
     "kind": "learn",
     "phase": "Learn: Onc",
     "domain": "Haemato-Oncology",
-    "topic": "MPN II: myelofibrosis; molecular testing in MPN and MDS/MPN",
-    "saturday": "Week recap questions",
+    "topic": "MPN II: myelofibrosis (study Mon and Tue; leave from Wed 23 to Mon 28 Dec)",
+    "saturday": "Off (leave)",
     "items": [
      {
       "id": "diagnosis-and-evaluation-of-prognosis-of-myelofibrosis",
@@ -7400,7 +7462,18 @@ window.PREPARE_CONTENT = {
       "type": "guideline",
       "url": "https://b-s-h.org.uk/guidelines/guidelines/the-management-of-myelofibrosis-a-british-society-for-haematology-guideline",
       "minutes": 75
-     },
+     }
+    ]
+   },
+   {
+    "week": 4,
+    "start": "2026-12-28",
+    "kind": "learn",
+    "phase": "Learn: Onc",
+    "domain": "Haemato-Oncology",
+    "topic": "Molecular testing in MPN and MDS/MPN; MDS; AML diagnosis (Mon 28 still leave, so start Tue)",
+    "saturday": "First timed essay (onc)",
+    "items": [
      {
       "id": "use-of-genetic-tests-to-diagnose-and-manage-patients-with-my",
       "title": "Genetic tests in MPN and MDS/MPN",
@@ -7408,38 +7481,7 @@ window.PREPARE_CONTENT = {
       "type": "guideline",
       "url": "https://b-s-h.org.uk/guidelines/guidelines/use-of-genetic-tests-to-diagnose-and-manage-patients-with-myeloproliferative-and-myeloproliferativemyelodysplastic-neoplasms-and-related-disorders",
       "minutes": 60
-     }
-    ]
-   },
-   {
-    "week": 3,
-    "start": "2026-12-21",
-    "kind": "holiday",
-    "phase": "Holiday",
-    "domain": null,
-    "topic": "December holiday: no study",
-    "saturday": "Off",
-    "items": []
-   },
-   {
-    "week": 4,
-    "start": "2026-12-28",
-    "kind": "holiday",
-    "phase": "Holiday",
-    "domain": null,
-    "topic": "December holiday: no study",
-    "saturday": "Off",
-    "items": []
-   },
-   {
-    "week": 5,
-    "start": "2027-01-04",
-    "kind": "learn",
-    "phase": "Learn: Onc",
-    "domain": "Haemato-Oncology",
-    "topic": "MDS and MDS/MPN; AML diagnosis",
-    "saturday": "First timed essay (onc)",
-    "items": [
+     },
      {
       "id": "guidelines-for-the-diagnosis-and-evaluation-of-prognosis-of",
       "title": "MDS: diagnosis and prognosis",
@@ -7468,8 +7510,8 @@ window.PREPARE_CONTENT = {
     ]
    },
    {
-    "week": 6,
-    "start": "2027-01-11",
+    "week": 5,
+    "start": "2027-01-04",
     "kind": "learn",
     "phase": "Learn: Onc",
     "domain": "Haemato-Oncology",
@@ -7512,8 +7554,8 @@ window.PREPARE_CONTENT = {
     ]
    },
    {
-    "week": 7,
-    "start": "2027-01-18",
+    "week": 6,
+    "start": "2027-01-11",
     "kind": "learn",
     "phase": "Learn: Onc",
     "domain": "Haemato-Oncology",
@@ -7555,8 +7597,8 @@ window.PREPARE_CONTENT = {
     ]
    },
    {
-    "week": 8,
-    "start": "2027-01-25",
+    "week": 7,
+    "start": "2027-01-18",
     "kind": "learn",
     "phase": "Learn: Onc",
     "domain": "Haemato-Oncology",
@@ -7599,8 +7641,8 @@ window.PREPARE_CONTENT = {
     ]
    },
    {
-    "week": 9,
-    "start": "2027-02-01",
+    "week": 8,
+    "start": "2027-01-25",
     "kind": "learn",
     "phase": "Learn: Onc",
     "domain": "Haemato-Oncology",
@@ -7634,13 +7676,13 @@ window.PREPARE_CONTENT = {
     ]
    },
    {
-    "week": 10,
-    "start": "2027-02-08",
+    "week": 9,
+    "start": "2027-02-01",
     "kind": "learn",
     "phase": "Learn: Onc",
     "domain": "Haemato-Oncology",
-    "topic": "Lymphomas II: follicular, mantle cell, mature T- and NK-cell (short week before holiday)",
-    "saturday": "Off (holiday starts Sat 13 Feb)",
+    "topic": "Lymphomas II: follicular, mantle cell, mature T- and NK-cell",
+    "saturday": "Essay (onc)",
     "items": [
      {
       "id": "guideline-on-the-investigation-and-management-of-follicular",
@@ -7669,22 +7711,12 @@ window.PREPARE_CONTENT = {
     ]
    },
    {
-    "week": 11,
-    "start": "2027-02-15",
-    "kind": "holiday",
-    "phase": "Holiday",
-    "domain": null,
-    "topic": "February holiday: no study",
-    "saturday": "Off",
-    "items": []
-   },
-   {
-    "week": 12,
-    "start": "2027-02-22",
+    "week": 10,
+    "start": "2027-02-08",
     "kind": "learn",
     "phase": "Learn: Onc",
     "domain": "Haemato-Oncology",
-    "topic": "CNS lymphoma and CNS prophylaxis; high-risk myeloma (Mon 22 still holiday, so start Tue)",
+    "topic": "CNS lymphoma and CNS prophylaxis; high-risk myeloma",
     "saturday": "Essay (onc)",
     "items": [
      {
@@ -7722,12 +7754,22 @@ window.PREPARE_CONTENT = {
     ]
    },
    {
-    "week": 13,
-    "start": "2027-03-01",
+    "week": 11,
+    "start": "2027-02-15",
+    "kind": "leave",
+    "phase": "Leave",
+    "domain": null,
+    "topic": "Leave (Tue 16 to Tue 23 February). Mon 15: catch-up or flashcards only",
+    "saturday": "Off",
+    "items": []
+   },
+   {
+    "week": 12,
+    "start": "2027-02-22",
     "kind": "learn",
     "phase": "Learn: H&T",
     "domain": "Haemostasis & Thrombosis",
-    "topic": "Platelet disorders: HIT, TTP and TMAs, inherited platelet disorders; ITP from textbook",
+    "topic": "Platelet disorders: HIT, TTP and TMAs, inherited platelet disorders; ITP from textbook (leave until Tue 23; study Wed to Sat)",
     "saturday": "Review onc: half of the RCPath sample questions, untimed",
     "items": [
      {
@@ -7757,8 +7799,8 @@ window.PREPARE_CONTENT = {
     ]
    },
    {
-    "week": 14,
-    "start": "2027-03-08",
+    "week": 13,
+    "start": "2027-03-01",
     "kind": "learn",
     "phase": "Learn: H&T",
     "domain": "Haemostasis & Thrombosis",
@@ -7800,8 +7842,8 @@ window.PREPARE_CONTENT = {
     ]
    },
    {
-    "week": 15,
-    "start": "2027-03-15",
+    "week": 14,
+    "start": "2027-03-08",
     "kind": "learn",
     "phase": "Learn: H&T",
     "domain": "Haemostasis & Thrombosis",
@@ -7835,13 +7877,13 @@ window.PREPARE_CONTENT = {
     ]
    },
    {
-    "week": 16,
-    "start": "2027-03-22",
+    "week": 15,
+    "start": "2027-03-15",
     "kind": "learn",
     "phase": "Learn: H&T",
     "domain": "Haemostasis & Thrombosis",
-    "topic": "Anticoagulants and coagulation lab tests (short week: finish by Thu; Easter from Fri 26)",
-    "saturday": "Off (Easter)",
+    "topic": "Anticoagulants, coagulation lab tests and acquired coagulation inhibitors",
+    "saturday": "Essay (H&T)",
     "items": [
      {
       "id": "oral-anticoagulation-with-warfarin-4th-edition",
@@ -7858,18 +7900,7 @@ window.PREPARE_CONTENT = {
       "type": "guideline",
       "url": "https://b-s-h.org.uk/guidelines/guidelines/guideline-on-laboratory-aspects-of-assays-used-in-haemostasis-and-thrombosis",
       "minutes": 75
-     }
-    ]
-   },
-   {
-    "week": 17,
-    "start": "2027-03-29",
-    "kind": "learn",
-    "phase": "Learn: H&T",
-    "domain": "Haemostasis & Thrombosis",
-    "topic": "Acquired bleeding: acquired inhibitors, DIC, bleeding on antithrombotics (Easter Monday off, start Tue)",
-    "saturday": "Essay (H&T)",
-    "items": [
+     },
      {
       "id": "bjh-70200",
       "title": "Acquired coagulation factor inhibitors (2025)",
@@ -7877,7 +7908,18 @@ window.PREPARE_CONTENT = {
       "type": "guideline",
       "url": "https://onlinelibrary.wiley.com/doi/epdf/10.1111/bjh.70200",
       "minutes": 60
-     },
+     }
+    ]
+   },
+   {
+    "week": 16,
+    "start": "2027-03-22",
+    "kind": "learn",
+    "phase": "Learn: H&T",
+    "domain": "Haemostasis & Thrombosis",
+    "topic": "Acquired bleeding: DIC, bleeding on antithrombotics (short week: study Mon to Wed; Easter leave from Thu 25 to Mon 29)",
+    "saturday": "Off (leave)",
+    "items": [
      {
       "id": "guidelines-for-the-diagnosis-and-management-of-disseminated",
       "title": "DIC",
@@ -7897,12 +7939,12 @@ window.PREPARE_CONTENT = {
     ]
    },
    {
-    "week": 18,
-    "start": "2027-04-05",
+    "week": 17,
+    "start": "2027-03-29",
     "kind": "learn",
     "phase": "Learn: H&T",
     "domain": "Haemostasis & Thrombosis",
-    "topic": "Thrombosis: thrombophilia, APS, cancer-associated VTE",
+    "topic": "Thrombosis: thrombophilia, APS, cancer-associated VTE (Easter Monday still leave, so start Tue)",
     "saturday": "Essay (H&T)",
     "items": [
      {
@@ -7938,6 +7980,16 @@ window.PREPARE_CONTENT = {
       "minutes": 20
      }
     ]
+   },
+   {
+    "week": 18,
+    "start": "2027-04-05",
+    "kind": "buffer",
+    "phase": "Buffer",
+    "domain": null,
+    "topic": "Catch-up: finish any haem-onc or H&T guidelines you missed, then flashcards and mixed questions",
+    "saturday": "Timed essay (H&T) or catch-up",
+    "items": []
    },
    {
     "week": 19,
