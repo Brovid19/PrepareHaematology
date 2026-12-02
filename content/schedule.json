@@ -261,6 +261,13 @@
           "type": "guideline",
           "url": "https://b-s-h.org.uk/guidelines/guidelines/updated-guidelines-for-the-diagnosis-and-management-of-tumour-lysis-syndrome-in-adults-and-children",
           "minutes": 45
+        },
+        {
+          "id": "textbook-chemotherapy-agents-mechanisms-and-toxicities",
+          "title": "Chemotherapy agents: mechanisms and toxicities",
+          "source": "Textbook",
+          "type": "textbook",
+          "minutes": 30
         }
       ]
     },
@@ -272,7 +279,7 @@
       "kind": "learn",
       "phase": "Learn: Onc",
       "domain": "Haemato-Oncology",
-      "topic": "CLL, hairy cell leukaemia and marginal zone lymphoma",
+      "topic": "CLL, hairy cell leukaemia and marginal zone lymphoma; on your spare weekday, APL and ALL from textbook (from week 5)",
       "saturday": "Essay (onc)",
       "items": [
         {
@@ -306,6 +313,14 @@
           "type": "guideline",
           "url": "https://b-s-h.org.uk/guidelines/guidelines/diagnosis-and-management-of-marginal-zone-lymphomas",
           "minutes": 60
+        },
+        {
+          "id": "textbook-apl-and-all",
+          "title": "APL and ALL",
+          "source": "Textbook",
+          "type": "textbook",
+          "minutes": 45,
+          "movedFrom": 5
         }
       ]
     },
@@ -354,6 +369,13 @@
           "url": "https://b-s-h.org.uk/guidelines/guidelines/early-diagnosis-of-al-amyloidosis-in-haematology-cardiology-neurology-renal-and-general-clinics-guideline",
           "minutes": 45,
           "paperId": "bsh_amyloidosis_2026"
+        },
+        {
+          "id": "textbook-myeloma-diagnosis-staging-and-first-line-treatment",
+          "title": "Myeloma: diagnosis, staging and first-line treatment",
+          "source": "Textbook",
+          "type": "textbook",
+          "minutes": 60
         }
       ]
     },
@@ -486,6 +508,20 @@
           "type": "guideline",
           "url": "https://b-s-h.org.uk/guidelines/guidelines/diagnosis-and-initial-treatment-of-transplant-eligible-high-risk-myeloma-patients",
           "minutes": 60
+        },
+        {
+          "id": "textbook-stem-cell-transplantation-indications-conditioning",
+          "title": "Stem cell transplantation: indications, conditioning, GVHD and infection",
+          "source": "Textbook",
+          "type": "textbook",
+          "minutes": 60
+        },
+        {
+          "id": "textbook-haemopoietic-growth-factors",
+          "title": "Haemopoietic growth factors",
+          "source": "Textbook",
+          "type": "textbook",
+          "minutes": 30
         }
       ]
     },
@@ -544,7 +580,7 @@
       "kind": "learn",
       "phase": "Learn: H&T",
       "domain": "Haemostasis & Thrombosis",
-      "topic": "Inherited bleeding I: VWD and rare coagulation disorders; on your spare weekday, Inherited platelet disorders (from week 12)",
+      "topic": "Inherited bleeding I: VWD and rare coagulation disorders; on your spare weekday, Inherited platelet disorders and ITP (from week 12)",
       "saturday": "Essay (H&T)",
       "items": [
         {
@@ -586,6 +622,14 @@
           "type": "guideline",
           "url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1365-2141.2006.06343.x/pdf",
           "minutes": 60,
+          "movedFrom": 12
+        },
+        {
+          "id": "textbook-immune-thrombocytopenia-itp",
+          "title": "Immune thrombocytopenia (ITP)",
+          "source": "Textbook",
+          "type": "textbook",
+          "minutes": 45,
           "movedFrom": 12
         }
       ]
@@ -663,6 +707,13 @@
           "type": "guideline",
           "url": "https://onlinelibrary.wiley.com/doi/epdf/10.1111/bjh.70200",
           "minutes": 60
+        },
+        {
+          "id": "textbook-doacs-and-antiplatelet-agents",
+          "title": "DOACs and antiplatelet agents",
+          "source": "Textbook",
+          "type": "textbook",
+          "minutes": 45
         }
       ]
     },
@@ -707,7 +758,7 @@
       "kind": "learn",
       "phase": "Learn: H&T",
       "domain": "Haemostasis & Thrombosis",
-      "topic": "Thrombosis: inherited and acquired thrombophilia, APS, cancer-associated VTE; VTE treatment and thromboprophylaxis from textbook (Easter Monday still leave, so study Wed to Fri)",
+      "topic": "Thrombosis: inherited and acquired thrombophilia, APS, cancer-associated VTE; VTE treatment and thromboprophylaxis from textbook; pro-haemostatic agents (from week 16) (Easter Monday still leave, so study Wed to Fri)",
       "saturday": "Essay (H&T)",
       "items": [
         {
@@ -741,6 +792,21 @@
           "type": "addendum",
           "url": "https://b-s-h.org.uk/media/exvd4gap/2023-11-15-bsh-addendum1-travel-related-thrombosis.pdf",
           "minutes": 20
+        },
+        {
+          "id": "textbook-vte-treatment-and-thromboprophylaxis",
+          "title": "VTE treatment and thromboprophylaxis",
+          "source": "Textbook",
+          "type": "textbook",
+          "minutes": 45
+        },
+        {
+          "id": "textbook-pro-haemostatic-agents-tranexamic-acid-pcc-rfviia",
+          "title": "Pro-haemostatic agents: tranexamic acid, PCC, rFVIIa, desmopressin, fibrinogen concentrate",
+          "source": "Textbook",
+          "type": "textbook",
+          "minutes": 30,
+          "movedFrom": 16
         }
       ]
     },
@@ -815,7 +881,7 @@
       "kind": "learn",
       "phase": "Learn: Transfusion",
       "domain": "Transfusion Medicine",
-      "topic": "Product selection: plasma, cryoprecipitate, red cells, special requirements; neonatal and paediatric transfusion; on your spare weekday, Validation and qualification (from week 19), then the rest of the RCPath H&T sample questions, untimed",
+      "topic": "Product selection: plasma, cryoprecipitate, red cells, special requirements; neonatal and paediatric transfusion; on your spare weekday, Validation and qualification, and donor selection and production from textbook (both from week 19), then the rest of the RCPath H&T sample questions, untimed",
       "saturday": "Essay (transfusion)",
       "items": [
         {
@@ -873,6 +939,14 @@
           "type": "guideline",
           "url": "https://b-s-h.org.uk/guidelines/guidelines/guidelines-for-validation-and-qualification-including-change-control-for-hospital-transfusion-laboratories",
           "minutes": 45,
+          "movedFrom": 19
+        },
+        {
+          "id": "textbook-donor-selection-and-blood-component-production",
+          "title": "Donor selection and blood component production",
+          "source": "Textbook",
+          "type": "textbook",
+          "minutes": 30,
           "movedFrom": 19
         }
       ]
@@ -1068,6 +1142,13 @@
           "type": "guideline",
           "url": "https://b-s-h.org.uk/guidelines/guidelines/laboratory-diagnosis-of-g6pd-deficiency",
           "minutes": 45
+        },
+        {
+          "id": "textbook-red-cell-membrane-and-other-enzyme-disorders",
+          "title": "Red cell membrane and other enzyme disorders",
+          "source": "Textbook",
+          "type": "textbook",
+          "minutes": 45
         }
       ]
     },
@@ -1116,6 +1197,13 @@
           "url": "https://b-s-h.org.uk/guidelines/guidelines/implementation-and-value-of-providing-a-multidisciplinary-haematology-and-gynaecology-service-for-individuals-with-bleeding-and-thrombotic-disorders",
           "minutes": 30,
           "paperId": "bsh_haem_gynae_2026"
+        },
+        {
+          "id": "textbook-neonatal-haematology-and-childhood-normal-ranges",
+          "title": "Neonatal haematology and childhood normal ranges",
+          "source": "Textbook",
+          "type": "textbook",
+          "minutes": 45
         }
       ]
     },
@@ -1157,6 +1245,20 @@
           "type": "guideline",
           "url": "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/management-of-inherited-bleeding-disorders-in-pregnancy-green-top-guideline-no-71/",
           "minutes": 75
+        },
+        {
+          "id": "textbook-infection-in-haematology",
+          "title": "Infection in haematology",
+          "source": "Textbook",
+          "type": "textbook",
+          "minutes": 30
+        },
+        {
+          "id": "textbook-haematological-problems-of-systemic-disease",
+          "title": "Haematological problems of systemic disease",
+          "source": "Textbook",
+          "type": "textbook",
+          "minutes": 30
         }
       ]
     },
@@ -1195,6 +1297,13 @@
           "url": "https://b-s-h.org.uk/guidelines/guidelines/point-of-care-in-general-haematology",
           "minutes": 45,
           "paperId": "bsh_poct_haematology_2026"
+        },
+        {
+          "id": "textbook-laboratory-management-health-and-safety-qc-eqa-iso",
+          "title": "Laboratory management: health and safety, QC, EQA, ISO 15189, governance and business cases",
+          "source": "Textbook",
+          "type": "textbook",
+          "minutes": 60
         }
       ]
     },
@@ -1359,6 +1468,13 @@
           "type": "guideline",
           "url": "https://b-s-h.org.uk/guidelines/guidelines/assessment-of-fitness-for-bleomycin-use-and-management-of-bleomycin-pulmonary-toxicity-in-patients-with-classical-hodgkin-lymphoma",
           "minutes": 30
+        },
+        {
+          "id": "textbook-statistics-ethics-and-research-methods",
+          "title": "Statistics, ethics and research methods",
+          "source": "Textbook",
+          "type": "textbook",
+          "minutes": 60
         }
       ],
       "note": "Then re-read notes"

@@ -10,7 +10,7 @@ A Progressive Web App (PWA) for FRCPath Haematology Part 1 revision. It includes
 - **Works offline** after the first visit. Guideline PDFs are kept once opened, or you can save them all from *Install & Offline*.
 - **Flashcards by domain and topic.** Browse cards grouped by domain or by paper. Each topic links to the paper section it is based on, and you can study a single topic or a whole domain.
 - **My day and My week.** The Today page opens on what to do today (flashcards, the guidelines to read, questions, or Saturday's essay) and a day-by-day view of the week. It skips leave, Sundays and the on-call days on your rota (stored per week in `content/schedule.json`; *Settings → Study days* adds an extra weekly day), and unread guidelines roll forward without doubling up.
-- **Study plan.** A week-by-week timetable to the exam (Learn → Study plan) with each guideline's link and study time. Tick guidelines off as you read them.
+- **Study plan.** A week-by-week timetable to the exam (Learn → Study plan) with each guideline's link and study time. Blueprint topics with no approved guideline appear as *From textbook* items with their own study time. Tick items off as you read them.
 - **Exam planner.** Set your exam date for a countdown and daily targets. Progress by topic shows an 8-week trend.
 - **Private by default.** Progress is stored only on the learner's device. *Settings → Back up progress* exports it to a file, and the same page can restore it on another device.
 

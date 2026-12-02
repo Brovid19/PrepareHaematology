@@ -674,6 +674,7 @@
     .sp-items .sp-title { color: var(--text-strong); font-weight: 600; overflow-wrap: anywhere; }
     .sp-items small { display: block; color: var(--text-muted); font-size: var(--fs-xs); }
     .sp-items .sp-actions { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 2px; font-size: var(--fs-sm); }
+    .sp-items .sp-textbook { color: var(--text-muted); font-style: italic; }
     .sp-week { border: 1px solid var(--card-border); border-radius: var(--radius); background: var(--card-bg); margin-bottom: 10px; }
     .sp-week > summary { cursor: pointer; padding: 12px 14px; display: flex; gap: 10px; align-items: baseline; flex-wrap: wrap; list-style: none; }
     .sp-week > summary::-webkit-details-marker { display: none; }
@@ -1707,7 +1708,7 @@
     const SCHEDULE = CONTENT.schedule || null;
     const PLAN_DONE_KEY = 'prepare_haem_planDone';
     let planDone = new Set(readJson(PLAN_DONE_KEY, []));
-    const PLAN_SOURCE_LABEL = { 'BSH': 'BSH', 'UKHCDO': 'UKHCDO', 'UKHCDO/BSH': 'UKHCDO and BSH', 'RCOG': 'RCOG Green-top' };
+    const PLAN_SOURCE_LABEL = { 'BSH': 'BSH', 'UKHCDO': 'UKHCDO', 'UKHCDO/BSH': 'UKHCDO and BSH', 'RCOG': 'RCOG Green-top', 'Textbook': 'From textbook' };
 
     function planDateOf(iso) { return new Date(`${iso}T00:00:00`); }
     function fmtPlanDate(iso, withYear) {
@@ -1743,14 +1744,14 @@
     function planItemHtml(it) {
       const done = planDone.has(it.id);
       const paper = it.paperId && approvedGuidelines.find(g => g.id === it.paperId);
-      const kind = it.type === 'guideline' ? '' : ` · ${it.type}`;
+      const kind = it.type === 'guideline' || it.type === 'textbook' ? '' : ` · ${it.type}`;
       return `<li class="${done ? 'done' : ''}">
         <input type="checkbox" id="pi-${esc(it.id)}" ${done ? 'checked' : ''} onchange="togglePlanItem('${esc(it.id)}', this.checked)" aria-label="Read: ${esc(it.title)}">
         <span class="sp-body">
           <label class="sp-title" for="pi-${esc(it.id)}">${esc(it.title)}</label>
-          <small>${esc(PLAN_SOURCE_LABEL[it.source] || it.source)}${esc(kind)} · ${esc(planMinutes(it.minutes))}${it.movedFrom != null ? ` · moved from week ${esc(String(it.movedFrom))} (on call)` : ''}</small>
+          <small>${esc(PLAN_SOURCE_LABEL[it.source] || it.source)}${esc(kind)} · ${esc(planMinutes(it.minutes))}${it.movedFrom != null ? ` · moved from week ${esc(String(it.movedFrom))}` : ''}</small>
           <span class="sp-actions">
-            <a href="${esc(it.url)}" target="_blank" rel="noopener">Open guideline</a>
+            ${it.url ? `<a href="${esc(it.url)}" target="_blank" rel="noopener">Open guideline</a>` : '<span class="sp-textbook">From textbook: no approved guideline for this topic</span>'}
             ${paper ? `<button class="link-btn" onclick="openPaper('${esc(paper.id)}')">Topic pages in the app</button>` : ''}
           </span>
         </span>
@@ -1901,9 +1902,9 @@
           if (b.kind === 'essay') return `<li class="md-block"><div class="md-block-head"><span class="t">Saturday task</span><span class="m">${b.minutes} min</span></div>
               <p>${esc(w.saturday || 'One timed essay')}</p></li>`;
           if (b.kind === 'reading') {
-            const title = kind === 'saturday' ? 'Guideline catch-up' : 'Guideline reading';
+            const title = kind === 'saturday' ? 'Reading catch-up' : 'Reading';
             const list = readItems.length ? `<ul class="sp-items">${readItems.map(planItemHtml).join('')}</ul>` : '';
-            const none = readItems.length ? '' : `<p>${w.items.length ? 'This week’s guidelines are done. Use the time for textbook background or weak flashcards.' : esc(w.note || w.topic)}</p>`;
+            const none = readItems.length ? '' : `<p>${w.items.length ? 'This week’s reading is done. Use the time for weak flashcards or extra questions.' : esc(w.note || w.topic)}</p>`;
             return `<li class="md-block"><div class="md-block-head"><span class="t">${title}</span><span class="m">${readItems.length ? (readMins ? planMinutes(readMins) + ' left' : 'done') : b.minutes + ' min'}</span></div>${list}${none}</li>`;
           }
           return '';
@@ -1928,13 +1929,13 @@
         <span class="eyebrow">My week</span>
         <h2 id="my-week-title" style="font-size:var(--fs-xl);">${esc(weekLabel)}</h2>
         <p style="margin-top:2px;">${esc(w.topic)}</p>
-        <p class="sp-meta">${w.items.length ? `${readDone} of ${w.items.length} guidelines read · ${esc(planMinutes(readTotal))} of reading this week` : esc(w.phase)}</p>
+        <p class="sp-meta">${w.items.length ? `${readDone} of ${w.items.length} items read · ${esc(planMinutes(readTotal))} of reading this week` : esc(w.phase)}</p>
         <ul class="mw-days">
           ${plan.days.map(d => {
             const dt = planDateOf(d.iso);
             const studyDay = d.kind === 'study' || d.kind === 'saturday';
-            const items = d.items.length ? `<ul>${d.items.map(it => `<li class="${planDone.has(it.id) ? 'done' : ''}">${esc(it.title)} (${it.minutes} min)</li>`).join('')}</ul>` : '';
-            const extra = studyDay && !d.items.length ? `<ul><li>${d.iso < today && w.items.length ? 'No guidelines ticked off' : (d.kind === 'saturday' ? esc(w.saturday || 'Questions and essay') : (w.items.length ? 'Questions, flashcards and textbook background' : esc(w.topic)))}</li></ul>` : '';
+            const items = d.items.length ? `<ul>${d.items.map(it => `<li class="${planDone.has(it.id) ? 'done' : ''}">${esc(it.title)}${it.url ? '' : ' (textbook)'} (${it.minutes} min)</li>`).join('')}</ul>` : '';
+            const extra = studyDay && !d.items.length ? `<ul><li>${d.iso < today && w.items.length ? 'Nothing ticked off' : (d.kind === 'saturday' ? esc(w.saturday || 'Questions and essay') : (w.items.length ? 'Questions and flashcards' : esc(w.topic)))}</li></ul>` : '';
             return `<li class="${d.iso === today ? 'today' : ''}${d.iso < today ? ' past' : ''}">
               <span class="d">${DAY_NAMES[dt.getDay()]}<small>${dt.getDate()} ${dt.toLocaleDateString('en-GB', { month: 'short' })}</small></span>
               <span class="what"><span class="k">${esc(kindLabel[d.kind] || '')}${d.iso === today ? ' · today' : ''}</span>${items}${extra}</span>
@@ -1962,9 +1963,9 @@
         <div class="page-head"><h2>${esc(SCHEDULE.title || 'Study plan')}</h2>
           <p class="sp-meta">Exam: ${esc(fmtPlanDate(SCHEDULE.examDate, true))}${SCHEDULE.examDateIsEstimate ? ' (estimate)' : ''}. ${esc(SCHEDULE.examNote || '')}</p></div>
         <section class="card">
-          <h3 style="font-size:var(--fs-lg);">${doneN} of ${all.length} guidelines read</h3>
-          <div class="sp-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${pct}" aria-label="Guidelines read"><span style="width:${pct}%"></span></div>
-          <p class="sp-meta">${esc(planMinutes(minsLeft))} of guideline reading left.</p>
+          <h3 style="font-size:var(--fs-lg);">${doneN} of ${all.length} items read</h3>
+          <div class="sp-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${pct}" aria-label="Reading done"><span style="width:${pct}%"></span></div>
+          <p class="sp-meta">${esc(planMinutes(minsLeft))} of reading left (guidelines and textbook topics).</p>
           ${SCHEDULE.weeklyPattern ? `<details style="margin-top:8px;"><summary style="cursor:pointer; color:var(--primary); font-weight:600; font-size:var(--fs-sm);">Your weekly pattern</summary><ul style="margin:8px 0 0 18px; font-size:var(--fs-sm);">${SCHEDULE.weeklyPattern.map(x => `<li>${esc(x)}</li>`).join('')}</ul></details>` : ''}
         </section>
         ${SCHEDULE.weeks.map((w, i) => {
