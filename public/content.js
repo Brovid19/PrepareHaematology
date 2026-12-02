@@ -7319,7 +7319,7 @@ window.PREPARE_CONTENT = {
   "examNote": "Autumn 2027 dates were not published when this plan was made. 21 Sep 2027 is an estimate (it could be 28 Sep). Check the RCPath examinations calendar and the application window (estimated late May to early July 2027).",
   "leave": [
    {
-    "from": "2026-12-05",
+    "from": "2026-12-04",
     "to": "2026-12-16",
     "label": "Leave"
    },
@@ -7377,26 +7377,36 @@ window.PREPARE_CONTENT = {
   "weeks": [
    {
     "week": 0,
+    "onCall": [
+     "2026-12-03"
+    ],
+    "onCallProjected": false,
     "start": "2026-12-02",
     "kind": "setup",
     "phase": "Set-up",
     "domain": null,
-    "topic": "Download past papers and the sample MCQ/EMQs; tag app decks by the four areas (study Wed to Fri; leave from Sat 5 Dec)",
+    "topic": "Download past papers and the sample MCQ/EMQs; tag app decks by the four areas (study Wed 2 only; on call Thu 3; leave from Fri 4 Dec)",
     "saturday": "Off (leave)",
     "items": []
    },
    {
     "week": 1,
+    "onCall": [],
+    "onCallProjected": false,
     "start": "2026-12-07",
     "kind": "leave",
     "phase": "Leave",
     "domain": null,
-    "topic": "Leave (5 to 16 December): no study",
+    "topic": "Leave (4 to 16 December): no study",
     "saturday": "Off",
     "items": []
    },
    {
     "week": 2,
+    "onCall": [
+     "2026-12-16"
+    ],
+    "onCallProjected": false,
     "start": "2026-12-14",
     "kind": "learn",
     "phase": "Learn: Onc",
@@ -7440,11 +7450,15 @@ window.PREPARE_CONTENT = {
    },
    {
     "week": 3,
+    "onCall": [
+     "2026-12-22"
+    ],
+    "onCallProjected": false,
     "start": "2026-12-21",
     "kind": "learn",
     "phase": "Learn: Onc",
     "domain": "Haemato-Oncology",
-    "topic": "MPN II: myelofibrosis (study Mon and Tue; leave from Wed 23 to Mon 28 Dec)",
+    "topic": "MPN II: myelofibrosis diagnosis (study Mon 21 only; leave from Wed 23 to Mon 28 Dec)",
     "saturday": "Off (leave)",
     "items": [
      {
@@ -7454,25 +7468,21 @@ window.PREPARE_CONTENT = {
       "type": "guideline",
       "url": "https://b-s-h.org.uk/guidelines/guidelines/diagnosis-and-evaluation-of-prognosis-of-myelofibrosis",
       "minutes": 60
-     },
-     {
-      "id": "the-management-of-myelofibrosis-a-british-society-for-haemat",
-      "title": "Myelofibrosis: management",
-      "source": "BSH",
-      "type": "guideline",
-      "url": "https://b-s-h.org.uk/guidelines/guidelines/the-management-of-myelofibrosis-a-british-society-for-haematology-guideline",
-      "minutes": 75
      }
     ]
    },
    {
     "week": 4,
+    "onCall": [
+     "2026-12-28"
+    ],
+    "onCallProjected": false,
     "start": "2026-12-28",
     "kind": "learn",
     "phase": "Learn: Onc",
     "domain": "Haemato-Oncology",
     "topic": "Molecular testing in MPN and MDS/MPN; MDS; AML diagnosis (Mon 28 still leave, so start Tue)",
-    "saturday": "First timed essay (onc)",
+    "saturday": "First timed essay (onc), then Myelofibrosis: management from week 3 (75 min)",
     "items": [
      {
       "id": "use-of-genetic-tests-to-diagnose-and-manage-patients-with-my",
@@ -7506,17 +7516,32 @@ window.PREPARE_CONTENT = {
       "url": "https://b-s-h.org.uk/guidelines/guidelines/recommendations-for-laboratory-testing-of-uk-patients-with-acute-myeloid-leukaemia-a-british-society-for-haematology-good-practice-paper",
       "minutes": 45,
       "paperId": "bsh_aml_lab_testing_2023"
+     },
+     {
+      "id": "the-management-of-myelofibrosis-a-british-society-for-haemat",
+      "title": "Myelofibrosis: management",
+      "source": "BSH",
+      "type": "guideline",
+      "url": "https://b-s-h.org.uk/guidelines/guidelines/the-management-of-myelofibrosis-a-british-society-for-haematology-guideline",
+      "minutes": 75,
+      "movedFrom": 3
      }
     ]
    },
    {
     "week": 5,
+    "onCall": [
+     "2027-01-08",
+     "2027-01-09",
+     "2027-01-10"
+    ],
+    "onCallProjected": false,
     "start": "2027-01-04",
     "kind": "learn",
     "phase": "Learn: Onc",
     "domain": "Haemato-Oncology",
-    "topic": "CML; AML management; tumour lysis syndrome; APL and ALL from textbook",
-    "saturday": "Essay (onc)",
+    "topic": "CML; AML management; tumour lysis syndrome; APL and ALL, and chemotherapy agents (mechanisms and toxicities), from textbook",
+    "saturday": "Off (on call); essay waits for buffer week 18",
     "items": [
      {
       "id": "guideline-on-the-diagnosis-and-management-of-chronic-myeloid",
@@ -7555,6 +7580,8 @@ window.PREPARE_CONTENT = {
    },
    {
     "week": 6,
+    "onCall": [],
+    "onCallProjected": false,
     "start": "2027-01-11",
     "kind": "learn",
     "phase": "Learn: Onc",
@@ -7598,11 +7625,15 @@ window.PREPARE_CONTENT = {
    },
    {
     "week": 7,
+    "onCall": [
+     "2027-01-21"
+    ],
+    "onCallProjected": false,
     "start": "2027-01-18",
     "kind": "learn",
     "phase": "Learn: Onc",
     "domain": "Haemato-Oncology",
-    "topic": "Paraproteins: Waldenström, MGUS, smouldering myeloma, AL amyloidosis",
+    "topic": "Plasma cell dyscrasias: Waldenström, MGUS, smouldering myeloma, AL amyloidosis; myeloma diagnosis, staging and first-line treatment from textbook",
     "saturday": "Essay (onc)",
     "items": [
      {
@@ -7642,11 +7673,13 @@ window.PREPARE_CONTENT = {
    },
    {
     "week": 8,
+    "onCall": [],
+    "onCallProjected": false,
     "start": "2027-01-25",
     "kind": "learn",
     "phase": "Learn: Onc",
     "domain": "Haemato-Oncology",
-    "topic": "Lymphomas I: large B-cell (first-line and relapsed or refractory), Hodgkin",
+    "topic": "Lymphomas I: large B-cell (first-line and relapsed or refractory), primary mediastinal B-cell, Hodgkin",
     "saturday": "Essay (onc)",
     "items": [
      {
@@ -7672,11 +7705,24 @@ window.PREPARE_CONTENT = {
       "type": "guideline",
       "url": "https://b-s-h.org.uk/guidelines/guidelines/guideline-for-the-first-line-management-of-classical-hodgkin-lymphoma",
       "minutes": 60
+     },
+     {
+      "id": "the-diagnosis-and-management-of-primary-mediastinal-b-cell-l",
+      "title": "Primary mediastinal B-cell lymphoma",
+      "source": "BSH",
+      "type": "guideline",
+      "url": "https://b-s-h.org.uk/guidelines/guidelines/the-diagnosis-and-management-of-primary-mediastinal-b-cell-lymphoma",
+      "minutes": 45,
+      "paperId": "bsh_pmbcl_lymphoma_2026"
      }
     ]
    },
    {
     "week": 9,
+    "onCall": [
+     "2027-02-03"
+    ],
+    "onCallProjected": false,
     "start": "2027-02-01",
     "kind": "learn",
     "phase": "Learn: Onc",
@@ -7712,11 +7758,15 @@ window.PREPARE_CONTENT = {
    },
    {
     "week": 10,
+    "onCall": [
+     "2027-02-09"
+    ],
+    "onCallProjected": false,
     "start": "2027-02-08",
     "kind": "learn",
     "phase": "Learn: Onc",
     "domain": "Haemato-Oncology",
-    "topic": "CNS lymphoma and CNS prophylaxis; high-risk myeloma",
+    "topic": "CNS lymphoma and CNS prophylaxis; high-risk myeloma; stem cell transplantation (indications, conditioning, GVHD, infection) and haemopoietic growth factors from textbook",
     "saturday": "Essay (onc)",
     "items": [
      {
@@ -7755,22 +7805,32 @@ window.PREPARE_CONTENT = {
    },
    {
     "week": 11,
+    "onCall": [
+     "2027-02-15"
+    ],
+    "onCallProjected": false,
     "start": "2027-02-15",
     "kind": "leave",
     "phase": "Leave",
     "domain": null,
-    "topic": "Leave (Tue 16 to Tue 23 February). Mon 15: catch-up or flashcards only",
+    "topic": "Leave (Tue 16 to Tue 23 February). Mon 15: on call, so no study",
     "saturday": "Off",
     "items": []
    },
    {
     "week": 12,
+    "onCall": [
+     "2027-02-26",
+     "2027-02-27",
+     "2027-02-28"
+    ],
+    "onCallProjected": false,
     "start": "2027-02-22",
     "kind": "learn",
     "phase": "Learn: H&T",
     "domain": "Haemostasis & Thrombosis",
-    "topic": "Platelet disorders: HIT, TTP and TMAs, inherited platelet disorders; ITP from textbook (leave until Tue 23; study Wed to Sat)",
-    "saturday": "Review onc: half of the RCPath sample questions, untimed",
+    "topic": "Platelet disorders: HIT, TTP and TMAs, inherited platelet disorders; ITP from textbook (leave until Tue 23; study Wed and Thu)",
+    "saturday": "Off (on call); this review moves to week 15",
     "items": [
      {
       "id": "diagnosis-and-management-of-heparin-induced-thrombocytopenia",
@@ -7787,24 +7847,18 @@ window.PREPARE_CONTENT = {
       "type": "guideline",
       "url": "https://b-s-h.org.uk/guidelines/guidelines/diagnosis-and-management-of-thrombotic-thrombocytopenic-purpura-and-thrombotic-microangiopathies",
       "minutes": 75
-     },
-     {
-      "id": "j-1365-2141-2006-06343-x",
-      "title": "Inherited platelet disorders",
-      "source": "UKHCDO",
-      "type": "guideline",
-      "url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1365-2141.2006.06343.x/pdf",
-      "minutes": 60
      }
     ]
    },
    {
     "week": 13,
+    "onCall": [],
+    "onCallProjected": false,
     "start": "2027-03-01",
     "kind": "learn",
     "phase": "Learn: H&T",
     "domain": "Haemostasis & Thrombosis",
-    "topic": "Inherited bleeding I: VWD and rare coagulation disorders",
+    "topic": "Inherited bleeding I: VWD and rare coagulation disorders; on your spare weekday, Inherited platelet disorders (from week 12)",
     "saturday": "Essay (H&T)",
     "items": [
      {
@@ -7838,11 +7892,24 @@ window.PREPARE_CONTENT = {
       "type": "addendum",
       "url": "https://b-s-h.org.uk/media/5c0nzc0v/2024-07-09-addendum-on-genetic-testing-rare-coagulation-disorders.pdf",
       "minutes": 20
+     },
+     {
+      "id": "j-1365-2141-2006-06343-x",
+      "title": "Inherited platelet disorders",
+      "source": "UKHCDO",
+      "type": "guideline",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1365-2141.2006.06343.x/pdf",
+      "minutes": 60,
+      "movedFrom": 12
      }
     ]
    },
    {
     "week": 14,
+    "onCall": [
+     "2027-03-11"
+    ],
+    "onCallProjected": false,
     "start": "2027-03-08",
     "kind": "learn",
     "phase": "Learn: H&T",
@@ -7878,11 +7945,13 @@ window.PREPARE_CONTENT = {
    },
    {
     "week": 15,
+    "onCall": [],
+    "onCallProjected": false,
     "start": "2027-03-15",
     "kind": "learn",
     "phase": "Learn: H&T",
     "domain": "Haemostasis & Thrombosis",
-    "topic": "Anticoagulants, coagulation lab tests and acquired coagulation inhibitors",
+    "topic": "Anticoagulants (warfarin, heparins, DOACs) and antiplatelet agents, coagulation lab tests and acquired coagulation inhibitors; on your spare weekday, review onc: half of the RCPath sample questions, untimed (from week 12)",
     "saturday": "Essay (H&T)",
     "items": [
      {
@@ -7913,11 +7982,15 @@ window.PREPARE_CONTENT = {
    },
    {
     "week": 16,
+    "onCall": [
+     "2027-03-24"
+    ],
+    "onCallProjected": false,
     "start": "2027-03-22",
     "kind": "learn",
     "phase": "Learn: H&T",
     "domain": "Haemostasis & Thrombosis",
-    "topic": "Acquired bleeding: DIC, bleeding on antithrombotics (short week: study Mon to Wed; Easter leave from Thu 25 to Mon 29)",
+    "topic": "Acquired bleeding: DIC, bleeding on antithrombotics; pro-haemostatic agents (tranexamic acid, PCC, rFVIIa, desmopressin, fibrinogen concentrate) from textbook (short week: study Mon and Tue; Easter leave from Thu 25 to Mon 29)",
     "saturday": "Off (leave)",
     "items": [
      {
@@ -7940,11 +8013,15 @@ window.PREPARE_CONTENT = {
    },
    {
     "week": 17,
+    "onCall": [
+     "2027-03-30"
+    ],
+    "onCallProjected": false,
     "start": "2027-03-29",
     "kind": "learn",
     "phase": "Learn: H&T",
     "domain": "Haemostasis & Thrombosis",
-    "topic": "Thrombosis: thrombophilia, APS, cancer-associated VTE (Easter Monday still leave, so start Tue)",
+    "topic": "Thrombosis: inherited and acquired thrombophilia, APS, cancer-associated VTE; VTE treatment and thromboprophylaxis from textbook (Easter Monday still leave, so study Wed to Fri)",
     "saturday": "Essay (H&T)",
     "items": [
      {
@@ -7983,6 +8060,10 @@ window.PREPARE_CONTENT = {
    },
    {
     "week": 18,
+    "onCall": [
+     "2027-04-05"
+    ],
+    "onCallProjected": false,
     "start": "2027-04-05",
     "kind": "buffer",
     "phase": "Buffer",
@@ -7993,12 +8074,18 @@ window.PREPARE_CONTENT = {
    },
    {
     "week": 19,
+    "onCall": [
+     "2027-04-16",
+     "2027-04-17",
+     "2027-04-18"
+    ],
+    "onCallProjected": false,
     "start": "2027-04-12",
     "kind": "learn",
     "phase": "Learn: Transfusion",
     "domain": "Transfusion Medicine",
     "topic": "Administration, reactions and haemovigilance; laboratory quality (IT systems, validation and change control); donor selection and production from textbook",
-    "saturday": "Review H&T: rest of the RCPath sample questions, untimed",
+    "saturday": "Off (on call); this review moves to week 20",
     "items": [
      {
       "id": "the-administration-of-blood-components",
@@ -8031,24 +8118,18 @@ window.PREPARE_CONTENT = {
       "type": "guideline",
       "url": "https://b-s-h.org.uk/guidelines/guidelines/guidelines-for-the-specification-implementation-and-management-of-it-systems-in-hospital-transfusion-laboratories",
       "minutes": 60
-     },
-     {
-      "id": "guidelines-for-validation-and-qualification-including-change",
-      "title": "Validation and qualification, including change control, for hospital transfusion laboratories",
-      "source": "BSH",
-      "type": "guideline",
-      "url": "https://b-s-h.org.uk/guidelines/guidelines/guidelines-for-validation-and-qualification-including-change-control-for-hospital-transfusion-laboratories",
-      "minutes": 45
      }
     ]
    },
    {
     "week": 20,
+    "onCall": [],
+    "onCallProjected": false,
     "start": "2027-04-19",
     "kind": "learn",
     "phase": "Learn: Transfusion",
     "domain": "Transfusion Medicine",
-    "topic": "Product selection: plasma, cryoprecipitate, red cells, special requirements; neonatal and paediatric transfusion",
+    "topic": "Product selection: plasma, cryoprecipitate, red cells, special requirements; neonatal and paediatric transfusion; on your spare weekday, Validation and qualification (from week 19), then the rest of the RCPath H&T sample questions, untimed",
     "saturday": "Essay (transfusion)",
     "items": [
      {
@@ -8098,11 +8179,24 @@ window.PREPARE_CONTENT = {
       "type": "guideline",
       "url": "https://b-s-h.org.uk/guidelines/guidelines/cytomegalovirus-serological-testing-in-potential-allogeneic-haematopoietic-stem-cell-transplant-recipients",
       "minutes": 30
+     },
+     {
+      "id": "guidelines-for-validation-and-qualification-including-change",
+      "title": "Validation and qualification, including change control, for hospital transfusion laboratories",
+      "source": "BSH",
+      "type": "guideline",
+      "url": "https://b-s-h.org.uk/guidelines/guidelines/guidelines-for-validation-and-qualification-including-change-control-for-hospital-transfusion-laboratories",
+      "minutes": 45,
+      "movedFrom": 19
      }
     ]
    },
    {
     "week": 21,
+    "onCall": [
+     "2027-04-29"
+    ],
+    "onCallProjected": false,
     "start": "2027-04-26",
     "kind": "learn",
     "phase": "Learn: Transfusion",
@@ -8162,6 +8256,8 @@ window.PREPARE_CONTENT = {
    },
    {
     "week": 22,
+    "onCall": [],
+    "onCallProjected": false,
     "start": "2027-05-03",
     "kind": "learn",
     "phase": "Learn: Transfusion",
@@ -8205,6 +8301,10 @@ window.PREPARE_CONTENT = {
    },
    {
     "week": 23,
+    "onCall": [
+     "2027-05-12"
+    ],
+    "onCallProjected": false,
     "start": "2027-05-10",
     "kind": "learn",
     "phase": "Learn: General",
@@ -8240,6 +8340,10 @@ window.PREPARE_CONTENT = {
    },
    {
     "week": 24,
+    "onCall": [
+     "2027-05-18"
+    ],
+    "onCallProjected": false,
     "start": "2027-05-17",
     "kind": "learn",
     "phase": "Learn: General",
@@ -8283,11 +8387,15 @@ window.PREPARE_CONTENT = {
    },
    {
     "week": 25,
+    "onCall": [
+     "2027-05-24"
+    ],
+    "onCallProjected": false,
     "start": "2027-05-24",
     "kind": "learn",
     "phase": "Learn: General",
     "domain": "General Haematology",
-    "topic": "Bone marrow failure; paediatric haematology; gynaecological bleeding",
+    "topic": "Bone marrow failure; paediatric haematology (neonatal haematology and childhood normal ranges from textbook); gynaecological bleeding",
     "saturday": "Essay (general)",
     "items": [
      {
@@ -8327,12 +8435,18 @@ window.PREPARE_CONTENT = {
    },
    {
     "week": 26,
+    "onCall": [
+     "2027-06-04",
+     "2027-06-05",
+     "2027-06-06"
+    ],
+    "onCallProjected": false,
     "start": "2027-05-31",
     "kind": "learn",
     "phase": "Learn: General",
     "domain": "General Haematology",
-    "topic": "Obstetric haematology: VTE in pregnancy, inherited bleeding disorders in pregnancy; infection and systemic disease from textbook",
-    "saturday": "Essay (general)",
+    "topic": "Obstetric haematology: VTE in pregnancy, inherited bleeding disorders in pregnancy; infective problems in haematology and haematological problems of systemic disease from textbook",
+    "saturday": "Off (on call)",
     "items": [
      {
       "id": "reducing-the-risk-of-thrombosis-and-embolism-during-pregnanc",
@@ -8362,11 +8476,13 @@ window.PREPARE_CONTENT = {
    },
    {
     "week": 27,
+    "onCall": [],
+    "onCallProjected": false,
     "start": "2027-06-07",
     "kind": "learn",
     "phase": "Learn (light) and buffer",
     "domain": "General Haematology",
-    "topic": "Lab haematology and lab management (QC, EQA, ISO 15189, governance, business cases), then catch-up. Apply for Autumn 2027 when the window opens",
+    "topic": "Lab haematology (including point-of-care testing) and lab management (health and safety, QC, EQA, ISO 15189, clinical governance, business cases), then catch-up. Apply for Autumn 2027 when the window opens",
     "saturday": "Essay (lab management task, e.g. SOP), or off",
     "items": [
      {
@@ -8384,11 +8500,24 @@ window.PREPARE_CONTENT = {
       "type": "guideline",
       "url": "https://www.ukhcdo.org/wp-content/uploads/2020/10/Laboratory-measurement-of-factor-replacement-therapies-in-the-treatment-of-congenital-haemophilia.-A-UK-Haemophilia-Centre-Doctors-Organisation-guideline..pdf",
       "minutes": 45
+     },
+     {
+      "id": "point-of-care-in-general-haematology",
+      "title": "Point-of-care testing in general haematology",
+      "source": "BSH",
+      "type": "good practice paper",
+      "url": "https://b-s-h.org.uk/guidelines/guidelines/point-of-care-in-general-haematology",
+      "minutes": 45,
+      "paperId": "bsh_poct_haematology_2026"
      }
     ]
    },
    {
     "week": 28,
+    "onCall": [
+     "2027-06-17"
+    ],
+    "onCallProjected": false,
     "start": "2027-06-14",
     "kind": "consolidate",
     "phase": "Consolidate",
@@ -8400,6 +8529,8 @@ window.PREPARE_CONTENT = {
    },
    {
     "week": 29,
+    "onCall": [],
+    "onCallProjected": false,
     "start": "2027-06-21",
     "kind": "consolidate",
     "phase": "Consolidate",
@@ -8428,6 +8559,10 @@ window.PREPARE_CONTENT = {
    },
    {
     "week": 30,
+    "onCall": [
+     "2027-06-30"
+    ],
+    "onCallProjected": false,
     "start": "2027-06-28",
     "kind": "consolidate",
     "phase": "Consolidate",
@@ -8439,6 +8574,10 @@ window.PREPARE_CONTENT = {
    },
    {
     "week": 31,
+    "onCall": [
+     "2027-07-06"
+    ],
+    "onCallProjected": false,
     "start": "2027-07-05",
     "kind": "consolidate",
     "phase": "Consolidate",
@@ -8483,6 +8622,10 @@ window.PREPARE_CONTENT = {
    },
    {
     "week": 32,
+    "onCall": [
+     "2027-07-12"
+    ],
+    "onCallProjected": false,
     "start": "2027-07-12",
     "kind": "consolidate",
     "phase": "Consolidate",
@@ -8494,12 +8637,18 @@ window.PREPARE_CONTENT = {
    },
    {
     "week": 33,
+    "onCall": [
+     "2027-07-23",
+     "2027-07-24",
+     "2027-07-25"
+    ],
+    "onCallProjected": false,
     "start": "2027-07-19",
     "kind": "consolidate",
     "phase": "Consolidate",
     "domain": null,
     "topic": "Therapeutics and cross-cutting: chemotherapy, growth factors, SCT, anticoagulants, statistics, ethics, research methods",
-    "saturday": "Two timed essays",
+    "saturday": "Off (on call); write the two essays in buffer week 34 if you can",
     "items": [
      {
       "id": "peri-operative-management-of-anticoagulation-and-antiplatele",
@@ -8530,6 +8679,8 @@ window.PREPARE_CONTENT = {
    },
    {
     "week": 34,
+    "onCall": [],
+    "onCallProjected": false,
     "start": "2027-07-26",
     "kind": "buffer",
     "phase": "Buffer",
@@ -8540,6 +8691,10 @@ window.PREPARE_CONTENT = {
    },
    {
     "week": 35,
+    "onCall": [
+     "2027-08-05"
+    ],
+    "onCallProjected": false,
     "start": "2027-08-02",
     "kind": "mock",
     "phase": "Mock",
@@ -8550,6 +8705,8 @@ window.PREPARE_CONTENT = {
    },
    {
     "week": 36,
+    "onCall": [],
+    "onCallProjected": false,
     "start": "2027-08-09",
     "kind": "mock",
     "phase": "Mock",
@@ -8561,6 +8718,10 @@ window.PREPARE_CONTENT = {
    },
    {
     "week": 37,
+    "onCall": [
+     "2027-08-18"
+    ],
+    "onCallProjected": false,
     "start": "2027-08-16",
     "kind": "revise",
     "phase": "Revise",
@@ -8572,16 +8733,24 @@ window.PREPARE_CONTENT = {
    },
    {
     "week": 38,
+    "onCall": [
+     "2027-08-24"
+    ],
+    "onCallProjected": false,
     "start": "2027-08-23",
     "kind": "buffer",
     "phase": "Buffer",
     "domain": null,
     "topic": "Catch-up, or flashcards only if on track",
-    "saturday": "Off or catch-up",
+    "saturday": "Mock B, Paper 1, 3 h (moved from week 40)",
     "items": []
    },
    {
     "week": 39,
+    "onCall": [
+     "2027-08-30"
+    ],
+    "onCallProjected": false,
     "start": "2027-08-30",
     "kind": "mock",
     "phase": "Mock",
@@ -8592,17 +8761,25 @@ window.PREPARE_CONTENT = {
    },
    {
     "week": 40,
+    "onCall": [
+     "2027-09-10",
+     "2027-09-11",
+     "2027-09-12"
+    ],
+    "onCallProjected": true,
     "start": "2027-09-06",
     "kind": "mock",
     "phase": "Mock",
     "domain": null,
-    "topic": "Fix the gaps Mock B Paper 2 showed",
-    "saturday": "Mock B, Paper 1, 3 h",
+    "topic": "Fix the gaps both Mock B papers showed (Mon to Thu)",
+    "saturday": "Off (projected on call); Mock B Paper 1 moved to week 38",
     "items": [],
     "note": "As needed"
    },
    {
     "week": 41,
+    "onCall": [],
+    "onCallProjected": true,
     "start": "2027-09-13",
     "kind": "taper",
     "phase": "Taper",
