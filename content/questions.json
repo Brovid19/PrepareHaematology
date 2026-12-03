@@ -707,5 +707,106 @@
     "guidelineSection": "Management of special situations",
     "evidenceGrade": "Consensus",
     "yearPaper": "ELN 2022 AML recommendations (Döhner et al.)"
+  },
+  {
+    "id": "q_pv_01",
+    "domain": "Haemato-Oncology",
+    "type": "MCQ",
+    "title": "McMullin 2019: Defining high-risk PV",
+    "stem": "A 58-year-old man has JAK2 V617F-positive polycythaemia vera. He had a deep vein thrombosis two years ago, attributed at the time to a long flight. His haematocrit is 0·51 and platelets are 520 × 10⁹/L. How should his thrombotic risk be classified under the BSH guideline?",
+    "options": [
+      "High risk, because of a prior PV-associated venous thrombosis",
+      "Low risk, because he is under 65 years",
+      "Low risk, because his platelet count is below 1500 × 10⁹/L",
+      "Intermediate risk, using the IWG-MRT score",
+      "Risk cannot be assigned until his JAK2 allele burden is known"
+    ],
+    "correctIndex": 0,
+    "rationale": "BSH defines high risk as age ≥65 years and/or prior PV-associated arterial or venous thrombosis (Grade 1A). A previous thrombosis in a patient with PV makes him high risk regardless of age. Platelet count is not a thrombotic risk factor in PV, the IWG-MRT score is a survival score that is not independently validated, and allele burden is not used for risk stratification.",
+    "sourceResourceId": "bsh_pv_2018",
+    "topicId": "pv-risk-stratification",
+    "recId": "risk-2",
+    "guidelineSection": "Recommendations: risk stratification",
+    "evidenceGrade": "Grade 1A"
+  },
+  {
+    "id": "q_pv_02",
+    "domain": "Haemato-Oncology",
+    "type": "MCQ",
+    "title": "McMullin 2019: Haematocrit target",
+    "stem": "A 45-year-old woman is newly diagnosed with low-risk JAK2 V617F-positive PV. What haematocrit target does the BSH guideline recommend?",
+    "options": [
+      "<0·45, the same as for men",
+      "<0·42, because women have a lower normal range",
+      "<0·48, the diagnostic threshold for women",
+      "0·45 to 0·50",
+      "No target; venesect only for symptoms"
+    ],
+    "correctIndex": 0,
+    "rationale": "BSH recommends an Hct target of <0·45 in all patients (Grade 1A), validated by CYTO-PV, where <0·45 gave significantly fewer cardiovascular deaths and major thromboses than 0·45 to 0·50. No study has defined a gender difference, and a different target for men and women is not recommended.",
+    "sourceResourceId": "bsh_pv_2018",
+    "topicId": "pv-management-all",
+    "recId": "all-1",
+    "guidelineSection": "Haematocrit target; Recommendations: management options for all PV",
+    "evidenceGrade": "Grade 1A"
+  },
+  {
+    "id": "q_pv_03",
+    "domain": "Haemato-Oncology",
+    "type": "MCQ",
+    "title": "McMullin 2019: Normal oximetry in hypoxic erythrocytosis",
+    "stem": "A 50-year-old man has a persistently raised haematocrit of 0·55. JAK2 V617F is negative. His oxygen saturation on pulse oximetry is 98%. Which cause of secondary erythrocytosis is NOT excluded by the normal oximetry reading?",
+    "options": [
+      "Carbon monoxide poisoning",
+      "Chronic obstructive pulmonary disease with resting hypoxaemia",
+      "Cyanotic congenital heart disease",
+      "Residence at high altitude with low SaO₂",
+      "Right-to-left intrapulmonary shunt"
+    ],
+    "correctIndex": 0,
+    "rationale": "The guideline lists three hypoxic causes in which pulse oximetry is unreliable and gives a normal result: carbon monoxide poisoning, high oxygen affinity haemoglobins and sleep apnoea. Carboxyhaemoglobin can be measured where smoking is suspected. The other options would usually lower the measured SaO₂ (an SaO₂ <92% is associated with absolute erythrocytosis).",
+    "sourceResourceId": "bsh_pv_2018",
+    "topicId": "pv-erythrocytosis-workup",
+    "guidelineSection": "Initial assessment: arterial oxygen saturation and carboxyhaemoglobin"
+  },
+  {
+    "id": "q_pv_04",
+    "domain": "Haemato-Oncology",
+    "type": "MCQ",
+    "title": "McMullin 2019: ELN definition of hydroxycarbamide resistance",
+    "stem": "A 70-year-old woman with PV has taken hydroxycarbamide 2 g/day for 4 months. She still needs venesection every 6 weeks to keep her haematocrit below 0·45, and her spleen is unchanged. Her blood counts are otherwise acceptable and she has no side effects. What is the most appropriate next step according to the BSH guideline?",
+    "options": [
+      "She meets the ELN definition of HC resistance; consider ruxolitinib or interferon",
+      "Increase the venesection frequency and continue HC indefinitely",
+      "Add imatinib",
+      "Switch to busulfan, as she is over 65",
+      "Stop cytoreduction and use venesection alone"
+    ],
+    "correctIndex": 0,
+    "rationale": "Needing phlebotomy to keep Hct <0·45 after 3 months of at least 2 g/day of HC meets ELN criterion 1 for HC resistance (Table 4). BSH recommends interferon as second line after HC, and ruxolitinib second or third line in HC-resistant or intolerant patients (Grade 1A). Imatinib is not recommended. Busulfan is reserved for limited life expectancy, not age alone.",
+    "sourceResourceId": "bsh_pv_2018",
+    "topicId": "pv-cytoreduction",
+    "guidelineSection": "Hydroxycarbamide intolerance and resistance; Recommendations: management options in high-risk patients",
+    "evidenceGrade": "Grade 1A"
+  },
+  {
+    "id": "q_pv_05",
+    "domain": "Haemato-Oncology",
+    "type": "MCQ",
+    "title": "McMullin 2019: Extreme thrombocytosis",
+    "stem": "A 40-year-old man with low-risk PV, well controlled by venesection, has a platelet count that has risen to 1650 × 10⁹/L, with recent gum bleeding. What best explains the bleeding and what does it imply?",
+    "options": [
+      "Acquired von Willebrand disease; it is an indication for cytoreductive therapy",
+      "Aspirin toxicity; stop aspirin and observe",
+      "Iron deficiency from venesection; give oral iron",
+      "Platelet count does not affect risk in PV; no change is needed",
+      "Progression to myelofibrosis; perform an urgent bone marrow biopsy"
+    ],
+    "correctIndex": 0,
+    "rationale": "Extreme thrombocytosis (≥1500 × 10⁹/L) is associated with bleeding from acquired von Willebrand disease and should be considered an indication for cytoreduction. BSH lists extreme or progressive thrombocytosis and/or haemorrhagic symptoms among the reasons to consider cytoreduction in low-risk patients (Grade 1B). Platelet count is not linked to thrombotic risk in PV, but it is linked to bleeding at extreme levels.",
+    "sourceResourceId": "bsh_pv_2018",
+    "topicId": "pv-risk-stratification",
+    "guidelineSection": "Thrombosis and bleeding risk; Recommendations: management options for all PV",
+    "evidenceGrade": "Grade 1B"
   }
 ]

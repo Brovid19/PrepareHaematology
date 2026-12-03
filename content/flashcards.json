@@ -596,5 +596,91 @@
     "front": "ELN supportive care: prophylaxis and transfusion thresholds?",
     "back": "Posaconazole antifungal prophylaxis during induction. Insufficient evidence for HSV prophylaxis; none for PJP.\nInfluenza and COVID-19 vaccination for all. G-CSF not routine.\nHb >8 g/dL; prophylactic platelets at <10 × 10⁹/L.",
     "guidelineRef": "ELN 2022 AML recommendations (Döhner et al.)"
+  },
+  {
+    "id": "fc_pv_01",
+    "domain": "Haemato-Oncology",
+    "topicId": "pv-erythrocytosis-workup",
+    "sourceResourceId": "bsh_pv_2018",
+    "recId": "dx-1",
+    "front": "Which patients should be investigated for erythrocytosis, and what is the first molecular test (BSH 2019 PV guideline)?",
+    "back": "Investigate a persistently raised venous haematocrit: >0·52 in men, >0·48 in women.\n\nTest JAK2 V617F on peripheral blood, with an assay sensitive to a mutant allele burden as low as 1–3% (Grade 1B). It is a stage 1 investigation.",
+    "guidelineRef": "McMullin 2019, p7 (1B)"
+  },
+  {
+    "id": "fc_pv_02",
+    "domain": "Haemato-Oncology",
+    "topicId": "pv-erythrocytosis-workup",
+    "sourceResourceId": "bsh_pv_2018",
+    "front": "In JAK2 V617F-negative erythrocytosis with no obvious secondary cause, how does serum EPO direct the next step?",
+    "back": "Normal or low EPO: JAK2 exon 12 analysis and consider bone marrow biopsy.\nHigh EPO: search for a secondary cause, including CT head and neck for cerebellar haemangioblastoma, meningioma or parathyroid tumour.\nYoung onset or family history: NGS panel for congenital erythrocytosis.",
+    "guidelineRef": "McMullin 2019, Figure 1, p3"
+  },
+  {
+    "id": "fc_pv_03",
+    "domain": "Haemato-Oncology",
+    "topicId": "pv-erythrocytosis-workup",
+    "sourceResourceId": "bsh_pv_2018",
+    "front": "What red cell mass result confirms an absolute erythrocytosis, and what are apparent and relative erythrocytosis?",
+    "back": "Absolute: RCM more than 25% above the mean predicted value.\nApparent: raised Hct with RCM in the normal range.\nRelative: normal RCM with a low plasma volume (e.g. dehydration).\nApparent and relative erythrocytosis need no further investigation.",
+    "guidelineRef": "McMullin 2019, p4"
+  },
+  {
+    "id": "fc_pv_04",
+    "domain": "Haemato-Oncology",
+    "topicId": "pv-diagnostic-criteria",
+    "sourceResourceId": "bsh_pv_2018",
+    "front": "What are the BSH criteria for JAK2-positive polycythaemia vera?",
+    "back": "Both of:\nA1 High Hct (>0·52 men, >0·48 women) or raised RCM (>25% above predicted)\nA2 Mutation in JAK2",
+    "guidelineRef": "McMullin 2019, Table 1, p4"
+  },
+  {
+    "id": "fc_pv_05",
+    "domain": "Haemato-Oncology",
+    "topicId": "pv-risk-stratification",
+    "sourceResourceId": "bsh_pv_2018",
+    "recId": "risk-2",
+    "front": "How is PV risk-stratified for thrombosis?",
+    "back": "High risk: age ≥65 years and/or prior PV-associated arterial or venous thrombosis.\nLow risk: age <65 and no PV-associated thrombosis.\n(Grade 1A, from age and thrombotic history)",
+    "guidelineRef": "McMullin 2019, p7 (1A)"
+  },
+  {
+    "id": "fc_pv_06",
+    "domain": "Haemato-Oncology",
+    "topicId": "pv-management-all",
+    "sourceResourceId": "bsh_pv_2018",
+    "recId": "all-1",
+    "front": "What haematocrit target and antiplatelet therapy does BSH recommend for all PV patients?",
+    "back": "Hct <0·45 in all patients, men and women alike (1A, CYTO-PV).\nLow dose aspirin 75–100 mg in all patients without a contraindication (1A, ECLAP).\nPlus targeted control of cardiovascular risk factors.",
+    "guidelineRef": "McMullin 2019, p12 (1A)"
+  },
+  {
+    "id": "fc_pv_07",
+    "domain": "Haemato-Oncology",
+    "topicId": "pv-cytoreduction",
+    "sourceResourceId": "bsh_pv_2018",
+    "recId": "hr-1",
+    "front": "What are the first and second-line cytoreductive options in high-risk PV?",
+    "back": "First line: hydroxycarbamide or interferon (preferably pegylated).\nSecond line: whichever of the two was not used first.\nRuxolitinib second or third line for HC resistance or intolerance.\n(Grade 1A)",
+    "guidelineRef": "McMullin 2019, p12 (1A)"
+  },
+  {
+    "id": "fc_pv_08",
+    "domain": "Haemato-Oncology",
+    "topicId": "pv-cytoreduction",
+    "sourceResourceId": "bsh_pv_2018",
+    "recId": "tl-1",
+    "front": "When are busulfan, 32P and pipobroman used in PV?",
+    "back": "Only in patients with limited life expectancy (Grade 1B), because they are leukaemogenic. 32P suits self-caring patients so carers are not exposed.",
+    "guidelineRef": "McMullin 2019, pp11–12 (1B)"
+  },
+  {
+    "id": "fc_pv_09",
+    "domain": "Haemato-Oncology",
+    "topicId": "pv-cytoreduction",
+    "sourceResourceId": "bsh_pv_2018",
+    "front": "How long before intended conception should hydroxycarbamide be stopped?",
+    "back": "3 months. HC is not safe in pregnancy, and patients taking it should use adequate contraception.",
+    "guidelineRef": "McMullin 2019, p10"
   }
 ]
