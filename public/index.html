@@ -1754,17 +1754,18 @@
         localStorage.setItem(PLAN_DONE_ON_KEY, JSON.stringify(planDoneOn));
       } catch (e) {}
       if (document.getElementById('tab-plan').classList.contains('active')) renderStudyPlan(true);
+      if (learnView.level === 'domain' && !learnSequence.some(t => t.domain === learnView.domain)) renderLearn();
       renderMyPlan();
       notionQueue(id, checked);
     }
-    function planItemHtml(it) {
+    function planItemHtml(it, idPrefix = 'pi-') {
       const done = planDone.has(it.id);
       const paper = it.paperId && approvedGuidelines.find(g => g.id === it.paperId);
       const kind = it.type === 'guideline' || it.type === 'textbook' ? '' : ` · ${it.type}`;
       return `<li class="${done ? 'done' : ''}">
-        <input type="checkbox" id="pi-${esc(it.id)}" ${done ? 'checked' : ''} onchange="togglePlanItem('${esc(it.id)}', this.checked)" aria-label="Read: ${esc(it.title)}">
+        <input type="checkbox" id="${idPrefix}${esc(it.id)}" ${done ? 'checked' : ''} onchange="togglePlanItem('${esc(it.id)}', this.checked)" aria-label="Read: ${esc(it.title)}">
         <span class="sp-body">
-          <label class="sp-title" for="pi-${esc(it.id)}">${esc(it.title)}</label>
+          <label class="sp-title" for="${idPrefix}${esc(it.id)}">${esc(it.title)}</label>
           <small>${esc(PLAN_SOURCE_LABEL[it.source] || it.source)}${esc(kind)} · ${esc(planMinutes(it.minutes))}${it.movedFrom != null ? ` · moved from week ${esc(String(it.movedFrom))}` : ''}</small>
           <span class="sp-actions">
             ${it.url ? `<a href="${esc(it.url)}" target="_blank" rel="noopener">Open guideline</a>` : '<span class="sp-textbook">From textbook: no approved guideline for this topic</span>'}
@@ -2331,7 +2332,15 @@
       (DOMAIN_ORDER.indexOf(a.domain) - DOMAIN_ORDER.indexOf(b.domain))
       || ((paperIndex.get(a.sourceResourceId) ?? 99) - (paperIndex.get(b.sourceResourceId) ?? 99))
       || ((a.order ?? 0) - (b.order ?? 0)));
-    const learnDomains = DOMAIN_ORDER.filter(d => learnSequence.some(t => t.domain === d));
+    // Every domain is listed, even before it has checked topic pages, so no part of the
+    // syllabus (e.g. Transfusion Medicine) disappears from Learn.
+    const learnDomains = DOMAIN_ORDER.slice();
+    // Study plan guidelines for a domain, in plan order (used while a domain has no topic pages).
+    function planItemsForDomain(domain) {
+      if (!SCHEDULE) return [];
+      return SCHEDULE.weeks.filter(w => w.domain === domain)
+        .flatMap(w => w.items.map(it => ({ ...it, week: w.week })));
+    }
 
     let learnView = { level: 'domains', domain: null, topicId: null };
     let learnSearch = '';
@@ -2495,6 +2504,18 @@
             const papers = Array.from(new Set(ts.map(t => t.sourceResourceId))).map(id => approvedGuidelines.find(g => g.id === id)).filter(Boolean);
             const read = ts.filter(t => topicsRead.has(t.id)).length;
             const meta = DOMAIN_META[d] || { icon: '📘', blurb: '' };
+            if (!ts.length) {
+              const planned = planItemsForDomain(d);
+              const doneN = planned.filter(it => planDone.has(it.id)).length;
+              return `<button class="domain-tile" onclick='openLearnDomain(${JSON.stringify(d)})'>
+              <span class="domain-icon" aria-hidden="true">${meta.icon}</span>
+              <span class="domain-name">${esc(d)}</span>
+              <span class="domain-blurb">${esc(meta.blurb)}</span>
+              <span class="domain-papers">Topic pages coming soon</span>
+              <span class="domain-foot">${planned.length ? `${planned.length} guidelines in your study plan · ${doneN} read` : 'No guidelines yet'}
+                ${planned.length ? `<span class="mini-progress" role="progressbar" aria-label="${esc(d)} guidelines read" aria-valuemin="0" aria-valuemax="${planned.length}" aria-valuenow="${doneN}"><span style="width:${Math.round(doneN / planned.length * 100)}%"></span></span>` : ''}</span>
+            </button>`;
+            }
             return `<button class="domain-tile" onclick='openLearnDomain(${JSON.stringify(d)})'>
               <span class="domain-icon" aria-hidden="true">${meta.icon}</span>
               <span class="domain-name">${esc(d)}</span>
@@ -2513,8 +2534,33 @@
         </section>`;
     }
 
+    // A domain with no checked topic pages yet: show its study plan guidelines instead.
+    function learnEmptyDomainHtml(domain) {
+      const planned = planItemsForDomain(domain);
+      const weeks = Array.from(new Set(planned.map(it => it.week)));
+      return `
+        <nav class="crumbs" aria-label="Breadcrumb"><button class="link-btn" onclick="openLearnHome()">Learn</button> › <span aria-current="page">${esc(domain)}</span></nav>
+        <div class="page-head">
+          <h2>${esc(domain)}</h2>
+          <p>No topic pages yet. Topic pages are added once a guideline has been summarised and checked against its PDF.</p>
+        </div>
+        ${planned.length ? `
+          <section class="card">
+            <h3 style="font-size:var(--fs-md); margin-bottom:6px;">Guidelines in your study plan</h3>
+            <p class="muted">${planned.length} guidelines across week${weeks.length === 1 ? '' : 's'} ${weeks.join(', ')}. Tick them off as you read them; this is the same list as in the study plan.</p>
+            ${weeks.map(wk => `<h4 style="color:var(--text-strong); margin:14px 0 0;">Week ${esc(String(wk))}</h4>
+              <ul class="sp-items">${planned.filter(it => it.week === wk).map(it => planItemHtml(it, 'lpi-')).join('')}</ul>`).join('')}
+          </section>` : ''}
+        <section class="card" style="margin-top:16px;">
+          <h3 style="font-size:var(--fs-md); margin-bottom:6px;">Add a ${esc(domain.toLowerCase())} paper</h3>
+          <p class="muted" style="margin-bottom:10px;">Upload one of these guidelines as a PDF and Claude will draft topic pages, flashcards and questions from it. Drafts stay on this device and are labelled as unchecked.</p>
+          <button class="btn btn-secondary" onclick="openSynthModal()">Submit a paper to Claude</button>
+        </section>`;
+    }
+
     function learnDomainHtml(domain) {
       const ts = learnSequence.filter(t => t.domain === domain);
+      if (!ts.length) return learnEmptyDomainHtml(domain);
       const paperIds = Array.from(new Set(ts.map(t => t.sourceResourceId)));
       const read = ts.filter(t => topicsRead.has(t.id)).length;
       const firstUnread = ts.find(t => !topicsRead.has(t.id)) || ts[0];
