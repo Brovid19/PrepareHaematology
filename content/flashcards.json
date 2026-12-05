@@ -682,5 +682,162 @@
     "front": "How long before intended conception should hydroxycarbamide be stopped?",
     "back": "3 months. HC is not safe in pregnancy, and patients taking it should use adequate contraception.",
     "guidelineRef": "McMullin 2019, p10"
+  },
+  {
+    "id": "fc_admin_01",
+    "topicId": "admin-monitoring",
+    "sourceResourceId": "bsh_administration_blood_components_2017",
+    "recId": "mon-1",
+    "front": "What is the minimum observation schedule for each unit of blood transfused (BSH 2017)?",
+    "back": "Pulse, BP, temperature AND respiratory rate:\n• Before: within 60 min of starting the unit\n• 15 min after the start of each unit\n• After: within 60 min of finishing the unit\n• Visual monitoring throughout (Grade 2B)\n\nRespiratory rate matters because dyspnoea and tachypnoea are early signs of serious reactions (TACO, TRALI).",
+    "guidelineRef": "Robinson 2017 (Grade 2B)",
+    "domain": "Transfusion Medicine"
+  },
+  {
+    "id": "fc_admin_02",
+    "topicId": "admin-collection-storage",
+    "sourceResourceId": "bsh_administration_blood_components_2017",
+    "front": "What are the JPAC rules for a red cell unit that has been out of temperature-controlled storage?",
+    "back": "• Best kept <30 min out; if so, may go back to the issue fridge\n• 30–60 min: do NOT return to the issue fridge; quarantine ≥6 h to return to 2–6 °C before reissue\n• No unit may have more than 3 such 30–60 min excursions\n• Once started, complete transfusion within 4 h of removal from controlled storage (Grade 2B)",
+    "guidelineRef": "Robinson 2017, Appendix 1 (JPAC 2016)",
+    "domain": "Transfusion Medicine"
+  },
+  {
+    "id": "fc_admin_03",
+    "topicId": "admin-principles",
+    "sourceResourceId": "bsh_administration_blood_components_2017",
+    "front": "Blood components are 'authorised', not 'prescribed'. Why, and which exception must be prescribed?",
+    "back": "Blood components (red cells, platelets, FFP, cryo, granulocytes) are excluded from the legal definition of medicinal products (Human Medicines Regulations 2012), so they are authorised.\n\nBlood products made from plasma, e.g. SD-FFP (Octaplas), albumin and anti-D immunoglobulin, are medicines and must be prescribed. SD-FFP is otherwise administered like a component.",
+    "guidelineRef": "Robinson 2017 (Blood components and blood products)",
+    "domain": "Transfusion Medicine"
+  },
+  {
+    "id": "fc_admin_04",
+    "topicId": "admin-bedside",
+    "sourceResourceId": "bsh_administration_blood_components_2017",
+    "recId": "admin-3",
+    "front": "Where and by whom must the final pre-administration check be done, and what must NOT be used for it?",
+    "back": "• Next to the patient (not at the nurses' station), by the registered HCP who will give the unit (Grade 1C)\n• Patient states name and DOB; ID band must match the written authorisation and the laboratory label on the pack\n• Check component type, special requirements, donation number, group, expiry and the pack itself\n• The compatibility report form and the clinical notes must NOT be used for the final ID check\n• If interrupted, restart the whole check",
+    "guidelineRef": "Robinson 2017 (Grade 1C)",
+    "domain": "Transfusion Medicine"
+  },
+  {
+    "id": "fc_atr_01",
+    "topicId": "atr-severe",
+    "sourceResourceId": "bsh_acute_transfusion_reactions_2023",
+    "recId": "mgmt-2",
+    "front": "How is anaphylaxis during a transfusion treated (doses by age)?",
+    "back": "IM adrenaline 1:1000 into the anterolateral mid-thigh (Grade 1A), even if thrombocytopenic or coagulopathic:\n• >12 years and adults: 0.5 mL (500 µg)\n• 6–12 years: 0.3 mL (300 µg)\n• <6 years: 0.15 mL (150 µg)\nRepeat every 5 min if needed.\nSupportive: 500–1000 mL crystalloid; chlorphenamine 10 mg IM/slow IV after resuscitation if skin features; bronchodilator for wheeze.",
+    "guidelineRef": "Soutar 2023 (Grade 1A)",
+    "domain": "Transfusion Medicine"
+  },
+  {
+    "id": "fc_atr_02",
+    "topicId": "atr-initial",
+    "sourceResourceId": "bsh_acute_transfusion_reactions_2023",
+    "recId": "init-3",
+    "front": "How are mild and moderate febrile transfusion reactions defined, and which can continue?",
+    "back": "Mild: temperature rise 1–2 °C to ≥38 °C but <39 °C, and/or pruritus or rash, WITHOUT other features. Transfusion may continue with treatment and direct observation (Grade 2B).\n\nModerate: ≥39 °C or a rise of ≥2 °C, and/or chills, rigors, myalgia, nausea or vomiting. Seek medical advice before restarting; if sustained, consider bacterial contamination or haemolysis (Grade 1C).",
+    "guidelineRef": "Soutar 2023",
+    "domain": "Transfusion Medicine"
+  },
+  {
+    "id": "fc_atr_03",
+    "topicId": "atr-iga",
+    "sourceResourceId": "bsh_acute_transfusion_reactions_2023",
+    "recId": "iga-2",
+    "front": "How should patients with IgA deficiency be transfused (BSH 2023)?",
+    "back": "• Measure IgA after anaphylaxis or recurrent severe febrile/inflammatory reactions within the first 15 min (2C)\n• Confirmed deficiency (<0.07 g/L) WITH previous reaction: washed red cells and washed platelets in additive solution for elective transfusion (1C); IgA-deficient plasma from the blood service if FFP needed\n• NO previous reaction: standard components with more frequent monitoring (2C)\n• Never delay life-saving transfusion waiting for washed components",
+    "guidelineRef": "Soutar 2023 (Grades 1C/2C)",
+    "domain": "Transfusion Medicine"
+  },
+  {
+    "id": "fc_atr_04",
+    "topicId": "atr-reporting",
+    "sourceResourceId": "bsh_acute_transfusion_reactions_2023",
+    "recId": "report-1",
+    "front": "Which acute transfusion reactions must be reported externally, and is SHOT reporting a legal requirement?",
+    "back": "All reactions EXCEPT mild febrile and/or allergic reactions must be reported to the MHRA and SHOT and reviewed in hospital (Grade 1C).\n\n• MHRA: legal requirement (Blood Safety and Quality Regulations 2005)\n• SHOT: professional requirement (mandated by accreditation), not statutory\n• Blood service: if bacterial contamination, TRALI, or severe neutropenia or thrombocytopenia is suspected, so associated components can be withdrawn",
+    "guidelineRef": "Soutar 2023 (Grade 1C)",
+    "domain": "Transfusion Medicine"
+  },
+  {
+    "id": "fc_aph_01",
+    "topicId": "aph-pe-indications",
+    "sourceResourceId": "bsh_apheresis_2025",
+    "recId": "pe-5",
+    "front": "What is the plasma exchange regimen for acute TTP (BSH 2025)?",
+    "back": "• Start as soon as possible, ideally within 4 h of presentation (1A)\n• At least daily until the platelet count is normal (Table 1: normal for 3 consecutive days)\n• 150% plasma volume initially, reducing to 100% on clinical response (1A); twice daily occasionally in very severe cases\n• Replacement fluid: SD-FFP only (1A)\n• Reducing the need for exchange with new therapies is a decision for a specialist TTP service",
+    "guidelineRef": "Howell 2025 (Grade 1A)",
+    "domain": "Transfusion Medicine"
+  },
+  {
+    "id": "fc_aph_02",
+    "topicId": "aph-hpc-collection",
+    "sourceResourceId": "bsh_apheresis_2025",
+    "recId": "hpc-5",
+    "front": "Peripheral CD34+ thresholds for autologous stem cell collection (BSH 2025)?",
+    "back": "• <5/µL: do not apherese\n• 10/µL: usual minimum to start apheresis (2C)\n• <15/µL on expected harvest day: pre-emptive plerixafor (1B)\n• <20/µL: consider large-volume leukapheresis, ≥3 blood volumes (1C)\n\nTarget: ≥2 × 10⁶ CD34+/kg (3–5 × 10⁶/kg gives faster engraftment; higher in myeloma).",
+    "guidelineRef": "Howell 2025",
+    "domain": "Transfusion Medicine"
+  },
+  {
+    "id": "fc_aph_03",
+    "topicId": "aph-patient-care",
+    "sourceResourceId": "bsh_apheresis_2025",
+    "recId": "ae-2",
+    "front": "How is citrate toxicity during apheresis recognised and treated?",
+    "back": "Commonest apheresis adverse event; worst with FFP (about 15% citrate by volume).\n• Mild: perioral or peripheral tingling\n• Moderate: nausea, vomiting, hypotension\n• Severe: chest tightness, tetany, prolonged QT, arrhythmia\nTreat: slow the citrate; oral calcium for grade I or early grade II; IV calcium for persistent grade II or grade III; correct metabolic alkalosis.\nChildren present with abdominal pain, vomiting and pallor.",
+    "guidelineRef": "Howell 2025, Table 3",
+    "domain": "Transfusion Medicine"
+  },
+  {
+    "id": "fc_aph_04",
+    "topicId": "aph-cytoreduction",
+    "sourceResourceId": "bsh_apheresis_2025",
+    "recId": "leuk-2",
+    "front": "What does the 2025 BSH guideline say about leukapheresis for hyperleukocytosis?",
+    "back": "• Hyperleukocytosis: WBC >100 × 10⁹/L\n• Priority: early chemotherapy and supportive care (1A)\n• No RCTs; no proven benefit in early mortality or overall survival → not generally recommended\n• May be appropriate with clinical leukostasis (pulmonary, cerebral, renal, priapism) or when chemotherapy is problematic, e.g. pregnancy (2C)\n• NOT in acute promyelocytic leukaemia (worsens coagulopathy)",
+    "guidelineRef": "Howell 2025 (Grades 1A/2C)",
+    "domain": "Transfusion Medicine"
+  },
+  {
+    "id": "fc_lims_01",
+    "topicId": "lims-issue",
+    "sourceResourceId": "bsh_transfusion_it_systems_2024",
+    "recId": "ops-2",
+    "front": "When must electronic issue (EI) of red cells NOT be used?",
+    "back": "• During planned or unplanned LIMS downtime\n• When the group or antibody screen was not transferred electronically from automation to the LIMS\n• With units not entered into stock electronically (e.g. keyboard entry)\n• When automated results have been manually edited\n\nEI and remote EI only if all criteria are met (Grade 2B); validate before use and after upgrades.",
+    "guidelineRef": "Staves 2024 (Grade 2B)",
+    "domain": "Transfusion Medicine"
+  },
+  {
+    "id": "fc_lims_02",
+    "topicId": "lims-stock-patient",
+    "sourceResourceId": "bsh_transfusion_it_systems_2024",
+    "recId": "ops-5",
+    "front": "What must a transfusion LIMS check before merging two patient records?",
+    "back": "It must alert if the records differ in:\n• ABO and/or D group\n• Antibody and/or antigen profiles\n• Special transfusion requirements\nDifferences must be resolved by a qualified person (password override). Only nominated staff merge, under a written policy, with an audit trail of both original records, date and time, and who did it. Traceability must be kept (Grade 2B). External (e.g. PAS) merges must not automatically merge LIMS records.",
+    "guidelineRef": "Staves 2024 (Grade 2B)",
+    "domain": "Transfusion Medicine"
+  },
+  {
+    "id": "fc_lims_03",
+    "topicId": "lims-scope",
+    "sourceResourceId": "bsh_transfusion_it_systems_2024",
+    "front": "In the 2024 BSH transfusion IT guideline, what does 'gender' mean, and why?",
+    "back": "The patient's genetic sex at birth, because component selection (e.g. D-negative, K-negative red cells, anti-D prophylaxis) depends on childbearing potential, to prevent HDFN.\n\nRecording that a patient is transgender requires their explicit permission (protected characteristic, Equality Act 2010). Systems can support case-by-case selection rules.",
+    "guidelineRef": "Staves 2024 (Use of the term gender)",
+    "domain": "Transfusion Medicine"
+  },
+  {
+    "id": "fc_lims_04",
+    "topicId": "lims-information-system",
+    "sourceResourceId": "bsh_transfusion_it_systems_2024",
+    "recId": "sys-1",
+    "front": "Which two recommendations in the transfusion IT guideline are graded 2A?",
+    "back": "1. All transfusion laboratories must have an effective business continuity plan allowing safe service if IT fails (2A).\n2. All IT systems including EBMS must have an appropriate back-up strategy that protects data and supports recovery (2A).\n\nRelated: continuity plans should meet ISO 22301 and be tested, including recovery; no single point of failure.",
+    "guidelineRef": "Staves 2024 (Grade 2A)",
+    "domain": "Transfusion Medicine"
   }
 ]

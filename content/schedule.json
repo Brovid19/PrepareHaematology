@@ -846,7 +846,8 @@
           "source": "BSH",
           "type": "guideline",
           "url": "https://b-s-h.org.uk/guidelines/guidelines/the-administration-of-blood-components",
-          "minutes": 75
+          "minutes": 75,
+          "paperId": "bsh_administration_blood_components_2017"
         },
         {
           "id": "guideline-on-the-investigation-and-management-of-acute-trans",
@@ -854,7 +855,8 @@
           "source": "BSH",
           "type": "guideline",
           "url": "https://b-s-h.org.uk/guidelines/guidelines/guideline-on-the-investigation-and-management-of-acute-transfusion-reactions",
-          "minutes": 60
+          "minutes": 60,
+          "paperId": "bsh_acute_transfusion_reactions_2023"
         },
         {
           "id": "apheresis-procedures-for-the-treatment-of-patients-and-for-t",
@@ -862,7 +864,8 @@
           "source": "BSH",
           "type": "guideline",
           "url": "https://b-s-h.org.uk/guidelines/guidelines/apheresis-procedures-for-the-treatment-of-patients-and-for-the-collection-of-cellular-therapy-products",
-          "minutes": 60
+          "minutes": 60,
+          "paperId": "bsh_apheresis_2025"
         },
         {
           "id": "guidelines-for-the-specification-implementation-and-manageme",
@@ -870,7 +873,8 @@
           "source": "BSH",
           "type": "guideline",
           "url": "https://b-s-h.org.uk/guidelines/guidelines/guidelines-for-the-specification-implementation-and-management-of-it-systems-in-hospital-transfusion-laboratories",
-          "minutes": 60
+          "minutes": 60,
+          "paperId": "bsh_transfusion_it_systems_2024"
         }
       ]
     },

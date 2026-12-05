@@ -1,0 +1,545 @@
+{
+  "guideline": {
+    "id": "bsh_apheresis_2025",
+    "title": "Apheresis procedures for the treatment of patients and for the collection of cellular therapy products: A British Society for Haematology guideline",
+    "issuingBody": "British Society for Haematology",
+    "year": 2025,
+    "category": "Transfusion Medicine",
+    "order": 30,
+    "citation": "Howell C, Billen A, Callaghan T, Douglas K, Griffin J, Potok D, et al. Transfus Med. 2025;35(6):503–530.",
+    "url": "https://doi.org/10.1111/tme.13144",
+    "isVerified": true,
+    "pdf": "TME_2025_Howell_Apheresis_procedures.pdf",
+    "overview": "The 2025 revision of the 2015 BSH apheresis guideline. It covers all plasma exchange, all therapeutic procedures on cell separators, and donor or patient apheresis to collect **cellular therapy products** (HPC-A, lymphocytes for **CAR-T** and other ATMPs), but **not** collection of blood components for transfusion. What has changed since 2015: more apheresis for **ATMPs**; **autoimmune encephalitis** is now a top-10 plasma exchange indication while **ANCA vasculitis** referrals fell after **PEXIVAS**; and gene therapy for **sickle cell disease** is expected to increase stem cell collections (possibly plerixafor-only mobilisation). It covers indications and technique for plasma exchange, red cell exchange, ECP, leukocytapheresis, thrombocytapheresis, HPC and ATMP collection and lipoprotein apheresis, then patient care, adverse events, children, vascular access and service governance."
+  },
+  "recommendations": [
+    {"id": "pe-1", "group": "Plasma exchange: indications", "grade": "1A", "page": 2, "text": "Plasma exchange is the main treatment in thrombotic thrombocytopenic purpura (TTP) and can be life-saving. It must be initiated as soon as possible, ideally within 4 h of presentation (1A). New therapies for TTP are in development and in certain patients may reduce or remove the need for plasma exchange. This should only be decided by a specialist TTP service."},
+    {"id": "pe-2", "group": "Plasma exchange: indications", "grade": null, "page": 2, "text": "Plasma exchange is indicated for conditions listed as Category I (first-line) or Category II (second-line) in the current version of the ASFA guidelines (1A to 1C depending on condition)."},
+    {"id": "pe-3", "group": "Plasma exchange: indications", "grade": "1C", "page": 2, "text": "Plasma exchange may be used as second- or third-line treatment for conditions listed as Category III in the current version of the ASFA guidelines, or for unlisted conditions where removal of a pathogenic antibody makes biological sense providing there is no published evidence that plasma exchange is ineffective or detrimental in the condition in question"},
+    {"id": "pe-4", "group": "Plasma exchange: indications", "grade": "1B", "page": 2, "text": "Plasma exchange should not be used for conditions where published evidence suggests lack of benefit or harm, such as ASFA Category IV conditions"},
+    {"id": "pe-5", "group": "Plasma exchange: volume and frequency", "grade": "1A", "page": 4, "text": "For TTP, at least daily plasma exchange should be performed until the platelet count is in the normal range, with exchange volume being 150% plasma volume initially and reducing to 100% plasma volume on clinical response (1A). In occasional patients with very severe TTP, plasma exchange may be required twice per day initially."},
+    {"id": "pe-6", "group": "Plasma exchange: volume and frequency", "grade": null, "page": 4, "text": "For anti-GBM disease, ANCA-associated vasculitides, autoimmune encephalitis, post-transplant glomerulosclerosis and Waldenström's macroglobulinaemia, specific advice on plasma exchange regimens is given in Table 1."},
+    {"id": "pe-7", "group": "Plasma exchange: volume and frequency", "grade": "1B", "page": 5, "text": "For prophylaxis and treatment of solid organ transplant rejection due to anti-ABO or anti-HLA antibodies, Transplant Units should establish detailed local written protocols for plasma exchange based on ASFA guidelines and other published evidence"},
+    {"id": "pe-8", "group": "Plasma exchange: volume and frequency", "grade": "1C", "page": 5, "text": "For most other indications (see Table 1 and ASFA guidelines for exceptions), an initial series of five exchanges at 100% plasma volume is recommended at daily or alternate-day intervals"},
+    {"id": "rf-1", "group": "Plasma exchange: replacement fluid", "grade": "1A", "page": 5, "text": "For TTP, complement-mediated haemolytic uraemic syndrome and related thrombotic microangiopathies, SD-FFP is recommended as the replacement fluid for plasma exchange"},
+    {"id": "rf-2", "group": "Plasma exchange: replacement fluid", "grade": "2C", "page": 5, "text": "For other indications, 4.5% or 5% HAS is generally the preferred replacement fluid"},
+    {"id": "rf-3", "group": "Plasma exchange: replacement fluid", "grade": "2C", "page": 5, "text": "Alternative colloid solutions such as Gelofusine may be used for patients who are allergic to HAS or who refuse blood products"},
+    {"id": "rf-4", "group": "Plasma exchange: replacement fluid", "grade": "1B", "page": 5, "text": "Patients undergoing a course of plasma exchange treatment should have coagulation parameters monitored including fibrinogen levels"},
+    {"id": "rf-5", "group": "Plasma exchange: replacement fluid", "grade": "2C", "page": 5, "text": "Patients undergoing plasma exchange who are at significant risk of haemorrhage (e.g., recent kidney biopsy or pulmonary haemorrhage) should have fibrinogen levels maintained above 1.0 g/L either by the use of FFP as partial replacement fluid for plasma exchange or by the use of cryoprecipitate after plasma exchange"},
+    {"id": "rf-6", "group": "Plasma exchange: replacement fluid", "grade": "1B", "page": 5, "text": "Drugs that are albumin-bound, or any drugs given by continuous intravenous infusion, may be removed by plasma exchange to a substantial extent. The referring clinician should be made aware of this to allow dosage adjustment as appropriate. Any intravenous medications should be given post-procedure where possible"},
+    {"id": "rbc-1", "group": "Red cell apheresis (erythrocytapheresis)", "grade": null, "page": 6, "text": "Indications for erythrocytapheresis include complications of SCD where transfusion is recommended and where red cell apheresis can be used to achieve the desired haematological and clinical targets. Clinical settings include ACS (1B), sepsis (1C), acute hepatic sequestration (1C), acute multi-organ failure (1C), progressive intrahepatic cholestasis (1C), primary stroke prevention (1A) and secondary stroke prevention (1A), acute stroke (1C) and priapism (1B). In SCD, it is also acceptable in preparation for elective surgery (1B) and by extrapolation prior to urgent surgery (2C). It can also be used to reduce the incidence of vaso-occlusive crises (1A), priapism (1A) and avascular necrosis (1A). Given the paucity of treatment options available to those with SCD it is also recommended as an option when other disease modifying therapies are insufficient or contraindicated."},
+    {"id": "rbc-2", "group": "Red cell apheresis (erythrocytapheresis)", "grade": "1C", "page": 7, "text": "Other potential indications are: rapid reduction of parasitaemia in malaria (1C) and in babesiosis (1C); isovolaemic haemoreduction in polycythaemia vera and erythrocytosis (1C) and in genetic haemochromatosis"},
+    {"id": "rbc-3", "group": "Red cell apheresis (erythrocytapheresis)", "grade": "1B", "page": 7, "text": "Red cell apheresis is less likely to lead to iron loading than other modalities and therefore is often considered in those on chronic transfusion programmes"},
+    {"id": "rbc-4", "group": "Red cell apheresis (erythrocytapheresis)", "grade": null, "page": 7, "text": "For erythrocytapheresis in SCD, red cells should Rh c, C, D, e, E and K compatible (1B), and negative for any clinically significant antibodies. The red cells should be sickle test negative (1C)."},
+    {"id": "rbc-5", "group": "Red cell apheresis (erythrocytapheresis)", "grade": "1C", "page": 7, "text": "Ultrasound cannulation should be available for those who need red cell apheresis (1C), and for those where this is unsuccessful, central venous access should be provided"},
+    {"id": "rbc-6", "group": "Red cell apheresis (erythrocytapheresis)", "grade": "1B", "page": 7, "text": "Red cell depletion mode is a useful method to reduce blood usage and iron loading in some patients"},
+    {"id": "ecp-1", "group": "Extracorporeal photopheresis", "grade": "1A", "page": 7, "text": "ECP is recommended as first-line therapy for erythrodermic CTCL"},
+    {"id": "ecp-2", "group": "Extracorporeal photopheresis", "grade": "1B", "page": 8, "text": "ECP may be considered as second-line treatment for cGVHD affecting the skin, mucosal membranes (mouth, eye), liver and gut"},
+    {"id": "ecp-3", "group": "Extracorporeal photopheresis", "grade": "1C", "page": 8, "text": "ECP schedule should be fortnightly paired treatments for a minimum assessment period of 3 months"},
+    {"id": "ecp-4", "group": "Extracorporeal photopheresis", "grade": "2C", "page": 8, "text": "ECP is suggested as one of a number of second-line agents for steroid-refractory aGvHD"},
+    {"id": "ecp-5", "group": "Extracorporeal photopheresis", "grade": "2C", "page": 8, "text": "ECP may be considered for prophylaxis or treatment of graft rejection in heart or lung transplantation"},
+    {"id": "ecp-6", "group": "Extracorporeal photopheresis", "grade": "1C", "page": 8, "text": "Application of ECP in alternative settings should be considered in the context of appropriate clinical trials"},
+    {"id": "leuk-1", "group": "Cytoreductive apheresis: leukocytapheresis", "grade": "1A", "page": 8, "text": "When treating hyperleukocytosis, clinicians must aim for early initiation of suitable chemotherapy and good supportive care, irrespective of the use of leukocytapheresis"},
+    {"id": "leuk-2", "group": "Cytoreductive apheresis: leukocytapheresis", "grade": "2C", "page": 8, "text": "Given the paucity of evidence with lack of RCTs and the heavy resource requirements, leukapheresis cannot be generally recommended for treatment of hyperleukocytosis. Its use may be appropriate in select patients as part of the management of hyperleukocytosis complicated by clinical leukostasis (pulmonary, cerebral and/or renal leukostasis, or priapism) or when the use of chemotherapy is problematic, for example, pregnancy"},
+    {"id": "gma-1", "group": "Cytoreductive apheresis: adsorptive leukocytapheresis", "grade": "1C", "page": 8, "text": "The routine use of adsorptive granulocyte and monocyte apheresis (GMA) in non-haematological disease cannot currently be recommended"},
+    {"id": "plt-1", "group": "Thrombocytapheresis", "grade": "1C", "page": 9, "text": "Thrombocytapheresis may be used in selected patients with myeloproliferative neoplasms who require immediate reduction of platelet count, for example, uncontrolled thrombocytosis associated with an acute serious event or prior to urgent surgery"},
+    {"id": "plt-2", "group": "Thrombocytapheresis", "grade": "1C", "page": 9, "text": "Thrombocytapheresis may be used in pregnant women with myeloproliferative neoplasms and high risk of foetal loss"},
+    {"id": "plt-3", "group": "Thrombocytapheresis", "grade": "1C", "page": 9, "text": "Thrombocytapheresis can be performed daily to achieve or maintain acceptable platelet counts where other therapy is unable to achieve this"},
+    {"id": "hpc-1", "group": "Cellular therapy product collection", "grade": "1A", "page": 10, "text": "Allogeneic HPC-A donors should have HPC mobilised using G-CSF alone at a dose of 10 μg/kg/day for 4 days prior to apheresis, with apheresis performed from Day 5 onwards, unless in a Research Ethics Committee-approved study"},
+    {"id": "hpc-2", "group": "Cellular therapy product collection", "grade": "1B", "page": 10, "text": "Autologous HPC-A patients may have HPC mobilised either with G-CSF alone or with mobilising chemotherapy plus G-CSF"},
+    {"id": "hpc-3", "group": "Cellular therapy product collection", "grade": "1B", "page": 10, "text": "Plerixafor may be used in patients who have failed one previous attempt at HPC mobilisation using a standard mobilisation regimen (rescue treatment); or in patients with a low peripheral CD34+ count (<15 per μL) on the day of expected harvest who are not considered to have a reasonable chance of collecting enough cells (pre-emptive treatment)"},
+    {"id": "hpc-4", "group": "Cellular therapy product collection", "grade": "1B", "page": 10, "text": "Initiation of autologous HPC-A collection should be based on flow-cytometric peripheral CD34+ cell count monitoring at the time of mobilisation"},
+    {"id": "hpc-5", "group": "Cellular therapy product collection", "grade": "2C", "page": 10, "text": "A peripheral CD34+ cell count of 10 per μL is recommended as the general minimum threshold for initiation of apheresis"},
+    {"id": "hpc-6", "group": "Cellular therapy product collection", "grade": "1C", "page": 10, "text": "Large volume leukapheresis (processing of three blood volumes or more) should be considered in autologous HPC-A patients with peripheral CD34+ cell counts of less than 20 per μL"},
+    {"id": "hpc-7", "group": "Cellular therapy product collection", "grade": "2C", "page": 10, "text": "For autologous HPC-A collection, a minimum collection target of 2 × 10⁶ CD34+ cells/kg of body weight is commonly used. For allogeneic HPC-A collections, the target dose per recipient's body weight will be advised by the recipient's transplant centre, and a target of 5 × 10⁶ CD34+ cells/kg of recipient body weight is not unusual"},
+    {"id": "atmp-1", "group": "Cellular therapy product collection", "grade": "1A", "page": 10, "text": "Collection of leukocytes by apheresis as starting material for ATMP manufacture should be performed in accordance with individual manufacturer recommendations and/or trial protocols"},
+    {"id": "la-1", "group": "Lipoprotein apheresis", "grade": "1A", "page": 11, "text": "LA is required for patients with homozygous FH or for compound heterozygotes, when serum cholesterol remains >9 mmol/L or decreases by < 50% despite treatment with high-dose statin, plus ezetimibe and/or bile acid sequestrants and/or nicotinic acid-containing compounds"},
+    {"id": "la-2", "group": "Lipoprotein apheresis", "grade": "1B", "page": 11, "text": "LA should be considered for patients with heterozygous FH or other forms of severe hypercholesterolaemia and with progressive coronary heart disease (CHD) whose LDL cholesterol remains >5 mmol/L or decreases by < 40% on maximally tolerable doses of combined drug therapy"},
+    {"id": "la-3", "group": "Lipoprotein apheresis", "grade": "1B", "page": 12, "text": "LA should be considered for patients with a raised Lp(a) level and progressive CHD despite treatment with maximally tolerable combined drug therapy"},
+    {"id": "la-4", "group": "Lipoprotein apheresis", "grade": "1C", "page": 12, "text": "LA procedure is performed weekly or bi-weekly in specialised units providing a regional or supra-regional service"},
+    {"id": "la-5", "group": "Lipoprotein apheresis", "grade": "1B", "page": 12, "text": "Treatment target reduction for LDL cholesterol for all patients on any LA treatment is an interval mean of <2.6 mmol/L or a 60%–75% reduction target. Lp(a) reduction aim is an interval mean of < 500 mg/L"},
+    {"id": "la-6", "group": "Lipoprotein apheresis", "grade": "1C", "page": 12, "text": "There should be quarterly screening and patient review for safety analysis"},
+    {"id": "la-7", "group": "Lipoprotein apheresis", "grade": "1B", "page": 12, "text": "Patients receiving LA who become pregnant can safely continue their treatment during their pregnancy"},
+    {"id": "consent-1", "group": "Care of the patient or donor", "grade": "1A", "page": 12, "text": "Informed consent must be obtained by trained staff according to national guidance and documented prior to an apheresis procedure"},
+    {"id": "plan-1", "group": "Care of the patient or donor", "grade": "1C", "page": 13, "text": "Prior to the initiation of a course of apheresis procedures, clinical assessment and laboratory results must be suitably documented and a therapeutic apheresis treatment plan must be produced"},
+    {"id": "care-1", "group": "Care of the patient or donor", "grade": "1A", "page": 13, "text": "The patient/donor must have the apheresis performed by a healthcare professional who is trained in apheresis and its possible complications, remaining in attendance throughout the apheresis procedure and immediately afterwards, with immediate availability of resuscitation facilities"},
+    {"id": "care-2", "group": "Care of the patient or donor", "grade": "1B", "page": 13, "text": "A light meal is encouraged prior to apheresis, and a good oral fluid intake is encouraged the day before the procedure"},
+    {"id": "care-3", "group": "Care of the patient or donor", "grade": "1B", "page": 13, "text": "The patient/donor should generally take all medication as prescribed. Angiotensin converting enzyme (ACE) inhibitor drugs increase the risk of vasovagal problems for all apheresis procedures, and where possible, patients should therefore withhold ACE inhibitors before the apheresis procedure"},
+    {"id": "post-1", "group": "Care of the patient or donor", "grade": "1B", "page": 14, "text": "Following apheresis, the patient/donor must be clinically assessed, post-treatment blood results reviewed as appropriate and completion of the procedure must be documented. Clinical outcome of a course of procedures must also be documented."},
+    {"id": "ae-1", "group": "Management of adverse events", "grade": "1C", "page": 15, "text": "When using citrate anticoagulant: administration of prophylactic calcium supplements should be considered in renal or hepatic impairment; where pre-existing hypocalcaemia or hypomagnesaemia cannot be corrected pre-procedure; in prolonged apheresis procedures such as large-volume leukapheresis for HPC-A collection; and/or where patients have previously experienced apheresis-related citrate toxicity"},
+    {"id": "ae-2", "group": "Management of adverse events", "grade": null, "page": 15, "text": "Oral calcium supplements should be used to treat Grade I or initial Grade II citrate toxicity. Intravenous calcium supplements should be used to treat persistent Grade II or Grade III citrate toxicity."},
+    {"id": "ae-3", "group": "Management of adverse events", "grade": "1B", "page": 15, "text": "ACE inhibitors should ideally be discontinued 24–72 h prior to plasma exchange procedures using FFP or LA procedures using LDL-apheresis and dextran sulphate cellulose systems"},
+    {"id": "ae-4", "group": "Management of adverse events", "grade": "1A", "page": 15, "text": "Specific vital sign monitoring regimes for transfusion during apheresis procedures should be incorporated into each organisation's transfusion policy. These should take account of differences in transfusing large volumes as part of exchange procedures and limitations related to measuring blood pressure"},
+    {"id": "ae-5", "group": "Management of adverse events", "grade": "1C", "page": 15, "text": "Consideration should be given to prophylactic antihistamines and/or hydrocortisone before procedures for patients who have experienced previous apheresis-related allergic reactions"},
+    {"id": "paed-1", "group": "Paediatric considerations", "grade": "1A", "page": 15, "text": "RBC prime of apheresis circuits should be undertaken in paediatric procedures where the ECV will represent more than 15% of the TBV. RBC prime should be considered for children who are significantly anaemic, even when the ECV is not greater than 15% of TBV"},
+    {"id": "paed-2", "group": "Paediatric considerations", "grade": "1B", "page": 15, "text": "Continuous flow technology should be used in paediatric procedures"},
+    {"id": "paed-3", "group": "Paediatric considerations", "grade": "1A", "page": 15, "text": "Rinse back should be omitted in paediatric procedures where RBC prime has been carried out"},
+    {"id": "paed-4", "group": "Paediatric considerations", "grade": "1A", "page": 15, "text": "Careful monitoring is required of paediatric patients for signs of apheresis reactions including hypocalcaemic toxicity"},
+    {"id": "paed-5", "group": "Paediatric considerations", "grade": "1B", "page": 15, "text": "Indications for paediatric LA: children with homozygous FH in whom drug treatment is insufficient should be started on LA before they reach 7 years of age or 50 kg"},
+    {"id": "paed-6", "group": "Paediatric considerations", "grade": "1A", "page": 15, "text": "Paediatric procedures should be carried out in an appropriate environment, usually at a children's hospital, with access to a paediatric medical and nursing team, including a paediatric resuscitation team and equipment"},
+    {"id": "vasc-1", "group": "Vascular access", "grade": "1A", "page": 17, "text": "Peripheral veins should always be used where possible for venous access before considering central venous access, as risks related to peripheral access are lower"},
+    {"id": "vasc-2", "group": "Vascular access", "grade": "1A", "page": 17, "text": "Central venous catheters for apheresis procedures should be dual-lumen, short and rigid-bodied with a gauge large enough to support the desired flow rates"},
+    {"id": "vasc-3", "group": "Vascular access", "grade": "1A", "page": 17, "text": "Care and anticoagulation of CVCs used for apheresis should maintain patency for adequate flow rates and minimise the risk of infection and build-up of fibrin via evidence-based protocols"},
+    {"id": "vasc-4", "group": "Vascular access", "grade": "1C", "page": 17, "text": "Initial insertion of a femoral CVC should be considered to allow urgent or emergency apheresis without delay when peripheral venous access is inadequate, even if femoral venous access may be undesirable or non-viable for the complete programme of procedures"},
+    {"id": "vasc-5", "group": "Vascular access", "grade": "1C", "page": 17, "text": "For long-term apheresis or loss of peripheral or CVC access, other options may be considered such as AV fistulae and grafts or implantable ports"},
+    {"id": "vasc-6", "group": "Vascular access", "grade": "1C", "page": 17, "text": "Local agreements should be in place to allow urgent insertion of CVCs by appropriately trained staff to facilitate apheresis procedures"},
+    {"id": "vasc-7", "group": "Vascular access", "grade": "1B", "page": 17, "text": "Adequate and age-appropriate venous access must be achieved for paediatric apheresis procedures to be undertaken successfully. Consideration must be given to the size and type of CVCs used in paediatrics to ensure adequate flow rates and reasonable procedure completion times"},
+    {"id": "svc-1", "group": "Service design and governance", "grade": "1A", "page": 17, "text": "The Apheresis Facility should be licensed and accredited as required by the governmental authority for the activities performed and abide by all applicable laws and regulations. Any facilities collecting CTPs must be licensed by HTA"},
+    {"id": "svc-2", "group": "Service design and governance", "grade": "2C", "page": 17, "text": "Trusts should identify a single individual as an Apheresis Lead, regardless of whether apheresis services are provided within the Trust or by another organisation"},
+    {"id": "svc-3", "group": "Service design and governance", "grade": "1A", "page": 17, "text": "Where apheresis services are provided by another organisation, written agreements must be in place delineating organisational responsibilities"},
+    {"id": "staff-1", "group": "Service design and governance", "grade": "1A", "page": 18, "text": "There must be an adequate number of trained personnel available for the procedures relative to the workload and the nature of the patients treated"},
+    {"id": "staff-2", "group": "Service design and governance", "grade": "1A", "page": 18, "text": "All personnel performing, or supervising apheresis procedures should be appropriately qualified and trained for their respective roles, and their competencies should be assessed and documented. This must include up-to-date training in cardiopulmonary resuscitation and anaphylaxis treatment as per UK Resuscitation Council guidelines"},
+    {"id": "fac-1", "group": "Service design and governance", "grade": "1A", "page": 18, "text": "A Therapeutic Apheresis Facility should have adequate, designated space for patient/donor assessment and procedures, minimising risk of transmission of communicable diseases and (where relevant) mix-up of any collected CTP."},
+    {"id": "fac-2", "group": "Service design and governance", "grade": "1B", "page": 18, "text": "Patients should undergo their apheresis sessions on treatment couches or beds, which must be suitable for treatment of hypotensive episodes. Adequate consideration should be made to maintain patient dignity and privacy"},
+    {"id": "qmp-1", "group": "Service design and governance", "grade": "1B", "page": 18, "text": "The lead clinician will be responsible for ensuring that the Therapeutic Apheresis Facility implements a QMP including as a minimum development of SOPs, AE reporting, audit and development of third party/service level agreements, where appropriate"},
+    {"id": "mach-1", "group": "Service design and governance", "grade": "2C", "page": 20, "text": "The decision to purchase or lease a specific cell separator should be taken in the context of the type of procedures carried out in the facility, the efficiency of the equipment in procedures carried out in the facility, and the maintenance and training support provided by the manufacturer"},
+    {"id": "mach-2", "group": "Service design and governance", "grade": "1A", "page": 20, "text": "All equipment and critical procedures should be validated and results reviewed by the lead clinician"}
+  ],
+  "topics": [
+    {
+      "id": "aph-pe-indications",
+      "name": "Plasma exchange: indications and regimens (Table 1)",
+      "pages": [2, 3, 4, 5],
+      "why": "TTP is the one plasma exchange indication that is an emergency (within 4 h), and the ASFA categories and Table 1 regimens are frequently examined.",
+      "keyPoints": [
+        "Plasma exchange removes **pathogenic antibodies or other macromolecules**, or rarely **albumin-bound small molecules** (drugs, toxins) that stay mainly intravascular.",
+        "**ASFA categories:** **I** = strong evidence for **first-line**; **II** = strong evidence for **second-line**; **III** = some evidence for second-line; **IV** = evidence of **no benefit or harm** (do not use).",
+        "Category III or **unlisted** conditions: may be used second- or third-line where removing an antibody **makes biological sense** and there is no evidence it is ineffective or harmful.",
+        "**TTP: start within 4 h of presentation.** Daily exchange until the platelet count is **normal for 3 consecutive days**; **150% plasma volume** until response, then **100%**. Very severe cases may need **twice daily** at first. **SD-FFP only.** New therapies may reduce or remove the need for plasma exchange, but **only a specialist TTP service** should decide this.",
+        "Modelling shows the optimal volume per procedure is **100–150% of plasma volume**. Most indications: an initial **five exchanges at 100% plasma volume, daily or alternate days**.",
+        "Exceptions needing more intensive regimens: **TTP, anti-GBM disease, ABO or HLA antibody-mediated transplant rejection, recurrent FSGS after renal transplant, autoimmune encephalitis, ANCA vasculitis**.",
+        "**Myasthenia gravis** (Cat I): crisis, five exchanges daily or alternate days. Before **thymectomy**, 3–5 alternate-day exchanges, and make sure **fibrinogen is normal** before surgery.",
+        "**Autoimmune encephalitis** (Cat I, now a top-10 indication): **5–10 exchanges over 1–3 weeks**.",
+        "**Anti-GBM disease** (Cat I): **no benefit if already dialysis-dependent without pulmonary haemorrhage**. Otherwise **10 exchanges over 14 days** (first three daily). **Avoid exchange for 24 h after renal biopsy.**",
+        "**ANCA vasculitis** is now **Category III**: **7–8 exchanges over 10–12 days**. Referrals fell after **PEXIVAS** cast doubt on survival or renal benefit, although a UK renal consensus still weakly supports it for a subset.",
+        "**Hyperviscosity (mainly Waldenström)** (Cat I): **1–3 exchanges at 100–150%**, weekly to twice weekly, as a **bridge to cytoreduction** or to lower **IgM before rituximab**.",
+        "**Cryoglobulinaemia** (Cat II): **five exchanges over about 2 weeks** for severe features (ulcers, glomerulonephritis, neuropathy, limb ischaemia); maintenance may be needed.",
+        "Other Table 1 indications: **recurrent FSGS after kidney transplant** (Cat I; proteinuria guides response), **NMO** (Cat II; steroid-refractory attacks, about 5 procedures), **CIDP** (Cat I; 5–6 exchanges over 2 weeks).",
+        "**Maintenance** plasma exchange is generally **not** recommended, except for hyperviscosity, cryoproteinaemias and refractory antibody-mediated disease (every **2 to 6 weeks**, guided by symptoms or levels).",
+        "**ABO- or HLA-incompatible transplantation:** transplant units need **detailed local written protocols** based on ASFA."
+      ],
+      "tables": [
+        {
+          "title": "Table 1 (condensed): common plasma exchange indications",
+          "page": 3,
+          "columns": ["Indication (ASFA)", "Regimen", "Replacement fluid"],
+          "rows": [
+            ["TTP or atypical HUS (I)", "Within 4 h; daily until platelets normal for 3 days; 150% then 100% PV", "SD-FFP only"],
+            ["Myasthenia gravis (I)", "Crisis: 5 × 100% PV daily or alternate days; pre-thymectomy 3–5", "4.5–5% HAS"],
+            ["Autoimmune encephalitis (I)", "5–10 × 100% PV over 1–3 weeks", "4.5–5% HAS"],
+            ["Anti-GBM disease (I)", "10 × 100% PV over 14 days; none if dialysis-dependent without lung haemorrhage", "HAS; FFP for last litre if pulmonary haemorrhage or recent biopsy"],
+            ["ANCA vasculitis (III)", "7–8 × 100% PV over 10–12 days", "HAS; FFP as for anti-GBM"],
+            ["Hyperviscosity, Waldenström (I)", "1–3 × 100–150% PV, weekly to twice weekly", "4.5–5% HAS"],
+            ["Cryoglobulinaemia (II)", "5 × 100% PV over about 2 weeks; maintenance possible", "4.5–5% HAS"],
+            ["Recurrent FSGS post-transplant (I)", "Daily or alternate days; then by proteinuria", "4.5–5% HAS"],
+            ["NMO (II)", "About 5 (range 2–20) for steroid-refractory attacks", "4.5–5% HAS"],
+            ["CIDP (I)", "5–6 × 100% PV over 2 weeks", "4.5–5% HAS"]
+          ]
+        }
+      ],
+      "numbers": [
+        ["4 h", "time from presentation to start plasma exchange in TTP (1A)"],
+        ["150% → 100%", "plasma volume exchanged in TTP, before and after response"],
+        ["5 × 100%", "standard initial course for most indications (1C)"],
+        ["24 h", "avoid plasma exchange after renal biopsy"],
+        ["2–6 weeks", "interval for maintenance exchange when indicated"]
+      ],
+      "recs": ["pe-1", "pe-2", "pe-3", "pe-4", "pe-5", "pe-6", "pe-7", "pe-8"],
+      "pitfalls": [
+        "ANCA vasculitis is no longer a routine indication. It is ASFA Category III after PEXIVAS.",
+        "In anti-GBM disease, plasma exchange is not helpful if the patient is already dialysis-dependent and has no pulmonary haemorrhage.",
+        "TTP is daily exchange until the platelets are normal, not a fixed course of five."
+      ],
+      "hook": "TTP: four hours, one-fifty, FFP from SD. Everyone else: five at one hundred, with albumin.",
+      "selfTest": [
+        {
+          "q": "How quickly should plasma exchange start in TTP, and what volume is exchanged?",
+          "a": "As soon as possible, ideally within 4 h of presentation (1A). 150% plasma volume initially, reducing to 100% on response, daily until the platelet count is normal."
+        },
+        {
+          "q": "What is the standard initial plasma exchange course for most indications?",
+          "a": "Five exchanges of 100% plasma volume at daily or alternate-day intervals (1C)."
+        },
+        {
+          "q": "What does ASFA Category IV mean?",
+          "a": "Published evidence suggests lack of benefit or harm, so plasma exchange should not be used (1B)."
+        }
+      ]
+    },
+    {
+      "id": "aph-pe-fluids",
+      "name": "Plasma exchange: replacement fluid, fibrinogen and drugs",
+      "pages": [5],
+      "why": "Choosing the replacement fluid (SD-FFP for TTP, albumin for everything else) and managing dilutional coagulopathy are practical everyday decisions.",
+      "keyPoints": [
+        "**TTP, complement-mediated HUS and related TMAs:** **SD-FFP is the sole replacement fluid** in the UK.",
+        "Everything else: **4.5–5% human albumin solution (HAS)** is the most widely used. Unlike crystalloid, it maintains **blood viscosity and physiological albumin**.",
+        "**Crystalloid as partial replacement** saves cost and exposure but **increases hypotensive reactions**. **5% HAS with Gelofusine** may be used with careful ongoing surveillance. Gelofusine alone can be used if allergic to HAS or blood products are refused.",
+        "Albumin replacement causes **dilutional coagulopathy**. **Hypofibrinogenaemia is commoner and lasts longer** than prolonged PT or APTT.",
+        "Monitor **coagulation including fibrinogen** throughout a course.",
+        "High bleeding risk (**recent kidney biopsy, pulmonary haemorrhage**, ABO-incompatible renal transplant shortly before surgery): keep **fibrinogen above 1.0 g/L** using **FFP as partial replacement** or **cryoprecipitate after** the exchange.",
+        "In anti-GBM or ANCA disease with pulmonary haemorrhage or recent biopsy, consider **FFP for the last litre**, or **FFP for the whole exchange** if haemorrhage is life-threatening.",
+        "Without bleeding risk, **lengthening the interval** between exchanges can prevent low fibrinogen if this does not harm the outcome.",
+        "**Drugs:** albumin-bound drugs and drugs given by **continuous IV infusion** may be substantially removed. Tell the referring clinician, and give IV drugs **after** the procedure where possible."
+      ],
+      "numbers": [
+        [">1.0 g/L", "fibrinogen target in patients at high bleeding risk"],
+        ["4.5–5%", "human albumin solution concentration used as replacement"]
+      ],
+      "recs": ["rf-1", "rf-2", "rf-3", "rf-4", "rf-5", "rf-6"],
+      "pitfalls": [
+        "Albumin is the wrong fluid for TTP: SD-FFP replaces ADAMTS13.",
+        "Give IV drugs after the exchange, not before, or they will be removed."
+      ],
+      "hook": "TTP gets plasma, everyone else gets albumin, and watch the fibrinogen fall.",
+      "selfTest": [
+        {
+          "q": "What replacement fluid is used for plasma exchange in TTP?",
+          "a": "Solvent detergent-treated FFP (SD-FFP) as the sole replacement fluid (1A)."
+        },
+        {
+          "q": "A patient with recent kidney biopsy needs plasma exchange. How is fibrinogen managed?",
+          "a": "Keep fibrinogen above 1.0 g/L using FFP as partial replacement or cryoprecipitate after the exchange (2C)."
+        }
+      ]
+    },
+    {
+      "id": "aph-red-cell-exchange",
+      "name": "Red cell exchange (erythrocytapheresis)",
+      "pages": [5, 6, 7],
+      "why": "Automated red cell exchange is central to sickle cell disease care, and the HbS targets and red cell matching rules are common exam material.",
+      "keyPoints": [
+        "Mainly used to **lower the HbS percentage in SCD**. It can also lower Hb, remove other abnormal Hb and, set correctly, **reduce iron loading**. Think of the indication for transfusion first, then choose the modality (top-up, manual exchange or automated exchange).",
+        "Nationally, **adults** on regular programmes mostly receive **automated exchange**, while **children** receive **top-up** transfusion. The commonest reason is **primary or secondary stroke prevention**.",
+        "UK data: automated exchange uses about **10 units every 6 weeks**, against **3 units every 4 weeks** for manual exchange or simple transfusion.",
+        "**Emergency** use is mostly for **acute chest syndrome** (best practice, especially in children). Also sepsis, acute hepatic sequestration, multi-organ failure, intrahepatic cholestasis, acute stroke (exchange lowers subsequent stroke risk more than top-up), **priapism** and before urgent surgery.",
+        "**Elective / chronic** use: stroke prevention, **fewer painful crises, avascular necrosis, priapism**, **less iron loading**, and **lower alloimmunisation** in children than simple transfusion. Also before elective surgery and in **pregnancy** (TAPS-2 trial).",
+        "**Red cells for SCD:** **Rh (C, c, D, E, e) and K compatible**, negative for clinically significant antibodies, and **sickle test negative**. Wider antigen matching may reduce alloimmunisation but is not fully researched.",
+        "**Target HbS:** in the acute setting often **below 30%**. In stroke prevention programmes the trials used a **peak HbS of 30%**. Lowering post-procedure HbS much below **12–15%** gives **diminishing returns**.",
+        "Optimise by changing the post-procedure HbS target or the **interval**. Failure to reach targets is usually due to individual **erythropoietic rate**.",
+        "**Venous access** is often difficult: **ultrasound-guided cannulation** reduces central line use. **Depletion mode** (saline first) reduces blood use and iron loading.",
+        "**Other indications:** malaria and babesiosis with high parasitaemia (>10%; rapid clearance but no proven survival benefit); **polycythaemia vera** (isovolaemic haemoreduction, e.g. unstable patients or before surgery); **haemochromatosis** (faster iron removal, but no outcome benefit shown)."
+      ],
+      "numbers": [
+        ["<30%", "usual HbS target (acute) and peak HbS in stroke prevention"],
+        ["12–15%", "post-procedure HbS below which returns diminish"],
+        ["10 units / 6 weeks", "average automated exchange use vs 3 units / 4 weeks for top-up or manual"]
+      ],
+      "recs": ["rbc-1", "rbc-2", "rbc-3", "rbc-4", "rbc-5", "rbc-6"],
+      "pitfalls": [
+        "Red cells for SCD must be Rh and K matched and HbS-negative (sickle test negative).",
+        "Exchange in malaria clears parasites quickly but has not been shown to improve survival."
+      ],
+      "hook": "Sickle exchange: Rh-K matched, sickle-negative, aim under 30, stop chasing below 15.",
+      "selfTest": [
+        {
+          "q": "What red cell specification is needed for erythrocytapheresis in SCD?",
+          "a": "Rh (C, c, D, E, e) and K compatible (1B), negative for clinically significant antibodies, and sickle test negative (1C)."
+        },
+        {
+          "q": "Why is automated red cell exchange often preferred for chronic transfusion programmes?",
+          "a": "It is less likely to cause iron loading than other modalities (1B), and is associated with lower alloimmunisation in children."
+        }
+      ]
+    },
+    {
+      "id": "aph-ecp",
+      "name": "Extracorporeal photopheresis (ECP)",
+      "pages": [7, 8],
+      "why": "ECP is first-line for erythrodermic CTCL and second-line for GvHD, and the open versus closed systems and the treatment schedule are testable.",
+      "keyPoints": [
+        "ECP is **immunomodulatory, not immunosuppressive**: about **5% of mononuclear cells** are collected, exposed to **UV-A with psoralen (8-methoxypsoralen)** and re-infused. Good safety profile.",
+        "**Closed systems:** collection and UV-A irradiation inside one device. **Open systems:** buffy coat collected, irradiated in a separate device and returned, giving a higher cell dose but **higher risk of microbial contamination**.",
+        "**Erythrodermic CTCL** (mycosis fungoides, **Sézary syndrome**): **first-line** therapy (1A) in UK, European and US guidance.",
+        "**Chronic GvHD:** second-line for **steroid-intolerant, -refractory or -dependent** disease of skin, mouth, eye, liver and gut. **Best response is in the skin.** ASFA Category II.",
+        "**Acute GvHD:** one of several second-line agents for **steroid-refractory stage II–IV** disease (2C; **ASFA 1C**, Category II).",
+        "**Schedule:** **paired treatments every 2 weeks** for at least **3 months** before assessing response.",
+        "Some evidence for **heart and lung transplant rejection** (ASFA Category II). Crohn's disease and immune skin diseases only in **trials**."
+      ],
+      "numbers": [
+        ["5%", "proportion of mononuclear cells treated"],
+        ["Fortnightly pairs", "ECP schedule"],
+        ["3 months", "minimum assessment period"]
+      ],
+      "recs": ["ecp-1", "ecp-2", "ecp-3", "ecp-4", "ecp-5", "ecp-6"],
+      "pitfalls": [
+        "ECP is not immunosuppressive, which is why it suits patients at risk of infection.",
+        "Do not judge response to ECP before 3 months of fortnightly paired treatments."
+      ],
+      "hook": "Light and psoralen: first for Sézary, second for GvHD, judge at 3 months.",
+      "selfTest": [
+        {
+          "q": "For which condition is ECP recommended first-line?",
+          "a": "Erythrodermic cutaneous T-cell lymphoma, including Sézary syndrome (1A)."
+        },
+        {
+          "q": "What is the recommended ECP schedule?",
+          "a": "Fortnightly paired treatments for a minimum assessment period of 3 months (1C)."
+        }
+      ]
+    },
+    {
+      "id": "aph-cytoreduction",
+      "name": "Leukocytapheresis and thrombocytapheresis",
+      "pages": [8, 9],
+      "why": "Leukapheresis for hyperleukocytosis is often requested but has no proven survival benefit, and it is contraindicated in APL.",
+      "keyPoints": [
+        "**Hyperleukocytosis:** WBC usually **>100 × 10⁹/L** in leukaemia or MPN.",
+        "**Do not leukapherese in acute promyelocytic leukaemia**: it may worsen the coagulopathy.",
+        "There are **no RCTs**. A meta-analysis of **21 studies** found **no effect on early mortality**. A propensity-matched study found no difference in early death, TLS or DIC. A large international study (**n=113**) found no improvement in **30-day mortality or overall survival** on multivariate analysis. **No study shows better overall survival.**",
+        "**Priority is early chemotherapy and supportive care** (1A). Leukapheresis **cannot be generally recommended** but may help in **clinical leukostasis** (pulmonary, cerebral, renal, priapism) or when chemotherapy is a problem, e.g. **pregnancy** (CML in pregnancy has been managed this way).",
+        "Response: clinical improvement and/or a **≥20% fall in count**. Most need **one** procedure, some two or three.",
+        "**Adsorptive granulocyte and monocyte apheresis** (GMA) for ulcerative colitis has mixed RCT results. **Not routinely recommended** in non-haematological disease.",
+        "**Thrombocytapheresis:** primary thrombocytosis in **MPN** raises thrombosis risk and can cause bleeding from **acquired von Willebrand disease**, especially with platelets **>1000–1500 × 10⁹/L**. Secondary (reactive) thrombocytosis does not, so thrombocytapheresis is **not recommended** for it.",
+        "Each procedure lowers platelets by only **30–60%** and they **reaccumulate quickly**, so use it as an **adjunct to cytoreductive drugs**, e.g. before emergency surgery, during acute events, in **pregnancy with high risk of fetal loss**, or after splenectomy rebound.",
+        "Aim for **<450 × 10⁹/L** with resolution of symptoms in acute events. Use **citrate** (anticoagulant to whole blood **1:6 to 1:12**), **avoid heparin** (circuit clotting). Replacement fluid is not usually needed; in **children**, 5% HAS if **>15% of TBV** is removed. It can be done **daily**."
+      ],
+      "numbers": [
+        [">100 × 10⁹/L", "WBC defining hyperleukocytosis"],
+        ["≥20%", "fall in count indicating response to leukocytapheresis"],
+        [">1000–1500 × 10⁹/L", "platelet count with sharply higher thrombosis and bleeding risk in MPN"],
+        ["30–60%", "platelet fall per thrombocytapheresis procedure"],
+        ["<450 × 10⁹/L", "platelet target in acute thrombotic or haemorrhagic events"]
+      ],
+      "recs": ["leuk-1", "leuk-2", "gma-1", "plt-1", "plt-2", "plt-3"],
+      "pitfalls": [
+        "Leukapheresis is contraindicated in APL because it can worsen the coagulopathy.",
+        "Leukapheresis must never delay chemotherapy (1A).",
+        "Use citrate, not heparin, for thrombocytapheresis."
+      ],
+      "hook": "White cells: chemo first, apheresis only for stasis, never for APL.",
+      "selfTest": [
+        {
+          "q": "In which leukaemia is leukocytapheresis not recommended, and why?",
+          "a": "Acute promyelocytic leukaemia, because it may worsen the associated coagulopathy."
+        },
+        {
+          "q": "When might leukapheresis be appropriate in hyperleukocytosis?",
+          "a": "In selected patients with clinical leukostasis (pulmonary, cerebral, renal, priapism) or when chemotherapy is problematic, e.g. pregnancy (2C)."
+        },
+        {
+          "q": "How much does one thrombocytapheresis procedure lower the platelet count?",
+          "a": "By about 30–60%, temporarily, so it is used alongside cytoreductive drugs."
+        }
+      ]
+    },
+    {
+      "id": "aph-hpc-collection",
+      "name": "Stem cell (HPC-A), lymphocyte and ATMP collection",
+      "pages": [9, 10],
+      "why": "The CD34+ thresholds (5, 10, 15, 20 per µL) and collection targets (2 and 5 × 10⁶/kg) are favourite numbers for questions.",
+      "keyPoints": [
+        "**Allogeneic donors:** **G-CSF alone, 10 µg/kg/day for 4 days**, apheresis from **day 5**. **Biosimilar G-CSF** may now be used (originator-only advice has been withdrawn).",
+        "**Autologous patients:** G-CSF alone or **chemo-mobilisation** (chemotherapy plus G-CSF; rebound after marrow suppression).",
+        "**Plerixafor** (CXCR4 antagonist): **rescue** after one failed standard mobilisation, or **pre-emptively** if peripheral **CD34+ <15/µL** on the expected harvest day.",
+        "Measure **peripheral CD34+ by flow cytometry** before starting (after 4 days of G-CSF, or at white count recovery after chemo-mobilisation).",
+        "**Do not apherese if CD34+ <5/µL.** Most UK centres start at **10/µL**.",
+        "Machines default to **two blood volumes**. Consider **large-volume leukapheresis (≥3 blood volumes)** if CD34+ **<20/µL**.",
+        "**Targets:** minimum **2 × 10⁶ CD34+/kg** (autologous) for stable engraftment. **3–5 × 10⁶/kg** gives faster neutrophil and platelet recovery. **Myeloma** targets are higher, to store cells for further transplants. **Allogeneic:** set by the transplant centre; **5 × 10⁶/kg of recipient weight** is not unusual.",
+        "**Donor lymphocytes (DLI)** for mixed chimerism or MRD: standard mononuclear cell collection of 2–3 blood volumes, **no G-CSF and no CD34+ count**.",
+        "**ATMPs (e.g. CAR-T):** **unstimulated** mononuclear cell collections (no G-CSF or plerixafor), mostly lymphocytes and monocytes. Respect **wash-out periods** after chemotherapy or steroids. Follow the **manufacturer or trial protocol** (1A).",
+        "**SCD gene therapy** may increase collections. **G-CSF is risky in SCD**, so **single-agent plerixafor** may be used."
+      ],
+      "numbers": [
+        ["10 µg/kg/day × 4 days", "G-CSF for allogeneic donors; apheresis from day 5"],
+        ["<5/µL", "peripheral CD34+ below which apheresis should not be done"],
+        ["10/µL", "usual CD34+ trigger to start apheresis (2C)"],
+        ["<15/µL", "CD34+ on harvest day supporting pre-emptive plerixafor"],
+        ["<20/µL", "CD34+ at which large-volume leukapheresis is considered"],
+        ["2 × 10⁶/kg", "minimum autologous CD34+ target (3–5 desirable)"]
+      ],
+      "recs": ["hpc-1", "hpc-2", "hpc-3", "hpc-4", "hpc-5", "hpc-6", "hpc-7", "atmp-1"],
+      "pitfalls": [
+        "G-CSF is dangerous in sickle cell disease, so plerixafor alone may be used for mobilisation.",
+        "CAR-T starting material is collected unstimulated: no G-CSF or plerixafor."
+      ],
+      "hook": "CD34: under 5 don't bother, 10 start, under 15 add plerixafor, under 20 go large. Collect at least 2.",
+      "selfTest": [
+        {
+          "q": "How are allogeneic peripheral blood stem cell donors mobilised?",
+          "a": "G-CSF alone, 10 µg/kg/day for 4 days, with apheresis from day 5 onwards (1A), unless in an approved research study."
+        },
+        {
+          "q": "When is plerixafor indicated for autologous mobilisation?",
+          "a": "After one failed standard mobilisation (rescue), or pre-emptively when the peripheral CD34+ is below 15/µL on the expected harvest day (1B)."
+        },
+        {
+          "q": "What is the minimum CD34+ dose for autologous transplant?",
+          "a": "2 × 10⁶ CD34+ cells/kg, with 3–5 × 10⁶/kg associated with faster engraftment."
+        }
+      ]
+    },
+    {
+      "id": "aph-lipoprotein",
+      "name": "Lipoprotein apheresis",
+      "pages": [10, 11, 12],
+      "why": "The cholesterol thresholds for starting lipoprotein apheresis in familial hypercholesterolaemia are specific numbers that are easy to examine.",
+      "keyPoints": [
+        "Removes **LDL and Lp(a)** from whole blood or plasma by **adsorption, precipitation or filtration** (several UK platforms; Table 2). Efficacy and safety are **broadly equivalent**. Removal depends on the volume treated and column size.",
+        "**Familial hypercholesterolaemia (FH):** untreated heterozygotes usually develop cardiovascular disease **before 55**; homozygotes earlier, with death in childhood.",
+        "**Homozygous FH or compound heterozygotes:** LA is **required** if cholesterol stays **>9 mmol/L** or falls by **<50%** despite high-dose statin plus ezetimibe and/or other agents (1A).",
+        "**Heterozygous FH or severe hypercholesterolaemia with progressive CHD:** consider LA if LDL stays **>5 mmol/L** or falls by **<40%** on maximal combined drugs (1B).",
+        "**Raised Lp(a) with progressive CHD** despite maximal drugs: consider LA (1B). UK registry: **LDL −43%, Lp(a) −38%, major cardiovascular events −62.5%**.",
+        "Systematic review: LDL lowered by **57–75%** (homozygous) and **58–63%** (heterozygous). New drugs (**evolocumab, alirocumab**) may mean fewer heterozygotes need LA.",
+        "**Treatment:** **weekly or every 2 weeks** in **specialised regional or supra-regional units**. Targets: interval mean **LDL <2.6 mmol/L** or a **60–75% reduction**; **Lp(a) <500 mg/L**. **Quarterly** safety review.",
+        "**Pregnancy:** LA can **safely continue**.",
+        "**Children** with homozygous FH not controlled by drugs should start LA **before 7 years or 50 kg**.",
+        "Hypertriglyceridaemia-induced pancreatitis and renal conditions: evidence is too weak to recommend."
+      ],
+      "numbers": [
+        [">9 mmol/L or <50% fall", "cholesterol threshold making LA required in homozygous FH"],
+        [">5 mmol/L or <40% fall", "LDL threshold for considering LA in heterozygous FH with progressive CHD"],
+        ["<2.6 mmol/L", "interval mean LDL target (or 60–75% reduction)"],
+        ["<500 mg/L", "interval mean Lp(a) target"],
+        ["7 years or 50 kg", "start LA before this in children with homozygous FH"]
+      ],
+      "recs": ["la-1", "la-2", "la-3", "la-4", "la-5", "la-6", "la-7", "paed-5"],
+      "pitfalls": [
+        "Homozygous FH thresholds (>9 mmol/L, <50% fall) differ from heterozygous FH thresholds (>5 mmol/L LDL, <40% fall, and only with progressive CHD).",
+        "Stop ACE inhibitors 24–72 h before LDL apheresis with dextran sulphate systems because of bradykinin reactions."
+      ],
+      "hook": "Homozygous 9 and 50, heterozygous 5 and 40, aim for 2.6.",
+      "selfTest": [
+        {
+          "q": "When is lipoprotein apheresis required in homozygous FH?",
+          "a": "When serum cholesterol remains above 9 mmol/L or falls by less than 50% despite high-dose statin plus ezetimibe and/or other agents (1A)."
+        },
+        {
+          "q": "What are the LA treatment targets?",
+          "a": "Interval mean LDL below 2.6 mmol/L or a 60–75% reduction, and Lp(a) below 500 mg/L (1B)."
+        }
+      ]
+    },
+    {
+      "id": "aph-patient-care",
+      "name": "Caring for the patient: consent, plan, adverse events",
+      "pages": [12, 13, 14, 15],
+      "why": "Citrate toxicity is the commonest apheresis adverse event, and the ACE inhibitor interaction is a classic question.",
+      "keyPoints": [
+        "The decision to offer apheresis is made by a **physician with expertise** (usually a haematologist or nephrologist), weighing alternatives, benefits and risks.",
+        "**Consent** by trained staff, documented, following HTA codes for HPC collection. **Allogeneic donors must be free to decline**, and their counselling must be done by someone **not involved in the recipient's care**.",
+        "**Assessment:** capacity, haemodynamic stability and **autonomic dysfunction**, **venous access**, effects of G-CSF, anticoagulant and replacement fluid, and for allogeneic donors **travel, lifestyle and vaccination** (WMDA standards). Baseline **FBC, biochemistry, coagulation with fibrinogen**; **mandatory microbiology** for HPC donors.",
+        "**Treatment plan:** reason and expected benefit, procedure and frequency, access, monitoring, **medication management** (e.g. anticoagulants if heparin is used), technical details and **end point**.",
+        "During the procedure a trained professional is **present throughout and afterwards** with resuscitation available. Monitor vital signs (**NEWS2**). **Drugs must not be added to replacement fluids.** A **light meal** before and good fluid intake the day before.",
+        "After: assess, check results, document completion and the **clinical outcome** of the course. Give written information on discharge, including **care after CVC removal**.",
+        "**Adverse events** occur in **4.3–12.9%**, mostly moderate. Severe AEs **0.025–0.2%**; overall death rate **0.05%**, mostly in very sick patients; the WAA registry recorded **no deaths in over 50 000 procedures**.",
+        "**Citrate toxicity (hypocalcaemia)** is commonest, highest with **FFP (about 15% citrate by volume)**: perioral or peripheral tingling, then nausea and hypotension, then tetany, **prolonged QT**, arrhythmia. Treat by slowing citrate; **oral calcium for grade I or early grade II**, **IV calcium for persistent grade II or grade III**.",
+        "**Prophylactic calcium** for renal or hepatic impairment, uncorrectable low calcium or magnesium, **long procedures such as large-volume leukapheresis**, or previous citrate toxicity.",
+        "**Vasovagal:** Trendelenburg position and a **250 mL saline** bolus. **ACE inhibitors** raise the risk of vasovagal problems and cause **bradykinin reactions** (flushing, hypotension), especially with **FFP exchange and dextran sulphate LDL apheresis**: stop them **24–72 h before**.",
+        "**Allergic reactions** are mostly to replacement fluid and are **much commoner with FFP than HAS**. Consider **antihistamine or hydrocortisone premedication** after a previous reaction.",
+        "Other risks: **dilutional coagulopathy** (fibrinogen, antithrombin, protein C), heparin-related bleeding and **HIT**, **iron deficiency** with long-term treatment, and removal of albumin-bound drugs. **Central access causes more severe AEs**; peripheral access causes more interrupted procedures."
+      ],
+      "tables": [
+        {
+          "title": "Table 3 (condensed): adverse events of apheresis",
+          "page": 14,
+          "columns": ["Event", "Features", "Management"],
+          "rows": [
+            ["Citrate toxicity", "Tingling → nausea, hypotension → tetany, long QT, arrhythmia", "Slow citrate; oral or IV calcium; correct alkalosis"],
+            ["Vasovagal", "Hypotension, bradycardia, pallor, sweating, syncope", "Trendelenburg; 250 mL saline; reassure"],
+            ["Hypovolaemia", "Hypotension", "Adjust fluid balance and type; stop ACE inhibitors 24–72 h before"],
+            ["Bradykinin (lipid apheresis, ACE inhibitors)", "Flushing, headache, dyspnoea, hypotension", "Lower flow; stop ACE inhibitors 24–72 h before"],
+            ["Allergic", "Urticaria, wheeze, angioedema, stridor", "Stop component; antihistamine, hydrocortisone, adrenaline; change fluid"]
+          ]
+        }
+      ],
+      "numbers": [
+        ["4.3–12.9%", "adverse event rate in apheresis"],
+        ["0.025–0.2%", "severe adverse event rate"],
+        ["15%", "citrate content of FFP by volume"],
+        ["24–72 h", "stop ACE inhibitors before FFP exchange or dextran sulphate LA"],
+        ["250 mL", "saline bolus for a vasovagal episode"]
+      ],
+      "recs": ["consent-1", "plan-1", "care-1", "care-2", "care-3", "post-1", "ae-1", "ae-2", "ae-3", "ae-4", "ae-5"],
+      "pitfalls": [
+        "Children show citrate toxicity differently: abdominal pain, vomiting and pallor rather than tingling.",
+        "Counselling of an allogeneic donor must not be done by the recipient's clinical team."
+      ],
+      "hook": "Tingling lips: slow the citrate, give calcium. ACE inhibitor on board: stop 1–3 days before.",
+      "selfTest": [
+        {
+          "q": "What is the commonest adverse event in apheresis and how is it treated?",
+          "a": "Citrate toxicity (hypocalcaemia). Slow the citrate rate; oral calcium for grade I or early grade II; IV calcium for persistent grade II or grade III."
+        },
+        {
+          "q": "Why are ACE inhibitors stopped before some apheresis procedures, and when?",
+          "a": "They increase vasovagal and bradykinin-mediated reactions, particularly with FFP exchange and dextran sulphate LDL apheresis. Stop them 24–72 h before (1B)."
+        }
+      ]
+    },
+    {
+      "id": "aph-paeds-access",
+      "name": "Children and vascular access",
+      "pages": [15, 16, 17],
+      "why": "The 15% extracorporeal volume rule for red cell priming and the hierarchy of venous access are practical rules often asked about.",
+      "keyPoints": [
+        "In children the **extracorporeal volume (ECV)** is proportionately larger. Most machines **cannot calculate total blood volume (TBV) below 30 kg**, so calculate it manually.",
+        "**Red cell prime** when ECV is **>15% of TBV**: in practice **always under 20 kg** and often up to 30 kg. Consider a **5% albumin prime** if ECV is **10–15%** of TBV. Consider red cell prime in significantly **anaemic** children even if ECV ≤15%.",
+        "**Continuous-flow** machines (lower ECV) suit children. **Omit rinse-back after a blood prime**, because it causes circulatory overload and polycythaemia.",
+        "Citrate toxicity in children presents as **abdominal pain, vomiting and pallor**. Procedures should be in a **children's hospital** under a named paediatrician experienced in apheresis.",
+        "**Peripheral veins are safest** and should always be tried first (16–17G dialysis-type needle for draw). **Ultrasound-guided** deep arm vein cannulation reduces central line need.",
+        "**CVCs** should be **dual-lumen, short, rigid-bodied** and wide enough for the flow. With **non-staggered** lumens, use a **peripheral cannula for return** to avoid recirculation.",
+        "**Femoral lines:** higher risk of **thrombosis, infection and kinking**, but quick to place, so suitable for **urgent or short** courses. **Internal jugular** has fewer mechanical problems; **subclavian** fewer infections; both need expert placement and imaging.",
+        "**Ports:** only apheresis-suitable ones (one has **FDA approval**), more complications and longer procedures, specialist settings only. **AV fistulae** are used in lipid apheresis and increasingly red cell exchange, but have **high complication rates** (stenosis, thrombosis, steal). Gore-Tex grafts if fistulae fail.",
+        "Narrow, soft infusion lines (e.g. Hickman) seldom give adequate flow for access."
+      ],
+      "numbers": [
+        [">15% of TBV", "ECV requiring red cell prime"],
+        ["10–15% of TBV", "ECV where a 5% albumin prime may be considered"],
+        ["<20 kg", "red cell prime always needed"],
+        ["30 kg", "weight below which machines cannot calculate TBV"]
+      ],
+      "recs": ["paed-1", "paed-2", "paed-3", "paed-4", "paed-6", "vasc-1", "vasc-2", "vasc-3", "vasc-4", "vasc-5", "vasc-6", "vasc-7"],
+      "pitfalls": [
+        "Do not rinse back the circuit after a red cell prime in a child (1A).",
+        "A dual-lumen line with non-staggered tips recirculates blood: return through a separate peripheral cannula."
+      ],
+      "hook": "Over 15% out of the body, prime with red cells and skip the rinse.",
+      "selfTest": [
+        {
+          "q": "When should an apheresis circuit be primed with red cells in a child?",
+          "a": "When the extracorporeal volume is more than 15% of total blood volume (1A), and considered in significantly anaemic children even below this."
+        },
+        {
+          "q": "What CVC is recommended for apheresis?",
+          "a": "Dual-lumen, short and rigid-bodied, with a gauge large enough for the required flow (1A)."
+        }
+      ]
+    },
+    {
+      "id": "aph-service",
+      "name": "Service design, staffing and quality management",
+      "pages": [17, 18, 19, 20],
+      "why": "Governance questions focus on HTA licensing for stem cell collection, the apheresis lead and the elements of a quality management programme.",
+      "keyPoints": [
+        "Every Trust should name a single **Apheresis Lead**, whether or not it provides apheresis itself. Trusts without a service need a **policy for access, including emergencies and out of hours**.",
+        "If another organisation provides the service, a **written agreement** must define responsibilities. This is **mandatory for CTP collection**.",
+        "Facilities must be licensed and accredited as required; **CTP collection requires an HTA licence**.",
+        "Enough trained staff for the workload. The lead clinician is responsible for procedures, complications, staff, administration and the **quality management programme**, with time in the job plan, and joins regular education.",
+        "All staff need documented competency, **CPR and anaphylaxis training** (Resuscitation Council UK) and periodic reassessment. Paediatric work needs specific training.",
+        "**Facilities:** suitable areas (ICU or HDU for the critically ill), private examination, resuscitation, couches or beds suitable for hypotension, and **rapid laboratory support** for SD-FFP, FFP, red cells, cryoprecipitate and platelets. CTP collection needs designated storage areas.",
+        "**Quality management programme (Table 5):** quality manager, **SOPs**, **disaster plan**, staff training records, **incident reporting (including near misses)** with corrective and preventive action, **validation**, **change control**, audit, and third-party and service level agreements. **JACIE accreditation** has been linked to better transplant outcomes.",
+        "**Machines:** continuous or intermittent flow. Choose by procedures done, efficiency and the manufacturer's **maintenance and training support**. **Validate all equipment and critical procedures** (1A)."
+      ],
+      "numbers": [
+        ["1", "named Apheresis Lead per Trust"]
+      ],
+      "recs": ["svc-1", "svc-2", "svc-3", "staff-1", "staff-2", "fac-1", "fac-2", "qmp-1", "mach-1", "mach-2"],
+      "pitfalls": [
+        "Even Trusts that send patients elsewhere for apheresis need an Apheresis Lead and an access policy.",
+        "Stem cell or CAR-T starting material collection requires an HTA licence."
+      ],
+      "hook": "One Lead, one licence (HTA), one written agreement, everything validated.",
+      "selfTest": [
+        {
+          "q": "Which body must license facilities collecting cellular therapy products?",
+          "a": "The Human Tissue Authority (HTA) (1A)."
+        },
+        {
+          "q": "Name four elements of an apheresis quality management programme.",
+          "a": "Any four of: quality manager, SOPs, disaster plan, training records, incident reporting, validation, change control, audit, third-party and service level agreements."
+        }
+      ]
+    }
+  ]
+}

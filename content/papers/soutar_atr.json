@@ -1,0 +1,506 @@
+{
+  "guideline": {
+    "id": "bsh_acute_transfusion_reactions_2023",
+    "title": "Guideline on the investigation and management of acute transfusion reactions",
+    "issuingBody": "British Society for Haematology",
+    "year": 2023,
+    "category": "Transfusion Medicine",
+    "order": 20,
+    "citation": "Soutar R, McSporran W, Tomlinson T, Booth C, Grey S. Br J Haematol. 2023;201(5):832–844.",
+    "url": "https://doi.org/10.1111/bjh.18789",
+    "isVerified": true,
+    "pdf": "BJH_2023_Soutar_Acute_transfusion_reactions.pdf",
+    "overview": "Replaces the 2012 Tinegate guideline. An **acute transfusion reaction (ATR)** occurs **within 24 h** of a blood component. The guideline is deliberately **symptom-led**: stop the transfusion, check identity, assess ABC and severity, and treat according to the clinical picture rather than waiting for results. It covers the immediate management of severe reactions (anaphylaxis, ABO incompatibility, bacterial contamination, TACO, TRALI, TAD), mild and moderate febrile and allergic reactions, the investigations each symptom complex needs (Table 1), prevention in patients with recurrent reactions, IgA deficiency, and reporting to the MHRA, SHOT and the blood service. Detailed treatment of cardiac or respiratory failure and sepsis, and primary prevention, are out of scope. The full appendices (symptom detail, ISBT/IHN severity grading, TACO vs TRALI) are on the BSH website."
+  },
+  "recommendations": [
+    {
+      "id": "recog-1",
+      "group": "Recognition and initial management",
+      "grade": "1C",
+      "page": 4,
+      "text": "All patients should be transfused in clinical areas where they can be directly observed and where staff are trained in the administration of blood components and the management of transfused patients, including the emergency treatment of anaphylaxis."
+    },
+    {
+      "id": "recog-2",
+      "group": "Recognition and initial management",
+      "grade": "1C",
+      "page": 4,
+      "text": "The recognition and immediate management of ATR should be incorporated into local transfusion policies and there should be mandatory transfusion training requirements for all clinical and laboratory staff involved in the transfusion process."
+    },
+    {
+      "id": "recog-3",
+      "group": "Recognition and initial management",
+      "grade": "1C",
+      "page": 4,
+      "text": "Patients should be asked to report symptoms which develop following completion of the transfusion."
+    },
+    {
+      "id": "init-1",
+      "group": "Initial clinical assessment",
+      "grade": "1C",
+      "page": 4,
+      "text": "If a patient develops new symptoms or signs during a transfusion, this should be stopped temporarily, but venous access should be maintained. Identification details should be checked between the patient, their identity band and the compatibility label of the blood component. The component should be inspected visually and the patient should be assessed with standard observations."
+    },
+    {
+      "id": "init-2",
+      "group": "Initial clinical assessment",
+      "grade": "1C",
+      "page": 5,
+      "text": "If a patient being transfused for haemorrhage develops hypotension, careful clinical risk assessment is required. If the hypotension is caused by haemorrhage, continuation of the transfusion may be life-saving. In contrast, if the blood component is considered the most likely cause of hypotension, the transfusion must be stopped or switched to an alternative component and appropriate management and investigation should be commenced."
+    },
+    {
+      "id": "init-3",
+      "group": "Initial clinical assessment",
+      "grade": "2B",
+      "page": 5,
+      "text": "For patients with mild reactions, such as a temperature rise of 1–2°C leading to pyrexia ≥38°C but <39°C, and/or pruritus or rash but WITHOUT other features, the transfusion may be continued with appropriate treatment and direct observation."
+    },
+    {
+      "id": "mgmt-1",
+      "group": "Management of ATRs",
+      "grade": "1C",
+      "page": 6,
+      "text": "Initial treatment of ATR should be directed by symptoms and signs. Treatment of severe reactions should not be delayed until the results of investigations are available."
+    },
+    {
+      "id": "mgmt-2",
+      "group": "Management of ATRs",
+      "grade": "1A",
+      "page": 6,
+      "text": "Anaphylaxis should be treated with intramuscular adrenaline (epinephrine). Patients who are thrombocytopenic or who have deranged coagulation should also receive intramuscular adrenaline if they have an anaphylactic reaction."
+    },
+    {
+      "id": "mgmt-3",
+      "group": "Management of ATRs",
+      "grade": "1C",
+      "page": 7,
+      "text": "If a patient develops sustained febrile symptoms or signs of moderate severity (temperature ≥39°C OR a rise of ≥2°C from baseline AND/OR systemic symptoms such as chills, rigors, myalgia, nausea or vomiting), bacterial contamination or a haemolytic reaction should be considered."
+    },
+    {
+      "id": "mgmt-4",
+      "group": "Management of ATRs",
+      "grade": "2C",
+      "page": 8,
+      "text": "Patients with mild isolated febrile reactions may be treated with oral paracetamol (500–1000mg in adults). Patients with mild allergic reactions may be managed by slowing the transfusion and treatment with an antihistamine. Corticosteroids should not be used routinely."
+    },
+    {
+      "id": "inv-1",
+      "group": "Laboratory investigation of ATR",
+      "grade": "2C",
+      "page": 8,
+      "text": "In all moderate and severe transfusion reactions, standard investigations, including full blood count, renal and liver enzymes should be performed. Patients with respiratory symptoms not due to allergy should also have a chest X-ray."
+    },
+    {
+      "id": "inv-2",
+      "group": "Laboratory investigation of ATR",
+      "grade": "1C",
+      "page": 8,
+      "text": "If febrile symptoms of moderate severity are sustained, implicated units should be returned to the laboratory for further investigation and the blood service contacted immediately so that associated components from the implicated donation can be withdrawn if appropriate. Samples should be taken for repeat compatibility and culture and urine assessed for haemoglobin."
+    },
+    {
+      "id": "inv-3",
+      "group": "Laboratory investigation of ATR",
+      "grade": "1C",
+      "page": 8,
+      "text": "In an ATR with only allergic features, repeat compatibility testing is not required."
+    },
+    {
+      "id": "inv-4",
+      "group": "Laboratory investigation of ATR",
+      "grade": "1B",
+      "page": 8,
+      "text": "In the absence of platelet transfusion refractoriness or acute post-transfusion thrombocytopenia or leucopenia, investigation of the patient with ATR for leucocyte, platelet or neutrophil-specific antibodies is not indicated."
+    },
+    {
+      "id": "inv-5",
+      "group": "Laboratory investigation of ATR",
+      "grade": "2B",
+      "page": 3,
+      "text": "Patients with respiratory symptoms not caused by anaphylaxis or allergy should have investigations for left atrial hypertension (e.g. echocardiography and pre- and post-transfusion NT-Pro BNP) to help distinguish the type of pulmonary complication to assist diagnosis and haemovigilance reporting."
+    },
+    {
+      "id": "rep-1",
+      "group": "Management of patients with repeated reactions",
+      "grade": "2C",
+      "page": 9,
+      "text": "For patients with recurrent febrile reactions, we recommend a trial of premedication with oral paracetamol given 1 h before the reaction is anticipated (or NSAIDs in patients with predominant chills or rigors—but an assessment of the risks of medication against the severity of reaction should be made in each case). Patients who continue to have moderate or severe febrile reactions despite premedication should have a trial of washed blood components (i.e. red cells and platelets). There is no role for prophylactic antihistamine or corticosteroids in the absence of allergic symptoms."
+    },
+    {
+      "id": "rep-2",
+      "group": "Management of patients with repeated reactions",
+      "grade": "2C",
+      "page": 10,
+      "text": "For recurrent mild allergic reactions, there is no evidence to support routine prophylaxis with antihistamines or corticosteroids. Alternative causes such as allergy to drugs or latex gloves should be excluded."
+    },
+    {
+      "id": "rep-3",
+      "group": "Recurrent moderate or severe allergic reactions: options for further transfusion",
+      "grade": "2B",
+      "page": 10,
+      "text": "If prior reactions were to apheresis platelets, pooled platelets should be considered (suspended in platelet additive solution)."
+    },
+    {
+      "id": "rep-4",
+      "group": "Recurrent moderate or severe allergic reactions: options for further transfusion",
+      "grade": "2B",
+      "page": 10,
+      "text": "Consider antihistamine prophylaxis (although the evidence for efficacy is low, the risks are also low)."
+    },
+    {
+      "id": "rep-5",
+      "group": "Recurrent moderate or severe allergic reactions: options for further transfusion",
+      "grade": "2C",
+      "page": 10,
+      "text": "Routine prophylaxis with corticosteroids is not recommended."
+    },
+    {
+      "id": "rep-6",
+      "group": "Recurrent moderate or severe allergic reactions: options for further transfusion",
+      "grade": "2C",
+      "page": 10,
+      "text": "Transfusion of washed red cells or platelets."
+    },
+    {
+      "id": "rep-7",
+      "group": "Recurrent moderate or severe allergic reactions: options for further transfusion",
+      "grade": "2B",
+      "page": 10,
+      "text": "The use of pooled solvent–detergent-treated plasma when there are recurrent allergic reactions to FFP in patients undergoing plasma exchange."
+    },
+    {
+      "id": "rep-8",
+      "group": "Recurrent moderate or severe allergic reactions: options for further transfusion",
+      "grade": "2C",
+      "page": 10,
+      "text": "If further transfusion is urgent and withholding blood is a greater risk, transfuse standard components under direct monitoring in a clinical area with resuscitation facilities."
+    },
+    {
+      "id": "rep-9",
+      "group": "Management of patients with repeated reactions",
+      "grade": "2C",
+      "page": 10,
+      "text": "Patients who have experienced an anaphylactic reaction should be discussed with an allergist or immunologist if there is uncertainty about the causative agent (e.g. if other drugs were administered at the same time as the transfusion)."
+    },
+    {
+      "id": "iga-1",
+      "group": "Patients with IgA deficiency",
+      "grade": "2C",
+      "page": 10,
+      "text": "Patients experiencing anaphylactic reactions to blood transfusion, or recurrent severe febrile/ inflammatory reactions within the first 15 min should have IgA levels measured. Patients with IgA deficiency diagnosed after an ATR should be discussed with a specialist in transfusion medicine regarding future management."
+    },
+    {
+      "id": "iga-2",
+      "group": "Patients with IgA deficiency",
+      "grade": "1C",
+      "page": 10,
+      "text": "Patients with confirmed IgA deficiency and a history of reaction to blood should receive washed components for elective transfusion but life-saving transfusion should not be delayed if these are not immediately available. The patient must be monitored closely for an acute reaction."
+    },
+    {
+      "id": "iga-3",
+      "group": "Patients with IgA deficiency",
+      "grade": "2C",
+      "page": 10,
+      "text": "Patients with known IgA deficiency (IgA<0.07g/L) and no history of reactions to blood should receive standard components with a higher frequency of monitoring. Those with a history of allergy/anaphylaxis in other settings should be discussed with a transfusion medicine or clinical immunology or allergy specialist if time allows."
+    },
+    {
+      "id": "report-1",
+      "group": "Reporting ATR",
+      "grade": "1C",
+      "page": 11,
+      "text": "All transfusion reactions except mild febrile and/or allergic reactions must be reported to appropriate regulatory and haemovigilance organisations (MHRA and SHOT) and should also be reviewed within the hospital."
+    }
+  ],
+  "topics": [
+    {
+      "id": "atr-overview",
+      "name": "Definition, frequency and causes of ATRs",
+      "pages": [1, 3, 4],
+      "why": "The 24-hour definition, the SHOT risk figures and the fact that pulmonary complications cause most transfusion deaths are core background facts.",
+      "keyPoints": [
+        "An **ATR** is a reaction occurring **within 24 h** of giving blood or a blood component. Severity ranges from minor fever to life-threatening **allergic, haemolytic or hypotensive** events.",
+        "**Allergic and febrile non-haemolytic (FNHTR)** reactions are the most commonly reported. Quoted ATR rates are **0.5–3% of transfusions**, but true incidence is uncertain because most haemovigilance systems collect only serious reactions.",
+        "**SHOT 2020** (10 years of data): risk of a febrile, allergic or hypotensive reaction about **1 in 7704**; haemolytic reaction about **1 in 57 425**.",
+        "**Pulmonary complications** are the **foremost cause of morbidity and mortality**, accounting for **65% of transfusion-related deaths**.",
+        "**Platelets** have the **highest number of reported reactions per 10 000 transfusions**.",
+        "**Prestorage leucodepletion reduces FNHTR but not allergic reactions**. Many febrile reactions are caused by donor white cells or **biological response modifiers** that build up in storage.",
+        "A specific allergen is rarely found in allergic reactions. **Recipient factors** (underlying diagnosis, **allergic predisposition**, perhaps genetic polymorphisms) matter most. **Plasma reduction** may lower allergic reactions.",
+        "Severe ATRs often present as **overlapping symptoms**, so the differential includes **anaphylaxis, acute haemolysis, bacterial contamination, TRALI and TACO**. **TAD** (transfusion-associated dyspnoea) is diagnosed when respiratory distress fits none of the others.",
+        "Patients must be **observed throughout** and asked to report symptoms **after** the transfusion (fever, **dark urine, jaundice**, anaemia symptoms), because reactions can occur hours later and **delayed haemolysis** days to weeks later.",
+        "Home transfusion only under well-developed policies, in patients judged to be at **low risk**.",
+        "Literature search January 2021, updated January 2022, with the Oxford Systematic Reviews Initiative (**1693** records)."
+      ],
+      "numbers": [
+        ["24 h", "time window that defines an acute transfusion reaction"],
+        ["0.5–3%", "commonly quoted ATR rate per transfusion"],
+        ["1 in 7704", "febrile, allergic or hypotensive reaction risk (SHOT 2020)"],
+        ["1 in 57 425", "haemolytic reaction risk (SHOT 2020)"],
+        ["65%", "transfusion-related deaths due to pulmonary complications"]
+      ],
+      "recs": ["recog-1", "recog-2", "recog-3"],
+      "pitfalls": [
+        "Leucodepletion lowers febrile reactions but does not prevent allergic reactions.",
+        "Early warning score changes during or after transfusion should prompt thinking about a reaction, because the link to transfusion is often missed, especially for pulmonary complications."
+      ],
+      "hook": "Within 24 h. Lungs kill most, platelets react most.",
+      "selfTest": [
+        {
+          "q": "How is an acute transfusion reaction defined?",
+          "a": "A reaction occurring within 24 h of administration of blood or a blood component."
+        },
+        {
+          "q": "What is the leading cause of transfusion-related death in SHOT data?",
+          "a": "Pulmonary complications (TACO, TRALI, TAD), which account for 65% of transfusion-related deaths."
+        },
+        {
+          "q": "Which component has the highest reported reaction rate per 10 000 units?",
+          "a": "Platelets."
+        }
+      ]
+    },
+    {
+      "id": "atr-initial",
+      "name": "First steps: stop, check, assess severity",
+      "pages": [4, 5, 6],
+      "why": "The first minutes are the same for every reaction: stop the unit, keep the line, check identity, assess ABC, then grade severity. Bleeding patients are the exception to stopping.",
+      "keyPoints": [
+        "**Stop the transfusion temporarily** and keep **venous access with physiological saline**.",
+        "Assess **airway, breathing and circulation (ABC)**.",
+        "Check the patient's identity against the **identity band and the compatibility label**: was this unit meant for someone else?",
+        "**Inspect the component** for clumps, particles or **discolouration** suggesting bacterial contamination.",
+        "If not severe or life-threatening, do **standard observations**: pulse, BP, temperature, respiratory rate. Observe directly until the picture improves.",
+        "**Severe:** call a doctor immediately and **discontinue**. Exception: in a **bleeding patient**, hypotension may be due to haemorrhage, and **continuing may be life-saving**. If the component is the likely cause, stop it or **switch to another component**.",
+        "**Mild** (temperature rise **1–2 °C** to **≥38 °C but <39 °C**, and/or pruritus or rash **without other features**): inform medical staff, and the transfusion **may be restarted under direct observation**.",
+        "**Moderate:** usually seek **urgent medical advice before restarting**, unless there is an obvious alternative explanation or a history of similar, previously investigated, non-serious reactions.",
+        "Features of ATR: fever, chills, rigors, myalgia, nausea or vomiting; urticaria, rash, pruritus; **angioedema** (may be preceded by tingling); dyspnoea, **stridor**, wheeze, hypoxia; hypotension; pain; **severe anxiety or 'feeling of impending doom'**; sudden bleeding.",
+        "Rapidly developing ABC problems with skin or mucosal changes suggest **anaphylaxis**.",
+        "**Treat by symptoms and signs.** Do not wait for investigations before treating severe reactions."
+      ],
+      "numbers": [
+        ["≥38 °C to <39 °C", "temperature range of a mild febrile reaction"],
+        ["1–2 °C", "temperature rise in a mild reaction"]
+      ],
+      "recs": ["init-1", "init-2", "init-3", "mgmt-1"],
+      "pitfalls": [
+        "In a patient bleeding heavily, stopping the transfusion because of hypotension can be fatal. Decide whether haemorrhage or the component is the likely cause.",
+        "A mild reaction does not require the unit to be discarded: it may be continued under direct observation."
+      ],
+      "hook": "Stop, Saline, Check, ABC, then grade it.",
+      "selfTest": [
+        {
+          "q": "What are the first actions when a patient develops new symptoms during a transfusion?",
+          "a": "Stop it temporarily, keep venous access with saline, assess ABC, check identity details against the band and compatibility label, inspect the component, and do standard observations."
+        },
+        {
+          "q": "Which reactions can continue under direct observation?",
+          "a": "Mild reactions: a temperature rise of 1–2 °C to ≥38 °C but <39 °C, and/or pruritus or rash, without other features (2B)."
+        }
+      ]
+    },
+    {
+      "id": "atr-severe",
+      "name": "Severe and moderate reactions: anaphylaxis, haemolysis, sepsis, lung injury",
+      "pages": [6, 7, 8],
+      "why": "Anaphylaxis treatment (IM adrenaline, even if thrombocytopenic) is the only 1A recommendation, and the differential for shock or dyspnoea is a common long-answer topic.",
+      "keyPoints": [
+        "For any severe reaction: **disconnect the component and giving set and keep them** for investigation, maintain venous access, give **high-flow oxygen** if dyspnoeic, **salbutamol** if wheeze without upper airway obstruction, lie hypotensive patients **flat with legs raised**, and call specialist help.",
+        "**Shock with wheeze or stridor** (especially with angioedema or urticaria) suggests **anaphylaxis**. Give **IM adrenaline** per Resuscitation Council UK. It is **not prohibited by thrombocytopenia or coagulopathy**. IV adrenaline only by experts (ICU, anaesthetists).",
+        "**IM adrenaline 1:1000 into the anterolateral mid-thigh:** **>12 years and adults 0.5 mL (500 µg)**; **6–12 years 0.3 mL (300 µg)**; **<6 years 0.15 mL (150 µg)**. Repeat **every 5 minutes** as needed.",
+        "Anaphylaxis support: **500–1000 mL crystalloid** challenge; **chlorphenamine 10 mg IM or slow IV** after resuscitation if skin symptoms; bronchodilators for ongoing wheeze.",
+        "**Shock without anaphylaxis or overload:** think **ABO incompatibility** or **bacterial contamination**. If the unit was meant for another patient, **contact the laboratory immediately**.",
+        "**Suspected bacterial contamination:** blood cultures (peripheral and any central line), then **broad-spectrum IV antibiotics** (e.g. local neutropenic sepsis regimen). Tell the laboratory and haematologist. The **blood service recalls and quarantines all components from that donation** and cultures the unit.",
+        "**Severe dyspnoea without shock:** consider **TACO, TRALI or TAD** once allergy is excluded. Get a **chest X-ray and oxygen saturation**. The distinction matters: TRALI needs **ventilatory support**, and **loop diuretics can worsen** TRALI because the patient may be volume depleted. TACO and TRALI **can coexist**. Discuss strongly suspected TRALI with the **blood service haematologist** (donor investigation).",
+        "**Moderate febrile:** **≥39 °C** or a rise of **≥2 °C**, and/or chills, rigors, myalgia, nausea or vomiting. If transient and the patient recovers with symptomatic treatment, bacteria or haemolysis are very unlikely. If **sustained**, consider them.",
+        "Haemolysis is occasionally caused by **non-ABO antibodies** (e.g. anti-Wra).",
+        "**Moderate allergic** (angioedema, dyspnoea, not life-threatening): **chlorphenamine** oral or IV, oxygen, salbutamol. **Corticosteroids only damp the late-phase response and have no role in acute symptoms.**",
+        "**Mild febrile:** oral **paracetamol 500–1000 mg** (adults). NSAIDs may work better for chills or rigors, but take care with thrombocytopenia, platelet dysfunction or renal impairment. **Mild allergic:** slow the transfusion and give an antihistamine."
+      ],
+      "numbers": [
+        ["500 µg (0.5 mL 1:1000)", "IM adrenaline, adults and children over 12"],
+        ["300 µg (0.3 mL)", "IM adrenaline, 6–12 years"],
+        ["150 µg (0.15 mL)", "IM adrenaline, under 6 years"],
+        ["5 min", "interval for repeating IM adrenaline"],
+        ["10 mg", "chlorphenamine IM or slow IV (adult)"],
+        ["≥39 °C or ≥2 °C rise", "moderate febrile reaction"]
+      ],
+      "recs": ["mgmt-2", "mgmt-3", "mgmt-4"],
+      "pitfalls": [
+        "Thrombocytopenia or deranged coagulation is not a reason to avoid IM adrenaline in anaphylaxis (1A).",
+        "Giving furosemide to presumed TACO that is actually TRALI can worsen the patient. Get a chest X-ray and assess fluid status.",
+        "Steroids are not a treatment for the acute allergic reaction."
+      ],
+      "hook": "Anaphylaxis: adrenaline in the thigh, half a mil for adults, even if the platelets are low.",
+      "selfTest": [
+        {
+          "q": "What is the dose and route of adrenaline for an adult with transfusion-associated anaphylaxis?",
+          "a": "0.5 mL of 1:1000 (500 µg) IM into the anterolateral mid-thigh, repeated every 5 minutes if needed (1A)."
+        },
+        {
+          "q": "A patient becomes hypotensive and rigoring 20 minutes into a platelet transfusion, with no rash or wheeze. What two causes must be considered and what do you do for one of them?",
+          "a": "ABO incompatibility and bacterial contamination. For suspected contamination: blood cultures, broad-spectrum IV antibiotics, inform the laboratory and haematologist, and the blood service recalls associated components and cultures the unit."
+        },
+        {
+          "q": "Why does the distinction between TACO and TRALI matter for treatment?",
+          "a": "TRALI is treated with ventilatory support, and loop diuretics may worsen it because the intravascular volume may already be depleted."
+        }
+      ]
+    },
+    {
+      "id": "atr-investigation",
+      "name": "Investigating a reaction (Table 1)",
+      "pages": [3, 8, 9],
+      "why": "Investigations follow the symptom pattern, not a presumed diagnosis. Table 1 and the NT-proBNP and tryptase timings are likely exam points.",
+      "keyPoints": [
+        "Investigate all reactions thought to be caused by the transfusion **except minor allergic or febrile ones** (and those with a history of similar non-serious reactions). Tell the laboratory how urgent and the clinical details.",
+        "**Standard investigations** for all moderate and severe reactions: **FBC, renal and liver tests**. These give a baseline and an early sign of haemolysis.",
+        "**Fever, chills, rigors, myalgia, nausea, vomiting or loin pain:** standard tests. If **sustained**: return the unit; repeat compatibility and **DAT on pre- and post-transfusion samples** (elution if the post sample is positive or stronger); **haptoglobin, LDH**; coagulation screen; **urine for haemoglobin**; **blood cultures**.",
+        "**Dyspnoea, wheeze or anaphylaxis:** standard tests, **oxygen saturation or blood gases**, **chest X-ray (mandatory if severe)**. If anaphylaxis is suspected, consider **serial mast cell tryptase at once, 1–2 h and 24 h**.",
+        "**Respiratory symptoms not due to allergy:** tests for **left atrial hypertension** such as **echocardiography and pre- and post-transfusion NT-proBNP**, to separate TACO from other pulmonary complications.",
+        "**Hypotension** (isolated **fall in systolic of ≥30 mmHg to ≤80 mmHg**): investigate as for fever, and tryptase if anaphylaxis is suspected.",
+        "In adults, **platelets and plasma rarely cause significant haemolysis**, so a haemolysis screen adds little after those components.",
+        "If febrile symptoms are sustained, **contact the blood service immediately** so associated components from the donation can be withdrawn.",
+        "**Allergic-only reactions do not need repeat compatibility testing.**",
+        "**HLA, HPA or HNA antibody testing** of the patient is **not indicated** unless there is **platelet refractoriness or acute post-transfusion thrombocytopenia or leucopenia**. These antibodies are usually incidental."
+      ],
+      "tables": [
+        {
+          "title": "Table 1: Investigation of moderate or severe ATRs",
+          "page": 9,
+          "columns": ["Symptoms", "Investigations"],
+          "rows": [
+            ["Fever (≥2 °C rise or ≥39 °C), chills, rigors, myalgia, nausea, vomiting, loin pain", "Standard tests. If sustained: return unit; repeat compatibility and DAT (pre and post); haptoglobin, LDH; coagulation screen; urine Hb; blood cultures"],
+            ["Dyspnoea, wheeze or anaphylaxis", "Standard tests; SpO2 or blood gas; chest X-ray (mandatory if severe); serial mast cell tryptase if anaphylaxis (immediate, 1–2 h, 24 h); echo and pre/post NT-proBNP if not allergic"],
+            ["Hypotension (systolic fall ≥30 mmHg to ≤80 mmHg)", "Investigate as for fever; tryptase if severe allergy or anaphylaxis"]
+          ]
+        }
+      ],
+      "numbers": [
+        ["immediate, 1–2 h, 24 h", "timing of serial mast cell tryptase"],
+        ["≥30 mmHg to ≤80 mmHg", "isolated fall in systolic BP defining a hypotensive reaction"]
+      ],
+      "recs": ["inv-1", "inv-2", "inv-3", "inv-4", "inv-5"],
+      "pitfalls": [
+        "The summary table and the main text give different grades for two recommendations: standard investigations are 1C in the summary but 2C in the text, and 'no repeat compatibility testing for allergic-only reactions' is 1B in the summary but 1C in the text. The app shows the grades from the main text.",
+        "Do not send routine HLA, HPA or HNA antibody screens after a reaction unless there is refractoriness or acute cytopenia."
+      ],
+      "hook": "Fever: send the bag back and culture. Breathless: film and BNP. Allergic: no crossmatch.",
+      "selfTest": [
+        {
+          "q": "When should mast cell tryptase be measured after suspected anaphylaxis?",
+          "a": "Serially: immediately, at 1–2 h and at 24 h."
+        },
+        {
+          "q": "Which investigations help distinguish TACO from other pulmonary complications?",
+          "a": "Tests for left atrial hypertension: echocardiography and pre- and post-transfusion NT-proBNP (2B), plus chest X-ray."
+        },
+        {
+          "q": "When is testing for HLA, HPA or HNA antibodies indicated after an ATR?",
+          "a": "Only with platelet transfusion refractoriness or acute post-transfusion thrombocytopenia or leucopenia (1B)."
+        }
+      ]
+    },
+    {
+      "id": "atr-recurrent",
+      "name": "Preventing recurrent febrile, allergic and hypotensive reactions",
+      "pages": [8, 9, 10, 11],
+      "why": "What to do for the patient who reacts every time is a common practical question, and the evidence for premedication is weak.",
+      "keyPoints": [
+        "Evidence for **premedication** is poor. Paracetamol trials are contradictory, and paracetamol **does not prevent chills or rigors**. Its peak effect is **30–60 min** after an oral dose.",
+        "**Recurrent febrile:** first try **oral paracetamol 1 h before** the reaction is expected (or **NSAIDs** if chills and rigors dominate, weighing the risks). If moderate or severe reactions continue, try **washed red cells and platelets**. **No antihistamine or steroid** without allergic symptoms.",
+        "**Antihistamine premedication** (diphenhydramine, common in the USA) was **not effective** in any study, including a large RCT. **No studies support corticosteroids.**",
+        "**Washed (plasma-reduced) components** reduced allergic reactions in two before-and-after cohorts and a post hoc RCT analysis.",
+        "**Recurrent mild allergic:** no routine prophylaxis. Exclude other causes such as **drug or latex glove allergy**. Further mild reactions are managed by slowing the transfusion and giving an antihistamine.",
+        "**Recurrent moderate or severe allergic**, options: **pooled platelets in platelet additive solution** instead of apheresis platelets (less plasma); consider **antihistamine** prophylaxis (low evidence, low risk); **no routine steroids**; **washed red cells or platelets**; **pooled SD-FFP** for recurrent reactions to FFP during **plasma exchange** (e.g. TTP); if urgent, **standard components under direct monitoring** with resuscitation available.",
+        "After **anaphylaxis**, discuss with an **allergist or immunologist** if the cause is uncertain (e.g. drugs given at the same time), and make a plan for future transfusions.",
+        "**HLA-, HNA- or HPA-matched components** do not reduce reactions and are only needed for **platelet refractoriness**.",
+        "**Unexplained hypotensive reactions:** try **washed red cells or platelets in additive solution**. Rarely due to **bradykinin**: **stop ACE inhibitors** before transfusion if safe.",
+        "**Children and neonates:** reactions are harder to recognise but may be more common. Write drug protocols with paediatricians and follow Resuscitation Council UK for anaphylaxis."
+      ],
+      "recs": ["rep-1", "rep-2", "rep-3", "rep-4", "rep-5", "rep-6", "rep-7", "rep-8", "rep-9"],
+      "pitfalls": [
+        "Routine antihistamine and steroid premedication is not evidence-based. Steroids are never routine prophylaxis.",
+        "For recurrent febrile reactions the first step is paracetamol 1 h before, not washing. Washed components come next.",
+        "Pooled platelets (in additive solution) have less plasma than apheresis platelets, so fewer allergic reactions."
+      ],
+      "hook": "Febrile: paracetamol, then wash. Allergic: pool, wash, SD-plasma. Steroids: never routine.",
+      "selfTest": [
+        {
+          "q": "What is the first-line approach for a patient with recurrent febrile reactions?",
+          "a": "A trial of oral paracetamol 1 h before the reaction is expected (or NSAIDs for predominant chills or rigors). If moderate or severe reactions continue, washed red cells and platelets (2C)."
+        },
+        {
+          "q": "A patient having plasma exchange for TTP has repeated allergic reactions to FFP. What is recommended?",
+          "a": "Pooled solvent–detergent-treated plasma (2B)."
+        },
+        {
+          "q": "What should be done for unexplained hypotensive reactions?",
+          "a": "Try washed red cells or platelets in platelet additive solution, and stop ACE inhibitors before transfusion if safe (possible bradykinin mechanism)."
+        }
+      ]
+    },
+    {
+      "id": "atr-iga",
+      "name": "IgA deficiency",
+      "pages": [10],
+      "why": "IgA deficiency is the classic textbook cause of transfusion anaphylaxis, but the guideline says the link is unclear and urgent blood must never be withheld.",
+      "keyPoints": [
+        "Anaphylaxis in **severe congenital IgA deficiency**, sometimes with **anti-IgA antibodies**, has been described **rarely**, but a **causal role is unproven**.",
+        "Haemovigilance data do **not** show more IgA deficiency among patients with anaphylaxis. Reactions in IgA-deficient patients more often have **inflammatory features** (fever, rigors, myalgia) starting **within the first 15 min**.",
+        "Check **IgA levels** after **anaphylaxis** or **recurrent severe febrile or inflammatory reactions within the first 15 min**.",
+        "A low IgA on screening (without generalised hypogammaglobulinaemia) should be **confirmed by a more sensitive method**, and **IgA antibodies checked** (by the national blood services).",
+        "**Confirmed IgA deficiency (<0.07 g/L) with a history of reactions:** for elective transfusion give **washed red cells and washed platelets in additive solution**. If FFP is needed, UK blood services keep a small national stock of **IgA-deficient plasma**. If reactions persist, discuss with a blood service transfusion specialist.",
+        "**Never delay life-saving transfusion** waiting for washed components. Give standard components under **direct observation** where severe reactions can be managed.",
+        "**IgA deficiency with no prior reaction:** serious reactions are very rare, so give **standard components with more frequent monitoring**. Discuss if there is a history of allergy or anaphylaxis in other settings."
+      ],
+      "numbers": [
+        ["<0.07 g/L", "IgA level defining confirmed IgA deficiency"],
+        ["15 min", "typical onset of reactions in IgA-deficient patients"]
+      ],
+      "recs": ["iga-1", "iga-2", "iga-3"],
+      "pitfalls": [
+        "IgA deficiency with no history of reactions does not require washed components: standard components with closer monitoring.",
+        "Washed components must not delay life-saving transfusion."
+      ],
+      "hook": "IgA under 0.07 and a past reaction: wash it. No past reaction: watch it.",
+      "selfTest": [
+        {
+          "q": "Which patients should have IgA levels measured after an ATR?",
+          "a": "Those with anaphylactic reactions, or recurrent severe febrile or inflammatory reactions within the first 15 minutes (2C)."
+        },
+        {
+          "q": "How should an elective transfusion be given to a patient with confirmed IgA deficiency and a previous reaction?",
+          "a": "Washed red cells and washed platelets in platelet additive solution (1C); IgA-deficient plasma if FFP is needed. Life-saving transfusion must not be delayed."
+        }
+      ]
+    },
+    {
+      "id": "atr-reporting",
+      "name": "Reporting: MHRA, SHOT, blood service and hospital review",
+      "pages": [11],
+      "why": "Reporting is a legal requirement for serious reactions, and the difference between the MHRA (legal) and SHOT (professional) is commonly asked.",
+      "keyPoints": [
+        "**Moderate and severe ATRs** are **serious adverse reactions**: reporting to the **MHRA** is a **legal requirement** under the **Blood Safety and Quality Regulations 2005** (MHRA is the UK Responsible Body).",
+        "Reporting to **SHOT** is **not a legal requirement** but is mandated by laboratory accreditation and hospital quality schemes, so it is a **professional requirement**. SHOT helps with classification.",
+        "**Only mild febrile and/or allergic reactions are exempt** from external reporting.",
+        "**Tell the blood service** when **bacterial contamination**, **TRALI**, or **severe neutropenia or thrombocytopenia** with an ATR is suspected, so associated components can be **withdrawn**. They also advise on future components and donor investigation.",
+        "**Hospital review** by the Hospital Transfusion Team of every moderate or severe ATR: was management and investigation appropriate; plan future transfusions; confirm reporting to the MHRA, SHOT and blood service; was the transfusion appropriate; identify practice concerns and training needs; monitor trends.",
+        "Suggested audit: documentation, management, internal and external reporting, and planning of subsequent transfusions."
+      ],
+      "recs": ["report-1"],
+      "pitfalls": [
+        "MHRA (SABRE) reporting is the legal duty. SHOT reporting is professional, not statutory.",
+        "Mild febrile or allergic reactions need not be reported externally, but all others must."
+      ],
+      "hook": "MHRA by law, SHOT by profession, blood service if the bag may be bad.",
+      "selfTest": [
+        {
+          "q": "Which transfusion reactions must be reported externally, and to whom?",
+          "a": "All except mild febrile and/or allergic reactions, to the MHRA (legal requirement under BSQR 2005) and SHOT (professional requirement), and reviewed in hospital (1C)."
+        },
+        {
+          "q": "When must the blood service be contacted?",
+          "a": "Suspected bacterial contamination, suspected TRALI, or severe neutropenia or thrombocytopenia with an ATR, so associated components can be withdrawn."
+        }
+      ]
+    }
+  ]
+}

@@ -321,6 +321,262 @@ window.PREPARE_CONTENT = {
    "shortRef": "Garg et al. 2026"
   },
   {
+   "id": "bsh_administration_blood_components_2017",
+   "title": "The administration of blood components: a British Society for Haematology Guideline",
+   "issuingBody": "British Society for Haematology",
+   "year": 2017,
+   "domain": "Transfusion Medicine",
+   "practiceDomain": "Transfusion Medicine",
+   "isVerified": true,
+   "citation": "Robinson S, Harris A, Atkinson S, Atterbury C, Bolton-Maggs P, Elliott C, et al. Transfus Med. 2018;28(1):3–21.",
+   "pdfUrl": "/assets/aistudio/TME_2017_Robinson_Administration_of_blood_components.pdf",
+   "onlineUrl": "https://doi.org/10.1111/tme.12481",
+   "overview": "The minimum requirements for safely giving blood components (red cells, platelets, FFP, cryoprecipitate and granulocytes) in hospital or the community. Autologous cell salvage is excluded. It is built on three principles: **patient identification, documentation and communication**. It follows the transfusion chain step by step: training, the decision to transfuse, consent and authorisation, requests, sampling, collection and return (including the JPAC rules for time out of temperature control), the bedside administration check, equipment and rates, monitoring, and completion. Most recommendations are 1C because high-quality evidence is scarce, and the writing group relied on SHOT data and expert opinion.",
+   "recommendations": [
+    {
+     "id": "id-1",
+     "group": "Key principles: patient identification, documentation and communication",
+     "grade": "1C",
+     "text": "A patient identification band (or risk-assessed equivalent), including the core identifiers (first name, last name, date of birth and unique patient identification number), must be worn by all patients receiving a blood transfusion",
+     "page": 4
+    },
+    {
+     "id": "id-2",
+     "group": "Key principles: patient identification, documentation and communication",
+     "grade": "1C",
+     "text": "If electronic patient identification is used, the systems employed must be robustly designed and implemented to ensure that patient safety is enhanced",
+     "page": 4
+    },
+    {
+     "id": "id-3",
+     "group": "Key principles: patient identification, documentation and communication",
+     "grade": "1C",
+     "text": "All patients must be robustly and correctly identified using positive patient identification at all stages of the transfusion process",
+     "page": 4
+    },
+    {
+     "id": "id-4",
+     "group": "Key principles: patient identification, documentation and communication",
+     "grade": "1C",
+     "text": "If there are any patient identification discrepancies at any stage of the transfusion process, they must be investigated and the information verified and corrected before proceeding to the next stage of the process. They must not be assumed to be clerical errors",
+     "page": 5
+    },
+    {
+     "id": "doc-1",
+     "group": "Key principles: patient identification, documentation and communication",
+     "grade": "1C",
+     "text": "Full and complete documentation, governed by local policies and guidelines, is required at every stage of the transfusion process to provide a robust and unambiguous audit trail",
+     "page": 5
+    },
+    {
+     "id": "comm-1",
+     "group": "Key principles: patient identification, documentation and communication",
+     "grade": "1C",
+     "text": "Mechanisms should be employed to ensure clear and unambiguous communications between all involved in the transfusion process, using documented communications wherever possible",
+     "page": 5
+    },
+    {
+     "id": "train-1",
+     "group": "Training and competencies",
+     "grade": "2C",
+     "text": "All staff should receive regular (minimum three yearly) knowledge and skills training in blood transfusion for all of the processes they are involved in",
+     "page": 5
+    },
+    {
+     "id": "train-2",
+     "group": "Training and competencies",
+     "grade": "2C",
+     "text": "Competency assessment of all staff should be undertaken as determined by the individual UK countries and the Medicines and Healthcare Products Regulatory Authority (MHRA)",
+     "page": 5
+    },
+    {
+     "id": "decision-1",
+     "group": "Decision to transfuse, consent and authorisation",
+     "grade": "1C",
+     "text": "The decision to transfuse must be based on a thorough clinical assessment of the patient and his or her individual needs, including an evaluation of the patient's age, body weight, symptoms and concomitant medical conditions, and documented in the patient's clinical record",
+     "page": 7
+    },
+    {
+     "id": "consent-1",
+     "group": "Decision to transfuse, consent and authorisation",
+     "grade": null,
+     "text": "All organisations involved in the transfusion of blood components should implement the recommendations on patient consent from the General Medical Council and the Advisory Committee on the Safety of Blood Tissues and Organs.",
+     "page": 7
+    },
+    {
+     "id": "auth-1",
+     "group": "Decision to transfuse, consent and authorisation",
+     "grade": "1C",
+     "text": "Blood components should only be authorised by an appropriately trained, competent and locally designated registered regulated healthcare practitioner",
+     "page": 7
+    },
+    {
+     "id": "request-1",
+     "group": "Requests for blood transfusion",
+     "grade": "1C",
+     "text": "Organisations should have local policies detailing the minimum data required on requests for transfusion in both routine and urgent situations and the action to be taken in the transfusion laboratory if these requirements are not met",
+     "page": 8
+    },
+    {
+     "id": "samp-1",
+     "group": "Pre-transfusion blood sampling",
+     "grade": "1C",
+     "text": "All patients having a blood sample taken must be positively identified",
+     "page": 8
+    },
+    {
+     "id": "samp-2",
+     "group": "Pre-transfusion blood sampling",
+     "grade": "1C",
+     "text": "The collection of the blood sample from the patient and the subsequent completion of details on the blood sample tube must be performed as one continuous, uninterrupted event at the patient's (bed)side involving one patient and one trained, competent and locally designated member of staff",
+     "page": 8
+    },
+    {
+     "id": "samp-3",
+     "group": "Pre-transfusion blood sampling",
+     "grade": "1C",
+     "text": "Sample tubes must be labelled by hand at the patient's (bed)side by the individual who took the blood sample, the exception being labels printed 'on demand' next to the patient attached to the sample tube immediately at the time of phlebotomy by the individual who took the blood sample",
+     "page": 8
+    },
+    {
+     "id": "samp-4",
+     "group": "Pre-transfusion blood sampling",
+     "grade": "2C",
+     "text": "The minimum sample tube information requirements are as follows: Patient core identifiers (first name, last name, date of birth and unique identification number), Date and time blood sample taken and The identification of the member of staff who took the blood sample",
+     "page": 8
+    },
+    {
+     "id": "samp-5",
+     "group": "Pre-transfusion blood sampling",
+     "grade": "1C",
+     "text": "Laboratories should have a policy on the acceptance and rejection of blood samples and request forms, which includes acceptable labelling and actions to be taken if minimum requirements are not met",
+     "page": 8
+    },
+    {
+     "id": "coll-1",
+     "group": "Collection and delivery of blood components",
+     "grade": "1C",
+     "text": "Blood components should only be collected by trained, competent and locally designated staff, in compliance with Blood Safety and Quality Regulations (BSQR SI 2005/50) requirements",
+     "page": 10
+    },
+    {
+     "id": "coll-2",
+     "group": "Collection and delivery of blood components",
+     "grade": "1C",
+     "text": "Authorised documentation containing the patient's verified core identifiers must be used in the blood component collection checking procedure",
+     "page": 10
+    },
+    {
+     "id": "coll-3",
+     "group": "Collection and delivery of blood components",
+     "grade": "1C",
+     "text": "There must a clear audit trail of the collection, delivery and receipt (and return) of all blood components",
+     "page": 10
+    },
+    {
+     "id": "admin-1",
+     "group": "Administration of blood components",
+     "grade": "1C",
+     "text": "Transfusions should only take place if there are sufficient appropriately trained staff available to administer, monitor and manage transfusion reactions and where resuscitation facilities are readily available",
+     "page": 13
+    },
+    {
+     "id": "admin-2",
+     "group": "Administration of blood components",
+     "grade": "1C",
+     "text": "All patients receiving a transfusion must be positively identified and must wear an identification band (or risk-assessed equivalent)",
+     "page": 13
+    },
+    {
+     "id": "admin-3",
+     "group": "Administration of blood components",
+     "grade": "1C",
+     "text": "The final administration check (matching the patient details attached to the blood component with the patient identification band) must always be conducted next to the patient by the trained, competent and locally designated registered regulated HCP who is going to administer the unit",
+     "page": 13
+    },
+    {
+     "id": "admin-4",
+     "group": "Administration of blood components",
+     "grade": "2B",
+     "text": "Transfusion should be completed within 4 h of removal from temperature-controlled storage",
+     "page": 13
+    },
+    {
+     "id": "admin-5",
+     "group": "Administration of blood components",
+     "grade": "2C",
+     "text": "The unique component donation number and the date, start time, and volumes of all blood components administered and the identification of the person administering the component should be recorded in the patient's clinical record",
+     "page": 13
+    },
+    {
+     "id": "admin-6",
+     "group": "Administration of blood components",
+     "grade": null,
+     "text": "Organisations should have a local policy detailing how transfusion documentation and traceability, in accordance with the Blood Safety and Quality Regulations (BSQR SI 2005 No. 50 as amended), are maintained.",
+     "page": 13
+    },
+    {
+     "id": "mon-1",
+     "group": "Monitoring the patient",
+     "grade": "2B",
+     "text": "Observations (pulse, blood pressure, temperature and respiratory rate) should be undertaken and documented for every unit transfused. Minimum monitoring of the patient should include the following: Pre-transfusion observations taken and recorded no more than 60 min before the start of the component transfusion, Observations 15 min after the start of each unit and Post-transfusion observations taken and recorded not more than 60 min after the end of the component transfusion. There should also be regular visual monitoring of the patient throughout the transfusion episode",
+     "page": 14
+    },
+    {
+     "id": "mon-2",
+     "group": "Monitoring the patient",
+     "grade": "1C",
+     "text": "Transfusion observations must be documented in the patient's clinical record and should be distinguishable from other routine observations",
+     "page": 14
+    },
+    {
+     "id": "mon-3",
+     "group": "Monitoring the patient",
+     "grade": "1C",
+     "text": "Patients and/or parents/carers should be informed about the possibility of acute and delayed haemolytic transfusion reactions. Organisations should consider developing mechanisms that give patients access to clinical advice especially when discharged home shortly after completing a transfusion",
+     "page": 14
+    },
+    {
+     "id": "comp-1",
+     "group": "Completion of the transfusion episode",
+     "grade": "1C",
+     "text": "The date and time each unit was completed should be documented",
+     "page": 14
+    },
+    {
+     "id": "comp-2",
+     "group": "Completion of the transfusion episode",
+     "grade": "1C",
+     "text": "An indication of whether or not the transfusion achieved the desired effect (increment in haemoglobin concentration or other blood indices or improvement in patient symptoms) and details of any transfusion reaction should be documented in the patient's clinical records",
+     "page": 14
+    },
+    {
+     "id": "comp-3",
+     "group": "Completion of the transfusion episode",
+     "grade": "1C",
+     "text": "On discharge, ensure that the patient's GP is informed that the patient has received a transfusion",
+     "page": 14
+    },
+    {
+     "id": "research-1",
+     "group": "Further evidence and research",
+     "grade": null,
+     "text": "Further research to improve the safety of transfusion processes should be undertaken.",
+     "page": 15
+    }
+   ],
+   "topicIds": [
+    "admin-principles",
+    "admin-training",
+    "admin-decision-authorisation",
+    "admin-request-sampling",
+    "admin-collection-storage",
+    "admin-bedside",
+    "admin-monitoring"
+   ],
+   "shortRef": "Robinson et al. 2017"
+  },
+  {
    "id": "bsh_poct_haematology_2026",
    "title": "Point-of-care testing in general haematology: An update to the British Society for Haematology good practice paper",
    "issuingBody": "British Society for Haematology",
@@ -1114,6 +1370,227 @@ window.PREPARE_CONTENT = {
    "shortRef": "Osborne et al. 2026"
   },
   {
+   "id": "bsh_acute_transfusion_reactions_2023",
+   "title": "Guideline on the investigation and management of acute transfusion reactions",
+   "issuingBody": "British Society for Haematology",
+   "year": 2023,
+   "domain": "Transfusion Medicine",
+   "practiceDomain": "Transfusion Medicine",
+   "isVerified": true,
+   "citation": "Soutar R, McSporran W, Tomlinson T, Booth C, Grey S. Br J Haematol. 2023;201(5):832–844.",
+   "pdfUrl": "/assets/aistudio/BJH_2023_Soutar_Acute_transfusion_reactions.pdf",
+   "onlineUrl": "https://doi.org/10.1111/bjh.18789",
+   "overview": "Replaces the 2012 Tinegate guideline. An **acute transfusion reaction (ATR)** occurs **within 24 h** of a blood component. The guideline is deliberately **symptom-led**: stop the transfusion, check identity, assess ABC and severity, and treat according to the clinical picture rather than waiting for results. It covers the immediate management of severe reactions (anaphylaxis, ABO incompatibility, bacterial contamination, TACO, TRALI, TAD), mild and moderate febrile and allergic reactions, the investigations each symptom complex needs (Table 1), prevention in patients with recurrent reactions, IgA deficiency, and reporting to the MHRA, SHOT and the blood service. Detailed treatment of cardiac or respiratory failure and sepsis, and primary prevention, are out of scope. The full appendices (symptom detail, ISBT/IHN severity grading, TACO vs TRALI) are on the BSH website.",
+   "recommendations": [
+    {
+     "id": "recog-1",
+     "group": "Recognition and initial management",
+     "grade": "1C",
+     "text": "All patients should be transfused in clinical areas where they can be directly observed and where staff are trained in the administration of blood components and the management of transfused patients, including the emergency treatment of anaphylaxis.",
+     "page": 4
+    },
+    {
+     "id": "recog-2",
+     "group": "Recognition and initial management",
+     "grade": "1C",
+     "text": "The recognition and immediate management of ATR should be incorporated into local transfusion policies and there should be mandatory transfusion training requirements for all clinical and laboratory staff involved in the transfusion process.",
+     "page": 4
+    },
+    {
+     "id": "recog-3",
+     "group": "Recognition and initial management",
+     "grade": "1C",
+     "text": "Patients should be asked to report symptoms which develop following completion of the transfusion.",
+     "page": 4
+    },
+    {
+     "id": "init-1",
+     "group": "Initial clinical assessment",
+     "grade": "1C",
+     "text": "If a patient develops new symptoms or signs during a transfusion, this should be stopped temporarily, but venous access should be maintained. Identification details should be checked between the patient, their identity band and the compatibility label of the blood component. The component should be inspected visually and the patient should be assessed with standard observations.",
+     "page": 4
+    },
+    {
+     "id": "init-2",
+     "group": "Initial clinical assessment",
+     "grade": "1C",
+     "text": "If a patient being transfused for haemorrhage develops hypotension, careful clinical risk assessment is required. If the hypotension is caused by haemorrhage, continuation of the transfusion may be life-saving. In contrast, if the blood component is considered the most likely cause of hypotension, the transfusion must be stopped or switched to an alternative component and appropriate management and investigation should be commenced.",
+     "page": 5
+    },
+    {
+     "id": "init-3",
+     "group": "Initial clinical assessment",
+     "grade": "2B",
+     "text": "For patients with mild reactions, such as a temperature rise of 1–2°C leading to pyrexia ≥38°C but <39°C, and/or pruritus or rash but WITHOUT other features, the transfusion may be continued with appropriate treatment and direct observation.",
+     "page": 5
+    },
+    {
+     "id": "mgmt-1",
+     "group": "Management of ATRs",
+     "grade": "1C",
+     "text": "Initial treatment of ATR should be directed by symptoms and signs. Treatment of severe reactions should not be delayed until the results of investigations are available.",
+     "page": 6
+    },
+    {
+     "id": "mgmt-2",
+     "group": "Management of ATRs",
+     "grade": "1A",
+     "text": "Anaphylaxis should be treated with intramuscular adrenaline (epinephrine). Patients who are thrombocytopenic or who have deranged coagulation should also receive intramuscular adrenaline if they have an anaphylactic reaction.",
+     "page": 6
+    },
+    {
+     "id": "mgmt-3",
+     "group": "Management of ATRs",
+     "grade": "1C",
+     "text": "If a patient develops sustained febrile symptoms or signs of moderate severity (temperature ≥39°C OR a rise of ≥2°C from baseline AND/OR systemic symptoms such as chills, rigors, myalgia, nausea or vomiting), bacterial contamination or a haemolytic reaction should be considered.",
+     "page": 7
+    },
+    {
+     "id": "mgmt-4",
+     "group": "Management of ATRs",
+     "grade": "2C",
+     "text": "Patients with mild isolated febrile reactions may be treated with oral paracetamol (500–1000mg in adults). Patients with mild allergic reactions may be managed by slowing the transfusion and treatment with an antihistamine. Corticosteroids should not be used routinely.",
+     "page": 8
+    },
+    {
+     "id": "inv-1",
+     "group": "Laboratory investigation of ATR",
+     "grade": "2C",
+     "text": "In all moderate and severe transfusion reactions, standard investigations, including full blood count, renal and liver enzymes should be performed. Patients with respiratory symptoms not due to allergy should also have a chest X-ray.",
+     "page": 8
+    },
+    {
+     "id": "inv-2",
+     "group": "Laboratory investigation of ATR",
+     "grade": "1C",
+     "text": "If febrile symptoms of moderate severity are sustained, implicated units should be returned to the laboratory for further investigation and the blood service contacted immediately so that associated components from the implicated donation can be withdrawn if appropriate. Samples should be taken for repeat compatibility and culture and urine assessed for haemoglobin.",
+     "page": 8
+    },
+    {
+     "id": "inv-3",
+     "group": "Laboratory investigation of ATR",
+     "grade": "1C",
+     "text": "In an ATR with only allergic features, repeat compatibility testing is not required.",
+     "page": 8
+    },
+    {
+     "id": "inv-4",
+     "group": "Laboratory investigation of ATR",
+     "grade": "1B",
+     "text": "In the absence of platelet transfusion refractoriness or acute post-transfusion thrombocytopenia or leucopenia, investigation of the patient with ATR for leucocyte, platelet or neutrophil-specific antibodies is not indicated.",
+     "page": 8
+    },
+    {
+     "id": "inv-5",
+     "group": "Laboratory investigation of ATR",
+     "grade": "2B",
+     "text": "Patients with respiratory symptoms not caused by anaphylaxis or allergy should have investigations for left atrial hypertension (e.g. echocardiography and pre- and post-transfusion NT-Pro BNP) to help distinguish the type of pulmonary complication to assist diagnosis and haemovigilance reporting.",
+     "page": 3
+    },
+    {
+     "id": "rep-1",
+     "group": "Management of patients with repeated reactions",
+     "grade": "2C",
+     "text": "For patients with recurrent febrile reactions, we recommend a trial of premedication with oral paracetamol given 1 h before the reaction is anticipated (or NSAIDs in patients with predominant chills or rigors—but an assessment of the risks of medication against the severity of reaction should be made in each case). Patients who continue to have moderate or severe febrile reactions despite premedication should have a trial of washed blood components (i.e. red cells and platelets). There is no role for prophylactic antihistamine or corticosteroids in the absence of allergic symptoms.",
+     "page": 9
+    },
+    {
+     "id": "rep-2",
+     "group": "Management of patients with repeated reactions",
+     "grade": "2C",
+     "text": "For recurrent mild allergic reactions, there is no evidence to support routine prophylaxis with antihistamines or corticosteroids. Alternative causes such as allergy to drugs or latex gloves should be excluded.",
+     "page": 10
+    },
+    {
+     "id": "rep-3",
+     "group": "Recurrent moderate or severe allergic reactions: options for further transfusion",
+     "grade": "2B",
+     "text": "If prior reactions were to apheresis platelets, pooled platelets should be considered (suspended in platelet additive solution).",
+     "page": 10
+    },
+    {
+     "id": "rep-4",
+     "group": "Recurrent moderate or severe allergic reactions: options for further transfusion",
+     "grade": "2B",
+     "text": "Consider antihistamine prophylaxis (although the evidence for efficacy is low, the risks are also low).",
+     "page": 10
+    },
+    {
+     "id": "rep-5",
+     "group": "Recurrent moderate or severe allergic reactions: options for further transfusion",
+     "grade": "2C",
+     "text": "Routine prophylaxis with corticosteroids is not recommended.",
+     "page": 10
+    },
+    {
+     "id": "rep-6",
+     "group": "Recurrent moderate or severe allergic reactions: options for further transfusion",
+     "grade": "2C",
+     "text": "Transfusion of washed red cells or platelets.",
+     "page": 10
+    },
+    {
+     "id": "rep-7",
+     "group": "Recurrent moderate or severe allergic reactions: options for further transfusion",
+     "grade": "2B",
+     "text": "The use of pooled solvent–detergent-treated plasma when there are recurrent allergic reactions to FFP in patients undergoing plasma exchange.",
+     "page": 10
+    },
+    {
+     "id": "rep-8",
+     "group": "Recurrent moderate or severe allergic reactions: options for further transfusion",
+     "grade": "2C",
+     "text": "If further transfusion is urgent and withholding blood is a greater risk, transfuse standard components under direct monitoring in a clinical area with resuscitation facilities.",
+     "page": 10
+    },
+    {
+     "id": "rep-9",
+     "group": "Management of patients with repeated reactions",
+     "grade": "2C",
+     "text": "Patients who have experienced an anaphylactic reaction should be discussed with an allergist or immunologist if there is uncertainty about the causative agent (e.g. if other drugs were administered at the same time as the transfusion).",
+     "page": 10
+    },
+    {
+     "id": "iga-1",
+     "group": "Patients with IgA deficiency",
+     "grade": "2C",
+     "text": "Patients experiencing anaphylactic reactions to blood transfusion, or recurrent severe febrile/ inflammatory reactions within the first 15 min should have IgA levels measured. Patients with IgA deficiency diagnosed after an ATR should be discussed with a specialist in transfusion medicine regarding future management.",
+     "page": 10
+    },
+    {
+     "id": "iga-2",
+     "group": "Patients with IgA deficiency",
+     "grade": "1C",
+     "text": "Patients with confirmed IgA deficiency and a history of reaction to blood should receive washed components for elective transfusion but life-saving transfusion should not be delayed if these are not immediately available. The patient must be monitored closely for an acute reaction.",
+     "page": 10
+    },
+    {
+     "id": "iga-3",
+     "group": "Patients with IgA deficiency",
+     "grade": "2C",
+     "text": "Patients with known IgA deficiency (IgA<0.07g/L) and no history of reactions to blood should receive standard components with a higher frequency of monitoring. Those with a history of allergy/anaphylaxis in other settings should be discussed with a transfusion medicine or clinical immunology or allergy specialist if time allows.",
+     "page": 10
+    },
+    {
+     "id": "report-1",
+     "group": "Reporting ATR",
+     "grade": "1C",
+     "text": "All transfusion reactions except mild febrile and/or allergic reactions must be reported to appropriate regulatory and haemovigilance organisations (MHRA and SHOT) and should also be reviewed within the hospital.",
+     "page": 11
+    }
+   ],
+   "topicIds": [
+    "atr-overview",
+    "atr-initial",
+    "atr-severe",
+    "atr-investigation",
+    "atr-recurrent",
+    "atr-iga",
+    "atr-reporting"
+   ],
+   "shortRef": "Soutar et al. 2023"
+  },
+  {
    "id": "eln_aml_2022",
    "title": "Diagnosis and management of AML in adults: 2022 recommendations from an international expert panel on behalf of the ELN",
    "issuingBody": "European LeukemiaNet",
@@ -1261,6 +1738,601 @@ window.PREPARE_CONTENT = {
    "shortRef": "Döhner et al. 2022"
   },
   {
+   "id": "bsh_apheresis_2025",
+   "title": "Apheresis procedures for the treatment of patients and for the collection of cellular therapy products: A British Society for Haematology guideline",
+   "issuingBody": "British Society for Haematology",
+   "year": 2025,
+   "domain": "Transfusion Medicine",
+   "practiceDomain": "Transfusion Medicine",
+   "isVerified": true,
+   "citation": "Howell C, Billen A, Callaghan T, Douglas K, Griffin J, Potok D, et al. Transfus Med. 2025;35(6):503–530.",
+   "pdfUrl": "/assets/aistudio/TME_2025_Howell_Apheresis_procedures.pdf",
+   "onlineUrl": "https://doi.org/10.1111/tme.13144",
+   "overview": "The 2025 revision of the 2015 BSH apheresis guideline. It covers all plasma exchange, all therapeutic procedures on cell separators, and donor or patient apheresis to collect **cellular therapy products** (HPC-A, lymphocytes for **CAR-T** and other ATMPs), but **not** collection of blood components for transfusion. What has changed since 2015: more apheresis for **ATMPs**; **autoimmune encephalitis** is now a top-10 plasma exchange indication while **ANCA vasculitis** referrals fell after **PEXIVAS**; and gene therapy for **sickle cell disease** is expected to increase stem cell collections (possibly plerixafor-only mobilisation). It covers indications and technique for plasma exchange, red cell exchange, ECP, leukocytapheresis, thrombocytapheresis, HPC and ATMP collection and lipoprotein apheresis, then patient care, adverse events, children, vascular access and service governance.",
+   "recommendations": [
+    {
+     "id": "pe-1",
+     "group": "Plasma exchange: indications",
+     "grade": "1A",
+     "text": "Plasma exchange is the main treatment in thrombotic thrombocytopenic purpura (TTP) and can be life-saving. It must be initiated as soon as possible, ideally within 4 h of presentation (1A). New therapies for TTP are in development and in certain patients may reduce or remove the need for plasma exchange. This should only be decided by a specialist TTP service.",
+     "page": 2
+    },
+    {
+     "id": "pe-2",
+     "group": "Plasma exchange: indications",
+     "grade": null,
+     "text": "Plasma exchange is indicated for conditions listed as Category I (first-line) or Category II (second-line) in the current version of the ASFA guidelines (1A to 1C depending on condition).",
+     "page": 2
+    },
+    {
+     "id": "pe-3",
+     "group": "Plasma exchange: indications",
+     "grade": "1C",
+     "text": "Plasma exchange may be used as second- or third-line treatment for conditions listed as Category III in the current version of the ASFA guidelines, or for unlisted conditions where removal of a pathogenic antibody makes biological sense providing there is no published evidence that plasma exchange is ineffective or detrimental in the condition in question",
+     "page": 2
+    },
+    {
+     "id": "pe-4",
+     "group": "Plasma exchange: indications",
+     "grade": "1B",
+     "text": "Plasma exchange should not be used for conditions where published evidence suggests lack of benefit or harm, such as ASFA Category IV conditions",
+     "page": 2
+    },
+    {
+     "id": "pe-5",
+     "group": "Plasma exchange: volume and frequency",
+     "grade": "1A",
+     "text": "For TTP, at least daily plasma exchange should be performed until the platelet count is in the normal range, with exchange volume being 150% plasma volume initially and reducing to 100% plasma volume on clinical response (1A). In occasional patients with very severe TTP, plasma exchange may be required twice per day initially.",
+     "page": 4
+    },
+    {
+     "id": "pe-6",
+     "group": "Plasma exchange: volume and frequency",
+     "grade": null,
+     "text": "For anti-GBM disease, ANCA-associated vasculitides, autoimmune encephalitis, post-transplant glomerulosclerosis and Waldenström's macroglobulinaemia, specific advice on plasma exchange regimens is given in Table 1.",
+     "page": 4
+    },
+    {
+     "id": "pe-7",
+     "group": "Plasma exchange: volume and frequency",
+     "grade": "1B",
+     "text": "For prophylaxis and treatment of solid organ transplant rejection due to anti-ABO or anti-HLA antibodies, Transplant Units should establish detailed local written protocols for plasma exchange based on ASFA guidelines and other published evidence",
+     "page": 5
+    },
+    {
+     "id": "pe-8",
+     "group": "Plasma exchange: volume and frequency",
+     "grade": "1C",
+     "text": "For most other indications (see Table 1 and ASFA guidelines for exceptions), an initial series of five exchanges at 100% plasma volume is recommended at daily or alternate-day intervals",
+     "page": 5
+    },
+    {
+     "id": "rf-1",
+     "group": "Plasma exchange: replacement fluid",
+     "grade": "1A",
+     "text": "For TTP, complement-mediated haemolytic uraemic syndrome and related thrombotic microangiopathies, SD-FFP is recommended as the replacement fluid for plasma exchange",
+     "page": 5
+    },
+    {
+     "id": "rf-2",
+     "group": "Plasma exchange: replacement fluid",
+     "grade": "2C",
+     "text": "For other indications, 4.5% or 5% HAS is generally the preferred replacement fluid",
+     "page": 5
+    },
+    {
+     "id": "rf-3",
+     "group": "Plasma exchange: replacement fluid",
+     "grade": "2C",
+     "text": "Alternative colloid solutions such as Gelofusine may be used for patients who are allergic to HAS or who refuse blood products",
+     "page": 5
+    },
+    {
+     "id": "rf-4",
+     "group": "Plasma exchange: replacement fluid",
+     "grade": "1B",
+     "text": "Patients undergoing a course of plasma exchange treatment should have coagulation parameters monitored including fibrinogen levels",
+     "page": 5
+    },
+    {
+     "id": "rf-5",
+     "group": "Plasma exchange: replacement fluid",
+     "grade": "2C",
+     "text": "Patients undergoing plasma exchange who are at significant risk of haemorrhage (e.g., recent kidney biopsy or pulmonary haemorrhage) should have fibrinogen levels maintained above 1.0 g/L either by the use of FFP as partial replacement fluid for plasma exchange or by the use of cryoprecipitate after plasma exchange",
+     "page": 5
+    },
+    {
+     "id": "rf-6",
+     "group": "Plasma exchange: replacement fluid",
+     "grade": "1B",
+     "text": "Drugs that are albumin-bound, or any drugs given by continuous intravenous infusion, may be removed by plasma exchange to a substantial extent. The referring clinician should be made aware of this to allow dosage adjustment as appropriate. Any intravenous medications should be given post-procedure where possible",
+     "page": 5
+    },
+    {
+     "id": "rbc-1",
+     "group": "Red cell apheresis (erythrocytapheresis)",
+     "grade": null,
+     "text": "Indications for erythrocytapheresis include complications of SCD where transfusion is recommended and where red cell apheresis can be used to achieve the desired haematological and clinical targets. Clinical settings include ACS (1B), sepsis (1C), acute hepatic sequestration (1C), acute multi-organ failure (1C), progressive intrahepatic cholestasis (1C), primary stroke prevention (1A) and secondary stroke prevention (1A), acute stroke (1C) and priapism (1B). In SCD, it is also acceptable in preparation for elective surgery (1B) and by extrapolation prior to urgent surgery (2C). It can also be used to reduce the incidence of vaso-occlusive crises (1A), priapism (1A) and avascular necrosis (1A). Given the paucity of treatment options available to those with SCD it is also recommended as an option when other disease modifying therapies are insufficient or contraindicated.",
+     "page": 6
+    },
+    {
+     "id": "rbc-2",
+     "group": "Red cell apheresis (erythrocytapheresis)",
+     "grade": "1C",
+     "text": "Other potential indications are: rapid reduction of parasitaemia in malaria (1C) and in babesiosis (1C); isovolaemic haemoreduction in polycythaemia vera and erythrocytosis (1C) and in genetic haemochromatosis",
+     "page": 7
+    },
+    {
+     "id": "rbc-3",
+     "group": "Red cell apheresis (erythrocytapheresis)",
+     "grade": "1B",
+     "text": "Red cell apheresis is less likely to lead to iron loading than other modalities and therefore is often considered in those on chronic transfusion programmes",
+     "page": 7
+    },
+    {
+     "id": "rbc-4",
+     "group": "Red cell apheresis (erythrocytapheresis)",
+     "grade": null,
+     "text": "For erythrocytapheresis in SCD, red cells should Rh c, C, D, e, E and K compatible (1B), and negative for any clinically significant antibodies. The red cells should be sickle test negative (1C).",
+     "page": 7
+    },
+    {
+     "id": "rbc-5",
+     "group": "Red cell apheresis (erythrocytapheresis)",
+     "grade": "1C",
+     "text": "Ultrasound cannulation should be available for those who need red cell apheresis (1C), and for those where this is unsuccessful, central venous access should be provided",
+     "page": 7
+    },
+    {
+     "id": "rbc-6",
+     "group": "Red cell apheresis (erythrocytapheresis)",
+     "grade": "1B",
+     "text": "Red cell depletion mode is a useful method to reduce blood usage and iron loading in some patients",
+     "page": 7
+    },
+    {
+     "id": "ecp-1",
+     "group": "Extracorporeal photopheresis",
+     "grade": "1A",
+     "text": "ECP is recommended as first-line therapy for erythrodermic CTCL",
+     "page": 7
+    },
+    {
+     "id": "ecp-2",
+     "group": "Extracorporeal photopheresis",
+     "grade": "1B",
+     "text": "ECP may be considered as second-line treatment for cGVHD affecting the skin, mucosal membranes (mouth, eye), liver and gut",
+     "page": 8
+    },
+    {
+     "id": "ecp-3",
+     "group": "Extracorporeal photopheresis",
+     "grade": "1C",
+     "text": "ECP schedule should be fortnightly paired treatments for a minimum assessment period of 3 months",
+     "page": 8
+    },
+    {
+     "id": "ecp-4",
+     "group": "Extracorporeal photopheresis",
+     "grade": "2C",
+     "text": "ECP is suggested as one of a number of second-line agents for steroid-refractory aGvHD",
+     "page": 8
+    },
+    {
+     "id": "ecp-5",
+     "group": "Extracorporeal photopheresis",
+     "grade": "2C",
+     "text": "ECP may be considered for prophylaxis or treatment of graft rejection in heart or lung transplantation",
+     "page": 8
+    },
+    {
+     "id": "ecp-6",
+     "group": "Extracorporeal photopheresis",
+     "grade": "1C",
+     "text": "Application of ECP in alternative settings should be considered in the context of appropriate clinical trials",
+     "page": 8
+    },
+    {
+     "id": "leuk-1",
+     "group": "Cytoreductive apheresis: leukocytapheresis",
+     "grade": "1A",
+     "text": "When treating hyperleukocytosis, clinicians must aim for early initiation of suitable chemotherapy and good supportive care, irrespective of the use of leukocytapheresis",
+     "page": 8
+    },
+    {
+     "id": "leuk-2",
+     "group": "Cytoreductive apheresis: leukocytapheresis",
+     "grade": "2C",
+     "text": "Given the paucity of evidence with lack of RCTs and the heavy resource requirements, leukapheresis cannot be generally recommended for treatment of hyperleukocytosis. Its use may be appropriate in select patients as part of the management of hyperleukocytosis complicated by clinical leukostasis (pulmonary, cerebral and/or renal leukostasis, or priapism) or when the use of chemotherapy is problematic, for example, pregnancy",
+     "page": 8
+    },
+    {
+     "id": "gma-1",
+     "group": "Cytoreductive apheresis: adsorptive leukocytapheresis",
+     "grade": "1C",
+     "text": "The routine use of adsorptive granulocyte and monocyte apheresis (GMA) in non-haematological disease cannot currently be recommended",
+     "page": 8
+    },
+    {
+     "id": "plt-1",
+     "group": "Thrombocytapheresis",
+     "grade": "1C",
+     "text": "Thrombocytapheresis may be used in selected patients with myeloproliferative neoplasms who require immediate reduction of platelet count, for example, uncontrolled thrombocytosis associated with an acute serious event or prior to urgent surgery",
+     "page": 9
+    },
+    {
+     "id": "plt-2",
+     "group": "Thrombocytapheresis",
+     "grade": "1C",
+     "text": "Thrombocytapheresis may be used in pregnant women with myeloproliferative neoplasms and high risk of foetal loss",
+     "page": 9
+    },
+    {
+     "id": "plt-3",
+     "group": "Thrombocytapheresis",
+     "grade": "1C",
+     "text": "Thrombocytapheresis can be performed daily to achieve or maintain acceptable platelet counts where other therapy is unable to achieve this",
+     "page": 9
+    },
+    {
+     "id": "hpc-1",
+     "group": "Cellular therapy product collection",
+     "grade": "1A",
+     "text": "Allogeneic HPC-A donors should have HPC mobilised using G-CSF alone at a dose of 10 μg/kg/day for 4 days prior to apheresis, with apheresis performed from Day 5 onwards, unless in a Research Ethics Committee-approved study",
+     "page": 10
+    },
+    {
+     "id": "hpc-2",
+     "group": "Cellular therapy product collection",
+     "grade": "1B",
+     "text": "Autologous HPC-A patients may have HPC mobilised either with G-CSF alone or with mobilising chemotherapy plus G-CSF",
+     "page": 10
+    },
+    {
+     "id": "hpc-3",
+     "group": "Cellular therapy product collection",
+     "grade": "1B",
+     "text": "Plerixafor may be used in patients who have failed one previous attempt at HPC mobilisation using a standard mobilisation regimen (rescue treatment); or in patients with a low peripheral CD34+ count (<15 per μL) on the day of expected harvest who are not considered to have a reasonable chance of collecting enough cells (pre-emptive treatment)",
+     "page": 10
+    },
+    {
+     "id": "hpc-4",
+     "group": "Cellular therapy product collection",
+     "grade": "1B",
+     "text": "Initiation of autologous HPC-A collection should be based on flow-cytometric peripheral CD34+ cell count monitoring at the time of mobilisation",
+     "page": 10
+    },
+    {
+     "id": "hpc-5",
+     "group": "Cellular therapy product collection",
+     "grade": "2C",
+     "text": "A peripheral CD34+ cell count of 10 per μL is recommended as the general minimum threshold for initiation of apheresis",
+     "page": 10
+    },
+    {
+     "id": "hpc-6",
+     "group": "Cellular therapy product collection",
+     "grade": "1C",
+     "text": "Large volume leukapheresis (processing of three blood volumes or more) should be considered in autologous HPC-A patients with peripheral CD34+ cell counts of less than 20 per μL",
+     "page": 10
+    },
+    {
+     "id": "hpc-7",
+     "group": "Cellular therapy product collection",
+     "grade": "2C",
+     "text": "For autologous HPC-A collection, a minimum collection target of 2 × 10⁶ CD34+ cells/kg of body weight is commonly used. For allogeneic HPC-A collections, the target dose per recipient's body weight will be advised by the recipient's transplant centre, and a target of 5 × 10⁶ CD34+ cells/kg of recipient body weight is not unusual",
+     "page": 10
+    },
+    {
+     "id": "atmp-1",
+     "group": "Cellular therapy product collection",
+     "grade": "1A",
+     "text": "Collection of leukocytes by apheresis as starting material for ATMP manufacture should be performed in accordance with individual manufacturer recommendations and/or trial protocols",
+     "page": 10
+    },
+    {
+     "id": "la-1",
+     "group": "Lipoprotein apheresis",
+     "grade": "1A",
+     "text": "LA is required for patients with homozygous FH or for compound heterozygotes, when serum cholesterol remains >9 mmol/L or decreases by < 50% despite treatment with high-dose statin, plus ezetimibe and/or bile acid sequestrants and/or nicotinic acid-containing compounds",
+     "page": 11
+    },
+    {
+     "id": "la-2",
+     "group": "Lipoprotein apheresis",
+     "grade": "1B",
+     "text": "LA should be considered for patients with heterozygous FH or other forms of severe hypercholesterolaemia and with progressive coronary heart disease (CHD) whose LDL cholesterol remains >5 mmol/L or decreases by < 40% on maximally tolerable doses of combined drug therapy",
+     "page": 11
+    },
+    {
+     "id": "la-3",
+     "group": "Lipoprotein apheresis",
+     "grade": "1B",
+     "text": "LA should be considered for patients with a raised Lp(a) level and progressive CHD despite treatment with maximally tolerable combined drug therapy",
+     "page": 12
+    },
+    {
+     "id": "la-4",
+     "group": "Lipoprotein apheresis",
+     "grade": "1C",
+     "text": "LA procedure is performed weekly or bi-weekly in specialised units providing a regional or supra-regional service",
+     "page": 12
+    },
+    {
+     "id": "la-5",
+     "group": "Lipoprotein apheresis",
+     "grade": "1B",
+     "text": "Treatment target reduction for LDL cholesterol for all patients on any LA treatment is an interval mean of <2.6 mmol/L or a 60%–75% reduction target. Lp(a) reduction aim is an interval mean of < 500 mg/L",
+     "page": 12
+    },
+    {
+     "id": "la-6",
+     "group": "Lipoprotein apheresis",
+     "grade": "1C",
+     "text": "There should be quarterly screening and patient review for safety analysis",
+     "page": 12
+    },
+    {
+     "id": "la-7",
+     "group": "Lipoprotein apheresis",
+     "grade": "1B",
+     "text": "Patients receiving LA who become pregnant can safely continue their treatment during their pregnancy",
+     "page": 12
+    },
+    {
+     "id": "consent-1",
+     "group": "Care of the patient or donor",
+     "grade": "1A",
+     "text": "Informed consent must be obtained by trained staff according to national guidance and documented prior to an apheresis procedure",
+     "page": 12
+    },
+    {
+     "id": "plan-1",
+     "group": "Care of the patient or donor",
+     "grade": "1C",
+     "text": "Prior to the initiation of a course of apheresis procedures, clinical assessment and laboratory results must be suitably documented and a therapeutic apheresis treatment plan must be produced",
+     "page": 13
+    },
+    {
+     "id": "care-1",
+     "group": "Care of the patient or donor",
+     "grade": "1A",
+     "text": "The patient/donor must have the apheresis performed by a healthcare professional who is trained in apheresis and its possible complications, remaining in attendance throughout the apheresis procedure and immediately afterwards, with immediate availability of resuscitation facilities",
+     "page": 13
+    },
+    {
+     "id": "care-2",
+     "group": "Care of the patient or donor",
+     "grade": "1B",
+     "text": "A light meal is encouraged prior to apheresis, and a good oral fluid intake is encouraged the day before the procedure",
+     "page": 13
+    },
+    {
+     "id": "care-3",
+     "group": "Care of the patient or donor",
+     "grade": "1B",
+     "text": "The patient/donor should generally take all medication as prescribed. Angiotensin converting enzyme (ACE) inhibitor drugs increase the risk of vasovagal problems for all apheresis procedures, and where possible, patients should therefore withhold ACE inhibitors before the apheresis procedure",
+     "page": 13
+    },
+    {
+     "id": "post-1",
+     "group": "Care of the patient or donor",
+     "grade": "1B",
+     "text": "Following apheresis, the patient/donor must be clinically assessed, post-treatment blood results reviewed as appropriate and completion of the procedure must be documented. Clinical outcome of a course of procedures must also be documented.",
+     "page": 14
+    },
+    {
+     "id": "ae-1",
+     "group": "Management of adverse events",
+     "grade": "1C",
+     "text": "When using citrate anticoagulant: administration of prophylactic calcium supplements should be considered in renal or hepatic impairment; where pre-existing hypocalcaemia or hypomagnesaemia cannot be corrected pre-procedure; in prolonged apheresis procedures such as large-volume leukapheresis for HPC-A collection; and/or where patients have previously experienced apheresis-related citrate toxicity",
+     "page": 15
+    },
+    {
+     "id": "ae-2",
+     "group": "Management of adverse events",
+     "grade": null,
+     "text": "Oral calcium supplements should be used to treat Grade I or initial Grade II citrate toxicity. Intravenous calcium supplements should be used to treat persistent Grade II or Grade III citrate toxicity.",
+     "page": 15
+    },
+    {
+     "id": "ae-3",
+     "group": "Management of adverse events",
+     "grade": "1B",
+     "text": "ACE inhibitors should ideally be discontinued 24–72 h prior to plasma exchange procedures using FFP or LA procedures using LDL-apheresis and dextran sulphate cellulose systems",
+     "page": 15
+    },
+    {
+     "id": "ae-4",
+     "group": "Management of adverse events",
+     "grade": "1A",
+     "text": "Specific vital sign monitoring regimes for transfusion during apheresis procedures should be incorporated into each organisation's transfusion policy. These should take account of differences in transfusing large volumes as part of exchange procedures and limitations related to measuring blood pressure",
+     "page": 15
+    },
+    {
+     "id": "ae-5",
+     "group": "Management of adverse events",
+     "grade": "1C",
+     "text": "Consideration should be given to prophylactic antihistamines and/or hydrocortisone before procedures for patients who have experienced previous apheresis-related allergic reactions",
+     "page": 15
+    },
+    {
+     "id": "paed-1",
+     "group": "Paediatric considerations",
+     "grade": "1A",
+     "text": "RBC prime of apheresis circuits should be undertaken in paediatric procedures where the ECV will represent more than 15% of the TBV. RBC prime should be considered for children who are significantly anaemic, even when the ECV is not greater than 15% of TBV",
+     "page": 15
+    },
+    {
+     "id": "paed-2",
+     "group": "Paediatric considerations",
+     "grade": "1B",
+     "text": "Continuous flow technology should be used in paediatric procedures",
+     "page": 15
+    },
+    {
+     "id": "paed-3",
+     "group": "Paediatric considerations",
+     "grade": "1A",
+     "text": "Rinse back should be omitted in paediatric procedures where RBC prime has been carried out",
+     "page": 15
+    },
+    {
+     "id": "paed-4",
+     "group": "Paediatric considerations",
+     "grade": "1A",
+     "text": "Careful monitoring is required of paediatric patients for signs of apheresis reactions including hypocalcaemic toxicity",
+     "page": 15
+    },
+    {
+     "id": "paed-5",
+     "group": "Paediatric considerations",
+     "grade": "1B",
+     "text": "Indications for paediatric LA: children with homozygous FH in whom drug treatment is insufficient should be started on LA before they reach 7 years of age or 50 kg",
+     "page": 15
+    },
+    {
+     "id": "paed-6",
+     "group": "Paediatric considerations",
+     "grade": "1A",
+     "text": "Paediatric procedures should be carried out in an appropriate environment, usually at a children's hospital, with access to a paediatric medical and nursing team, including a paediatric resuscitation team and equipment",
+     "page": 15
+    },
+    {
+     "id": "vasc-1",
+     "group": "Vascular access",
+     "grade": "1A",
+     "text": "Peripheral veins should always be used where possible for venous access before considering central venous access, as risks related to peripheral access are lower",
+     "page": 17
+    },
+    {
+     "id": "vasc-2",
+     "group": "Vascular access",
+     "grade": "1A",
+     "text": "Central venous catheters for apheresis procedures should be dual-lumen, short and rigid-bodied with a gauge large enough to support the desired flow rates",
+     "page": 17
+    },
+    {
+     "id": "vasc-3",
+     "group": "Vascular access",
+     "grade": "1A",
+     "text": "Care and anticoagulation of CVCs used for apheresis should maintain patency for adequate flow rates and minimise the risk of infection and build-up of fibrin via evidence-based protocols",
+     "page": 17
+    },
+    {
+     "id": "vasc-4",
+     "group": "Vascular access",
+     "grade": "1C",
+     "text": "Initial insertion of a femoral CVC should be considered to allow urgent or emergency apheresis without delay when peripheral venous access is inadequate, even if femoral venous access may be undesirable or non-viable for the complete programme of procedures",
+     "page": 17
+    },
+    {
+     "id": "vasc-5",
+     "group": "Vascular access",
+     "grade": "1C",
+     "text": "For long-term apheresis or loss of peripheral or CVC access, other options may be considered such as AV fistulae and grafts or implantable ports",
+     "page": 17
+    },
+    {
+     "id": "vasc-6",
+     "group": "Vascular access",
+     "grade": "1C",
+     "text": "Local agreements should be in place to allow urgent insertion of CVCs by appropriately trained staff to facilitate apheresis procedures",
+     "page": 17
+    },
+    {
+     "id": "vasc-7",
+     "group": "Vascular access",
+     "grade": "1B",
+     "text": "Adequate and age-appropriate venous access must be achieved for paediatric apheresis procedures to be undertaken successfully. Consideration must be given to the size and type of CVCs used in paediatrics to ensure adequate flow rates and reasonable procedure completion times",
+     "page": 17
+    },
+    {
+     "id": "svc-1",
+     "group": "Service design and governance",
+     "grade": "1A",
+     "text": "The Apheresis Facility should be licensed and accredited as required by the governmental authority for the activities performed and abide by all applicable laws and regulations. Any facilities collecting CTPs must be licensed by HTA",
+     "page": 17
+    },
+    {
+     "id": "svc-2",
+     "group": "Service design and governance",
+     "grade": "2C",
+     "text": "Trusts should identify a single individual as an Apheresis Lead, regardless of whether apheresis services are provided within the Trust or by another organisation",
+     "page": 17
+    },
+    {
+     "id": "svc-3",
+     "group": "Service design and governance",
+     "grade": "1A",
+     "text": "Where apheresis services are provided by another organisation, written agreements must be in place delineating organisational responsibilities",
+     "page": 17
+    },
+    {
+     "id": "staff-1",
+     "group": "Service design and governance",
+     "grade": "1A",
+     "text": "There must be an adequate number of trained personnel available for the procedures relative to the workload and the nature of the patients treated",
+     "page": 18
+    },
+    {
+     "id": "staff-2",
+     "group": "Service design and governance",
+     "grade": "1A",
+     "text": "All personnel performing, or supervising apheresis procedures should be appropriately qualified and trained for their respective roles, and their competencies should be assessed and documented. This must include up-to-date training in cardiopulmonary resuscitation and anaphylaxis treatment as per UK Resuscitation Council guidelines",
+     "page": 18
+    },
+    {
+     "id": "fac-1",
+     "group": "Service design and governance",
+     "grade": "1A",
+     "text": "A Therapeutic Apheresis Facility should have adequate, designated space for patient/donor assessment and procedures, minimising risk of transmission of communicable diseases and (where relevant) mix-up of any collected CTP.",
+     "page": 18
+    },
+    {
+     "id": "fac-2",
+     "group": "Service design and governance",
+     "grade": "1B",
+     "text": "Patients should undergo their apheresis sessions on treatment couches or beds, which must be suitable for treatment of hypotensive episodes. Adequate consideration should be made to maintain patient dignity and privacy",
+     "page": 18
+    },
+    {
+     "id": "qmp-1",
+     "group": "Service design and governance",
+     "grade": "1B",
+     "text": "The lead clinician will be responsible for ensuring that the Therapeutic Apheresis Facility implements a QMP including as a minimum development of SOPs, AE reporting, audit and development of third party/service level agreements, where appropriate",
+     "page": 18
+    },
+    {
+     "id": "mach-1",
+     "group": "Service design and governance",
+     "grade": "2C",
+     "text": "The decision to purchase or lease a specific cell separator should be taken in the context of the type of procedures carried out in the facility, the efficiency of the equipment in procedures carried out in the facility, and the maintenance and training support provided by the manufacturer",
+     "page": 20
+    },
+    {
+     "id": "mach-2",
+     "group": "Service design and governance",
+     "grade": "1A",
+     "text": "All equipment and critical procedures should be validated and results reviewed by the lead clinician",
+     "page": 20
+    }
+   ],
+   "topicIds": [
+    "aph-pe-indications",
+    "aph-pe-fluids",
+    "aph-red-cell-exchange",
+    "aph-ecp",
+    "aph-cytoreduction",
+    "aph-hpc-collection",
+    "aph-lipoprotein",
+    "aph-patient-care",
+    "aph-paeds-access",
+    "aph-service"
+   ],
+   "shortRef": "Howell et al. 2025"
+  },
+  {
    "id": "bsh_aml_lab_testing_2023",
    "title": "Recommendations for laboratory testing of UK patients with acute myeloid leukaemia",
    "issuingBody": "British Society for Haematology",
@@ -1366,6 +2438,143 @@ window.PREPARE_CONTENT = {
     "amllab-germline-mrd"
    ],
    "shortRef": "Mehta et al. 2023"
+  },
+  {
+   "id": "bsh_transfusion_it_systems_2024",
+   "title": "Guidelines for the specification, implementation and management of IT systems in hospital transfusion laboratories: A British Society for Haematology Guideline",
+   "issuingBody": "British Society for Haematology",
+   "year": 2024,
+   "domain": "Transfusion Medicine",
+   "practiceDomain": "Transfusion Medicine",
+   "isVerified": true,
+   "citation": "Staves J, Ashford P, Bullock T, Coates T, Lodge L, Patel N, et al. Transfus Med. 2024;34(2):83–111.",
+   "pdfUrl": "/assets/aistudio/TME_2024_Staves_IT_systems_in_transfusion_laboratories.pdf",
+   "onlineUrl": "https://doi.org/10.1111/tme.13027",
+   "overview": "Updates the 2014 guideline. It helps hospital transfusion laboratories procure, validate and run their **Laboratory Information Management System (LIMS)**, the hub of transfusion IT, and the systems that interface with it. Five sections: **operational use** (stock, patient records and merging, requests and Order Comms, testing, component selection, electronic and remote issue, labelling, reporting); **electronic blood management (tracking) systems**; **final fate recording**; **information management** (30-year traceability, data and audit); and **system management** (security, business continuity, data integrity, back-up, change control, audit trails). Procurement and implementation are in Appendix I. New since 2014: IT as an **in vitro diagnostic medical device / software as a medical device**, infrastructure environments, data integrity and data protection law, **clinical decision support**, **red cell genotyping** data, business continuity and audit data. Most recommendations are **2B**, from expert opinion and SHOT.",
+   "recommendations": [
+    {
+     "id": "sum-1",
+     "group": "Summary of recommendations",
+     "grade": "2B",
+     "text": "Any change to an IT system must be managed through a formal change control process, risk assessment and appropriate validation effort",
+     "page": 4
+    },
+    {
+     "id": "sum-2",
+     "group": "Summary of recommendations",
+     "grade": "2B",
+     "text": "Adequate control and resources are required for any IT project",
+     "page": 4
+    },
+    {
+     "id": "sum-3",
+     "group": "Summary of recommendations",
+     "grade": "2B",
+     "text": "Electronic transfer of data with the use of control and coded data entry will reduce risks to patient safety",
+     "page": 4
+    },
+    {
+     "id": "sum-4",
+     "group": "Summary of recommendations",
+     "grade": "2B",
+     "text": "Patient identification is critical across all IT systems and merging of patient data must ensure traceability is retained",
+     "page": 4
+    },
+    {
+     "id": "ops-1",
+     "group": "Operational use of IT systems",
+     "grade": "2B",
+     "text": "Electronic transfer of data is recommended to ensure patient safety",
+     "page": 15
+    },
+    {
+     "id": "ops-2",
+     "group": "Operational use of IT systems",
+     "grade": "2B",
+     "text": "Electronic issue and remote electronic issue should only be used if all criteria identified in the relevant sections in these guidelines are met",
+     "page": 15
+    },
+    {
+     "id": "ops-3",
+     "group": "Operational use of IT systems",
+     "grade": "2B",
+     "text": "The IT system should use configurable logic rules to support good transfusion practice (based on current guidance). These should also control the issue of components where patients have special requirements",
+     "page": 15
+    },
+    {
+     "id": "ops-4",
+     "group": "Operational use of IT systems",
+     "grade": "2B",
+     "text": "Processes must be in place to ensure that patient identification data are consistent and accurate across all interlinked systems. Special consideration should be given to the interface between the transfusion system and external systems to ensure changes in the external systems cannot automatically update the transfusion system",
+     "page": 15
+    },
+    {
+     "id": "ops-5",
+     "group": "Operational use of IT systems",
+     "grade": "2B",
+     "text": "There must be a method available to merge/link and unmerge/unlink duplicate records in a way which ensures the integrity of the transfusion record and maintains traceability",
+     "page": 15
+    },
+    {
+     "id": "ops-6",
+     "group": "Operational use of IT systems",
+     "grade": "2B",
+     "text": "Wherever possible, information should be entered in a structured manner (i.e. coded) to ensure data is easily retrieved and auditable. This should include the clinical indication for transfusion",
+     "page": 15
+    },
+    {
+     "id": "ebms-1",
+     "group": "Electronic blood management (tracking) systems",
+     "grade": "1D",
+     "text": "Electronic blood management (tracking) systems have proven patient safety benefits. The ongoing requirements of user support and equipment maintenance should be considered when the systems are being procured and implemented",
+     "page": 17
+    },
+    {
+     "id": "sys-1",
+     "group": "System management",
+     "grade": "2A",
+     "text": "All transfusion laboratories must have an effective business continuity plan which allows safe continuation of service provision in the event of an IT system failure",
+     "page": 20
+    },
+    {
+     "id": "sys-2",
+     "group": "System management",
+     "grade": "2A",
+     "text": "All IT systems including EBMS must have an appropriate backup strategy that safeguards system data and supports system recovery to minimise the time the business continuity plan needs to be in operation",
+     "page": 20
+    },
+    {
+     "id": "sys-3",
+     "group": "System management",
+     "grade": "2B",
+     "text": "Any updates or amendments to the system must be controlled through the QMS using a formal change control and validation process",
+     "page": 20
+    },
+    {
+     "id": "sys-4",
+     "group": "System management",
+     "grade": "2B",
+     "text": "Access and security of the system must be controlled in line with the Trust/Hospital and National IT policies and recommendations",
+     "page": 20
+    },
+    {
+     "id": "app-1",
+     "group": "Appendix A: planning and implementing system change",
+     "grade": "2B",
+     "text": "A formal process of change control is essential when implementing a new IT system. All of the steps identified in section I are necessary and must be adequately resourced and change controlled",
+     "page": 29
+    }
+   ],
+   "topicIds": [
+    "lims-scope",
+    "lims-stock-patient",
+    "lims-requests-testing",
+    "lims-issue",
+    "lims-ebms",
+    "lims-information-system",
+    "lims-procurement"
+   ],
+   "shortRef": "Staves et al. 2024"
   },
   {
    "id": "bcsh_aml_pregnancy_2015",
@@ -2876,6 +4085,570 @@ window.PREPARE_CONTENT = {
     {
      "q": "Where should all newly diagnosed AL patients be referred?",
      "a": "To an experienced MDT and to the National Amyloidosis Centre, for confirmation of diagnosis, treatment advice, trials and data collection."
+    }
+   ]
+  },
+  {
+   "id": "admin-principles",
+   "domain": "Transfusion Medicine",
+   "name": "Three principles: identification, documentation, communication",
+   "sourceResourceId": "bsh_administration_blood_components_2017",
+   "order": 0,
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "why": "Wrong blood incidents are mostly human error in patient identification. SHOT has reported them every year since 1996, and they can cause fatal ABO-incompatible transfusion.",
+   "keyPoints": [
+    "**Scope:** all blood components (red cells, platelets, FFP, cryoprecipitate, granulocytes), **in hospital or in the community**. **Autologous cell salvage is excluded** (see UK Cell Salvage Action Group guidance).",
+    "**Blood components** (red cells, platelets, FFP, cryo, granulocytes) are **not medicinal products**, so they are **'authorised', not 'prescribed'**. **Blood products** made from whole blood or plasma (e.g. **SD-FFP, albumin, anti-D immunoglobulin**) **are medicinal products and must be prescribed**. SD-FFP is still administered following the component guidance.",
+    "Three key principles: **patient identification, documentation and communication**.",
+    "**Core identifiers** on the ID band: **first name, last name, date of birth and unique patient ID number** (NHS number in England and Wales, **CHI** in Scotland, **H&C** number in Northern Ireland).",
+    "**Positive patient ID:** wherever possible, the patient **states their full name and date of birth**, which must **match exactly** the ID band and documentation. If the patient cannot (unconscious, confused, young child, language barrier), follow local policy, for example verification by a parent or carer at the bedside.",
+    "**Unknown patients:** at least **one unique identifier** (often a temporary emergency number) **plus gender**. Issue emergency numbers **non-consecutively**, because consecutive numbers differ by one digit between patients admitted together.",
+    "Whoever removes an ID band is responsible for **replacing it without delay**.",
+    "Electronic ID (bar code, RFID) generally improves safety but must be designed so users **cannot inappropriately override** it. Report significant IT-related errors to SHOT.",
+    "Documentation should cover pre-transfusion (indication, indices, **body weight**, components, rate, information given, consent, special requirements, who decided), administration (time, **donation number**, volume, observations, staff ID) and post-transfusion (completion time, **effect achieved**, reactions, advice, **GP notified**).",
+    "Communication should be **written wherever possible**, because verbal communication invites misinterpretation and transcription errors."
+   ],
+   "numbers": [
+    [
+     "4",
+     "core identifiers: first name, last name, DOB, unique ID number"
+    ],
+    [
+     "1996",
+     "SHOT haemovigilance scheme launched"
+    ]
+   ],
+   "recs": [
+    "id-1",
+    "id-2",
+    "id-3",
+    "id-4",
+    "doc-1",
+    "comm-1"
+   ],
+   "pitfalls": [
+    "SD-FFP is a blood product (a licensed medicine), so it is prescribed. Standard FFP is a component, so it is authorised.",
+    "An ID discrepancy must never be assumed to be a clerical error. Investigate and correct it before moving to the next step (id-4)."
+   ],
+   "hook": "Right patient, right blood: ID, Document, Communicate.",
+   "selfTest": [
+    {
+     "q": "What are the four core patient identifiers?",
+     "a": "First name, last name, date of birth and unique patient identification number (e.g. NHS number)."
+    },
+    {
+     "q": "Why must blood components be 'authorised' rather than 'prescribed'?",
+     "a": "They are excluded from the legal definition of medicinal products (Human Medicines Regulations 2012). Blood products such as SD-FFP are medicines and are prescribed."
+    },
+    {
+     "q": "How should temporary emergency ID numbers be issued?",
+     "a": "Non-consecutively, so that patients admitted together are not separated by a single digit."
+    }
+   ]
+  },
+  {
+   "id": "admin-training",
+   "domain": "Transfusion Medicine",
+   "name": "Training and competency assessment",
+   "sourceResourceId": "bsh_administration_blood_components_2017",
+   "order": 1,
+   "pages": [
+    5,
+    6
+   ],
+   "why": "The training intervals differ between the UK nations and the MHRA, and the 3-yearly versus 2-yearly distinction is easy to examine.",
+   "keyPoints": [
+    "All staff need **regular knowledge and skills training at least every three years** for the processes they do. Intervals can be shorter, using a **risk-assessed approach** (how often they transfuse, self-reflection, local error rates).",
+    "Earlier BSH guidance asked for **three-yearly observed competency assessments** (based on the NPSA), but SHOT showed errors continued despite assessment, so each UK country now sets its own requirements.",
+    "The **BSQR** require regular competency assessment for **staff collecting and distributing** blood. The **MHRA** says this should be **at least every two years**.",
+    "**England:** training and knowledge assessment at least 3-yearly (**2-yearly for blood collection**). A **one-off practical competency assessment** after initial training, repeated only if more than **1 year out** of transfusion work or performance is poor.",
+    "**Wales:** **annual** competence-based updates for staff collecting blood. **Biennial** training for others doing sampling or administration.",
+    "**Scotland:** **two-yearly** theoretical training for all staff in the transfusion process. **Collection** competency at least every **two years**.",
+    "**Northern Ireland:** **three-yearly** knowledge updates ('Right Patient Right Blood'), three-yearly training in components and indications for doctors who authorise, **practical competency at least 3-yearly**, and collection competency at least **2-yearly**."
+   ],
+   "numbers": [
+    [
+     "3 years",
+     "maximum interval between transfusion training (2C)"
+    ],
+    [
+     "2 years",
+     "MHRA minimum frequency of competency assessment for blood collection"
+    ],
+    [
+     ">1 year",
+     "time out of transfusion work that triggers repeat practical assessment (England)"
+    ]
+   ],
+   "tables": [
+    {
+     "title": "Table 1 (condensed): training and competency by UK country",
+     "page": 6,
+     "columns": [
+      "Country",
+      "Knowledge training",
+      "Practical competency"
+     ],
+     "rows": [
+      [
+       "England",
+       "≥3-yearly (2-yearly for collection)",
+       "One-off; repeat if >1 year out of transfusion"
+      ],
+      [
+       "Wales",
+       "Annual for collection; biennial for others",
+       "New staff; evidence from elsewhere accepted"
+      ],
+      [
+       "Scotland",
+       "2-yearly for all",
+       "Collection at least 2-yearly"
+      ],
+      [
+       "Northern Ireland",
+       "3-yearly; 3-yearly for authorising doctors",
+       "≥3-yearly; collection ≥2-yearly"
+      ]
+     ]
+    }
+   ],
+   "recs": [
+    "train-1",
+    "train-2"
+   ],
+   "pitfalls": [
+    "Collection is the exception to the 3-yearly rule: because of the BSQR, the MHRA expects assessment at least every two years.",
+    "In England the observed practical competency assessment is one-off, not repeated every 3 years."
+   ],
+   "hook": "Learn every 3, collect every 2.",
+   "selfTest": [
+    {
+     "q": "What is the minimum frequency of transfusion training for staff?",
+     "a": "At least every three years (2C), shorter if risk assessment suggests it."
+    },
+    {
+     "q": "How often must staff who collect blood be competency assessed, according to the MHRA?",
+     "a": "At least every two years, under the BSQR requirement for those collecting and distributing blood."
+    }
+   ]
+  },
+  {
+   "id": "admin-decision-authorisation",
+   "domain": "Transfusion Medicine",
+   "name": "Decision to transfuse, TACO risk, consent and authorisation",
+   "sourceResourceId": "bsh_administration_blood_components_2017",
+   "order": 2,
+   "pages": [
+    5,
+    6,
+    7
+   ],
+   "why": "TACO is the commonest cause of transfusion-related death and major morbidity, and the decision and authorisation steps are where it can be prevented.",
+   "keyPoints": [
+    "The decision must rest on **clinical assessment**, including **age, body weight, symptoms and comorbidities**, and be documented with the reason and components chosen.",
+    "**TACO** is the **most commonly reported cause of transfusion-related death and major morbidity**. Vulnerable groups: **low body weight, age >70, cardiac failure, renal impairment, hypoalbuminaemia, fluid overload**. SHOT recommends a **formal pre-transfusion TACO risk assessment** (cardiac and renal risk, fluid balance) and mitigation such as **prophylactic diuretics** or postponing.",
+    "**Single-unit red cell transfusions** (NICE 2015) for non-bleeding adults, with reassessment before more.",
+    "One unit raises Hb by about **10 g/L only for a 70–80 kg adult**. In low-weight adults, **4 mL/kg** of red cells gives about a 10 g/L rise. Children are dosed in **mL/kg** and authorised **in mL**.",
+    "**Consent:** after **Montgomery v Lanarkshire (2015)**, patients must be given accurate, up-to-date information. SaBTO advises **valid consent documented** by the HCP, a **modified consent for long-term multi-transfused** patients, standard information resources, and **retrospective information** for patients transfused without prior consent.",
+    "Refusal or an **Advance Decision** must be documented and communicated to all relevant HCPs.",
+    "Any appropriately trained, competent, locally designated **registered regulated HCP** can authorise (there is no legal barrier). Ideally, the **person deciding** should authorise.",
+    "**Authorisation must contain:** core identifiers, date (and time), component type, special requirements (e.g. irradiated, CMV-negative), number of units or volume, **duration or rate**, special instructions (e.g. a **diuretic** for TACO risk), and the authoriser's **ID and signature**.",
+    "**Blood components must not be authorised PRN.**"
+   ],
+   "numbers": [
+    [
+     "10 g/L",
+     "approximate Hb rise per red cell unit in a 70–80 kg adult"
+    ],
+    [
+     "4 mL/kg",
+     "red cell volume giving about a 10 g/L rise in low-weight adults"
+    ],
+    [
+     ">70 years",
+     "age that increases TACO risk"
+    ]
+   ],
+   "recs": [
+    "decision-1",
+    "consent-1",
+    "auth-1"
+   ],
+   "pitfalls": [
+    "'One unit = 10 g/L' is only an approximation for a 70–80 kg adult. For a 45 kg patient, think 4 mL/kg.",
+    "Components must never be written up 'PRN'."
+   ],
+   "hook": "Weigh the patient before you weigh up the blood: one unit, reassess.",
+   "selfTest": [
+    {
+     "q": "List four patient groups at increased risk of TACO named in the guideline.",
+     "a": "Low body weight, age over 70, and conditions such as cardiac failure, renal impairment, hypoalbuminaemia or fluid overload."
+    },
+    {
+     "q": "What must a blood component authorisation include?",
+     "a": "Core identifiers, date (and time), component, special requirements, number of units or volume, duration or rate, special instructions (e.g. diuretic), and the authoriser's ID and signature."
+    },
+    {
+     "q": "Which court case changed the standard for consent?",
+     "a": "Montgomery v Lanarkshire Health Board (2015)."
+    }
+   ]
+  },
+  {
+   "id": "admin-request-sampling",
+   "domain": "Transfusion Medicine",
+   "name": "Requests and pre-transfusion samples",
+   "sourceResourceId": "bsh_administration_blood_components_2017",
+   "order": 3,
+   "pages": [
+    7,
+    8
+   ],
+   "why": "Wrong blood in tube is a sampling error that leads to ABO-incompatible transfusion, and a third of those have caused serious harm or death.",
+   "keyPoints": [
+    "Only trained, competent, locally designated **registered regulated HCPs** should request components. Requests should be **written or electronic** where possible, with a real-time alert for urgent cases.",
+    "A request must include **core identifiers and gender** (gender matters for component selection), a **clear reason** ('pre-op', 'anaemia' or 'low Hb' alone are **not acceptable**), when and how urgent, where the patient is and where the blood will be given.",
+    "Relevant factors to state: **antibodies** (current and historical), **previous reactions**, **pregnant now or in the past 3 months**, **anti-D in the past 12 weeks**, **haemoglobinopathy**, **interfering drugs (e.g. daratumumab)**, special requirements, and **transfusion in the past 3 months**.",
+    "Sampling: positively identify the patient. Taking and labelling the sample is **one continuous, uninterrupted event at the bedside**, with **one patient and one member of staff**.",
+    "Minimum tube details: **core identifiers, date and time taken, and ID of the person taking it**. These must match the request form and ID band.",
+    "Tubes must **never be pre-written or pre-labelled**. **Addressograph labels must not be used**. The only acceptable printed label is one **printed on demand next to the patient** and attached immediately by the person who took the sample.",
+    "In outpatient or community settings without ID bands, use a **risk-assessed alternative** for positive ID.",
+    "Unless secure electronic ID is in place, a **second confirmatory sample** should be taken to confirm the ABO group of a **first-time patient**, provided this does not delay urgent transfusion."
+   ],
+   "numbers": [
+    [
+     "3 months",
+     "pregnancy or transfusion window to declare on the request"
+    ],
+    [
+     "12 weeks",
+     "anti-D immunoglobulin window to declare on the request"
+    ],
+    [
+     "1/3",
+     "ABO-incompatible transfusions from wrong samples that caused serious harm or death"
+    ]
+   ],
+   "recs": [
+    "request-1",
+    "samp-1",
+    "samp-2",
+    "samp-3",
+    "samp-4",
+    "samp-5"
+   ],
+   "pitfalls": [
+    "Addressograph and pre-printed labels from the notes are never acceptable on a transfusion sample. Bedside on-demand labels are the only printed exception.",
+    "'Low Hb' is not an acceptable indication on a request."
+   ],
+   "hook": "One patient, one person, one go, at the bedside.",
+   "selfTest": [
+    {
+     "q": "What information must be on a pre-transfusion sample tube (2C)?",
+     "a": "Core identifiers (first name, last name, DOB, unique ID number), date and time taken, and the ID of the staff member who took it."
+    },
+    {
+     "q": "When is a second (group check) sample recommended?",
+     "a": "For first-time patients, to confirm the ABO group before transfusion, unless secure electronic ID is in place, and only where it does not delay urgent transfusion."
+    },
+    {
+     "q": "Why must anti-D in the last 12 weeks be declared on a request?",
+     "a": "Passive anti-D can be detected in the antibody screen and must be distinguished from immune anti-D."
+    }
+   ]
+  },
+  {
+   "id": "admin-collection-storage",
+   "domain": "Transfusion Medicine",
+   "name": "Collection, return and time out of temperature control",
+   "sourceResourceId": "bsh_administration_blood_components_2017",
+   "order": 4,
+   "pages": [
+    8,
+    9,
+    10,
+    17,
+    18
+   ],
+   "why": "Collecting the wrong unit is a major source of error, and the JPAC time limits (30 min, 60 min, 4 h) are classic exam numbers.",
+   "keyPoints": [
+    "Before collection: the patient has an **ID band**, the reason and consent are documented, the transfusion is **authorised**, there is **patent IV access**, enough staff, and **baseline observations done and satisfactory**.",
+    "Collection is a **BSQR-regulated** step: only trained, competent, designated staff. Use **authorised documentation with verified core identifiers** and check it against the **laboratory label** on the pack, plus component type and expiry. Record **who collected it and when**.",
+    "**Telephone requests** to collect blood only after a **formal risk assessment**. Collect **one unit for one patient at a time** unless rapid large-volume transfusion is needed or a validated transport box is used.",
+    "**Emergency group O** red cells: controlled and documented issue, the **laboratory told immediately**, and stored **separately** from patient-labelled units.",
+    "**Red cells (JPAC):** keep time out of 2–6 °C storage **under 30 min**. If **30–60 min**, the unit is not returned to the issue fridge but **quarantined for at least 6 h** before reissue, and a unit may have **no more than three** such excursions. Over 60 min, it cannot be reissued.",
+    "**Standard FFP** once thawed: use within **4 h at 20–24 °C**, **24 h at 2–6 °C**, or **120 h at 2–6 °C** only for unexpected **major bleeding** (labile factors fall). Thawed FFP may go back into 2–6 °C storage **once only if out for under 30 min**, and must be finished within **4 h of issue**.",
+    "**SD-FFP (Octaplas)** after thawing: **24 h at 2–8 °C** or **8 h at room temperature**.",
+    "**Cryoprecipitate** cannot be refrigerated after thawing: use **within 4 h**.",
+    "**Platelets:** stored at **20–24 °C with agitation**. No single interruption **over 8 h**, and **no more than 24 h in total**.",
+    "**Granulocytes** are named-patient only, kept at 20–24 °C **without agitation**, and can be reissued to that patient within their life."
+   ],
+   "numbers": [
+    [
+     "30 min",
+     "preferred maximum time out of storage for red cells before return"
+    ],
+    [
+     "6 h",
+     "minimum quarantine for red cells out 30–60 min"
+    ],
+    [
+     "3",
+     "maximum number of 30–60 min excursions per red cell unit"
+    ],
+    [
+     "120 h",
+     "thawed FFP at 2–6 °C, only for unexpected major bleeding"
+    ],
+    [
+     "8 h / 24 h",
+     "maximum single / total interruption to platelet agitation"
+    ]
+   ],
+   "tables": [
+    {
+     "title": "Time limits for thawed and returned components (JPAC/BSH)",
+     "page": 9,
+     "columns": [
+      "Component",
+      "Rule"
+     ],
+     "rows": [
+      [
+       "Red cells",
+       "<30 min out: may return to stock. 30–60 min: quarantine ≥6 h, maximum 3 such excursions. Finish transfusion within 4 h of removal"
+      ],
+      [
+       "Standard FFP (thawed)",
+       "4 h at 20–24 °C; 24 h at 2–6 °C; 120 h at 2–6 °C only for unexpected major bleeding"
+      ],
+      [
+       "SD-FFP (thawed)",
+       "24 h at 2–8 °C or 8 h at room temperature"
+      ],
+      [
+       "Cryoprecipitate (thawed)",
+       "Use within 4 h; cannot be refrigerated"
+      ],
+      [
+       "Platelets",
+       "20–24 °C with agitation; interruption ≤8 h at a time, ≤24 h total"
+      ],
+      [
+       "Granulocytes",
+       "20–24 °C without agitation; named patient only"
+      ]
+     ]
+    }
+   ],
+   "recs": [
+    "coll-1",
+    "coll-2",
+    "coll-3"
+   ],
+   "pitfalls": [
+    "Thawed cryoprecipitate cannot go back in the fridge. It must be used within 4 h.",
+    "The 120 h thawed FFP extension is only for unexpected major bleeding, not routine use.",
+    "Appendix 1 says hospital policy should still say 30 min, with the 30–60 min allowance handled by the laboratory."
+   ],
+   "hook": "Red cells: 30 is best, 60 needs a 6-hour rest, three strikes and out.",
+   "selfTest": [
+    {
+     "q": "A red cell unit has been out of the fridge for 45 minutes and is not needed. What happens?",
+     "a": "It is not returned to the issue fridge. It is quarantined in secure storage for at least 6 h to return to 2–6 °C before reissue, and no unit may have more than three such excursions."
+    },
+    {
+     "q": "How long can thawed standard FFP be kept at 2–6 °C?",
+     "a": "24 h, or up to 120 h only for patients with unexpected major bleeding where delay would be harmful."
+    },
+    {
+     "q": "What checks must be done before blood is collected?",
+     "a": "ID band on, reason and consent documented, transfusion authorised, patent IV access, enough staff, and baseline observations done and satisfactory."
+    }
+   ]
+  },
+  {
+   "id": "admin-bedside",
+   "domain": "Transfusion Medicine",
+   "name": "Bedside check, equipment, warmers and rates",
+   "sourceResourceId": "bsh_administration_blood_components_2017",
+   "order": 5,
+   "pages": [
+    10,
+    11,
+    12,
+    13
+   ],
+   "why": "Failing to do the bedside identity check properly is the final barrier to a wrong blood transfusion, and the practical rules (giving sets, warmers, drugs, 4 h) are commonly tested.",
+   "keyPoints": [
+    "Only trained, competent, designated **registered regulated HCPs** administer. There must be enough staff to monitor and manage reactions, including **anaphylaxis**, and resuscitation facilities.",
+    "**Night transfusions** proceed only with a **clear clinical indication** and enough staff, because errors are more likely at night. Otherwise consider deferring to the next day.",
+    "There is **no evidence that two-person checking is safer** than one. If local policy uses two, each must check **independently**.",
+    "The **final administration check** is done **next to the patient** (not at the nurses' station) by the person giving it. If interrupted, **restart the whole check**. The **compatibility report form and clinical notes are not part of the final bedside ID check**.",
+    "**Patient checks:** ID band on; patient states name and DOB; band matches the **written authorisation** and the **laboratory label** on the pack.",
+    "**Component checks:** type matches the authorisation and **special requirements are met**; **donation number and group** match the laboratory label; group is appropriate; **expiry** (midnight on the date shown unless a time is given); inspect for leaks, **unusual colour, turbidity or clumping**.",
+    "**Equipment:** a CE-marked transfusion set, changed **at least every 12 h**. Red cells and plasma can share a set. Use a **new set for platelets** or before another infusion. Intraosseous use is allowed.",
+    "**Blood warmers:** for **clinically significant cold agglutinins**, **major haemorrhage** and **adults having surgery** (NICE). There is no evidence that warming platelets or FFP is harmful.",
+    "**Drugs must never be added to a component bag.** Avoid giving IV fluids or drugs through the same line (calcium antagonises citrate and causes clots). A separate lumen of a multi-lumen central line is generally safe. Desferrioxamine may share the **cannula but not the line**.",
+    "**Priming or flushing the set with saline is not necessary**. If done, use only **0.9% sodium chloride**.",
+    "**Rates (adults):** red cells usually **90–120 min per unit**; platelets **30–60 min per adult dose**; FFP and cryoprecipitate **10–20 mL/kg/h**. Faster rates may cause more acute reactions.",
+    "**Every component should be completed within 4 h of removal from temperature-controlled storage** (2B), to limit bacterial growth. For slow neonatal transfusions, allow **no more than 30 min from removal to start**, so the total is **no more than 4.5 h**. Non-bleeding neonates now usually get **15 mL/kg**.",
+    "Emergency O red cells still need a **pre-administration check**, and the laboratory must be given the patient details as soon as possible for **traceability (30 years)**."
+   ],
+   "numbers": [
+    [
+     "12 h",
+     "minimum frequency of changing the administration set"
+    ],
+    [
+     "4 h",
+     "complete transfusion after removal from controlled storage (2B)"
+    ],
+    [
+     "4.5 h",
+     "absolute maximum out of storage (30 min to start + 4 h transfusion)"
+    ],
+    [
+     "90–120 min",
+     "typical red cell unit"
+    ],
+    [
+     "15 mL/kg",
+     "usual neonatal top-up volume (maximum 20 mL/kg)"
+    ]
+   ],
+   "tables": [
+    {
+     "title": "Table 3: Blood component administration rates (adults)",
+     "page": 13,
+     "columns": [
+      "Component",
+      "Typical rate",
+      "Note"
+     ],
+     "rows": [
+      [
+       "Red cells",
+       "90–120 min per unit",
+       "Faster in major haemorrhage; slower if poorly tolerant of volume"
+      ],
+      [
+       "Platelets",
+       "30–60 min per adult therapeutic dose",
+       "Complete within 4 h of removal from storage"
+      ],
+      [
+       "FFP",
+       "10–20 mL/kg/h",
+       "Rapid if replacing factors in major haemorrhage"
+      ],
+      [
+       "Cryoprecipitate",
+       "10–20 mL/kg/h",
+       "Complete within 4 h of removal from storage"
+      ]
+     ]
+    }
+   ],
+   "recs": [
+    "admin-1",
+    "admin-2",
+    "admin-3",
+    "admin-4",
+    "admin-5",
+    "admin-6"
+   ],
+   "pitfalls": [
+    "The compatibility report form must not be used for the bedside identity check.",
+    "Two-person checking is not proven safer. If used, the checks must be independent.",
+    "Saline flushing is not required, and drugs are never added to the bag."
+   ],
+   "hook": "Check at the bed, start straight away, finish in 4.",
+   "selfTest": [
+    {
+     "q": "When should a blood warmer be used?",
+     "a": "For clinically significant cold agglutinins, in major haemorrhage, and in adults having elective or emergency surgery."
+    },
+    {
+     "q": "When must a new giving set be used?",
+     "a": "At least every 12 h, for platelets, and before another infusion follows the transfusion."
+    },
+    {
+     "q": "What is the typical infusion time for a unit of red cells in a stable adult?",
+     "a": "90–120 minutes, completed within 4 h of removal from controlled storage."
+    }
+   ]
+  },
+  {
+   "id": "admin-monitoring",
+   "domain": "Transfusion Medicine",
+   "name": "Monitoring, completion and discharge",
+   "sourceResourceId": "bsh_administration_blood_components_2017",
+   "order": 6,
+   "pages": [
+    13,
+    14,
+    15
+   ],
+   "why": "Most serious reactions start early in the unit, and the minimum observation schedule (before, 15 min, after) is a standard exam question.",
+   "keyPoints": [
+    "**Pulse, BP, temperature and respiratory rate** for **every unit**: **before** (within **60 min** of starting), **15 min after the start**, and **after** (within **60 min** of finishing). Watch the patient visually throughout.",
+    "**Respiratory rate** is included because **dyspnoea and tachypnoea are early signs of serious reactions** (also a NICE recommendation).",
+    "Extra observations (**oxygen saturation, urine output, fluid balance**) as indicated, especially for anyone at **TACO risk**. TACO can follow a **single unit** at any age.",
+    "Transfusion observations must be **distinguishable from routine observations** in the record.",
+    "Tell patients to report shivering, rash, flushing, breathlessness, pain at the site or loin pain, and symptoms in the **24 h after** transfusion, plus **delayed haemolysis** symptoms. Give day-case patients a **contact card**.",
+    "Take extra care with patients who cannot report symptoms (unconscious, confused, very young) and in neonates, where reactions are subtle.",
+    "**Completion:** record when each unit finished and **whether it worked** (increment or symptoms) and any reaction. Dispose of the empty pack and set as clinical waste if uneventful.",
+    "If other IV fluids follow, use a **new administration set**.",
+    "**On discharge, tell the GP** that the patient was transfused (SaBTO)."
+   ],
+   "numbers": [
+    [
+     "≤60 min",
+     "before start: pre-transfusion observations"
+    ],
+    [
+     "15 min",
+     "after the start of each unit"
+    ],
+    [
+     "≤60 min",
+     "after the end: post-transfusion observations"
+    ],
+    [
+     "24 h",
+     "window in which patients should report symptoms"
+    ]
+   ],
+   "recs": [
+    "mon-1",
+    "mon-2",
+    "mon-3",
+    "comp-1",
+    "comp-2",
+    "comp-3",
+    "research-1"
+   ],
+   "pitfalls": [
+    "Observations are needed for every unit, not just the first.",
+    "Respiratory rate is part of the minimum set. Leaving it out misses early TACO and TRALI."
+   ],
+   "hook": "Before, Fifteen, After, for every bag.",
+   "selfTest": [
+    {
+     "q": "What is the minimum observation schedule for each unit transfused (2B)?",
+     "a": "P, BP, T and RR within 60 min before the start, at 15 min after the start, and within 60 min after the end, plus visual monitoring throughout."
+    },
+    {
+     "q": "What should be documented at completion?",
+     "a": "The date and time each unit finished, whether it achieved the desired effect, and any reaction. The GP is informed at discharge."
     }
    ]
   },
@@ -4600,6 +6373,441 @@ window.PREPARE_CONTENT = {
    ]
   },
   {
+   "id": "atr-overview",
+   "domain": "Transfusion Medicine",
+   "name": "Definition, frequency and causes of ATRs",
+   "sourceResourceId": "bsh_acute_transfusion_reactions_2023",
+   "order": 0,
+   "pages": [
+    1,
+    3,
+    4
+   ],
+   "why": "The 24-hour definition, the SHOT risk figures and the fact that pulmonary complications cause most transfusion deaths are core background facts.",
+   "keyPoints": [
+    "An **ATR** is a reaction occurring **within 24 h** of giving blood or a blood component. Severity ranges from minor fever to life-threatening **allergic, haemolytic or hypotensive** events.",
+    "**Allergic and febrile non-haemolytic (FNHTR)** reactions are the most commonly reported. Quoted ATR rates are **0.5–3% of transfusions**, but true incidence is uncertain because most haemovigilance systems collect only serious reactions.",
+    "**SHOT 2020** (10 years of data): risk of a febrile, allergic or hypotensive reaction about **1 in 7704**; haemolytic reaction about **1 in 57 425**.",
+    "**Pulmonary complications** are the **foremost cause of morbidity and mortality**, accounting for **65% of transfusion-related deaths**.",
+    "**Platelets** have the **highest number of reported reactions per 10 000 transfusions**.",
+    "**Prestorage leucodepletion reduces FNHTR but not allergic reactions**. Many febrile reactions are caused by donor white cells or **biological response modifiers** that build up in storage.",
+    "A specific allergen is rarely found in allergic reactions. **Recipient factors** (underlying diagnosis, **allergic predisposition**, perhaps genetic polymorphisms) matter most. **Plasma reduction** may lower allergic reactions.",
+    "Severe ATRs often present as **overlapping symptoms**, so the differential includes **anaphylaxis, acute haemolysis, bacterial contamination, TRALI and TACO**. **TAD** (transfusion-associated dyspnoea) is diagnosed when respiratory distress fits none of the others.",
+    "Patients must be **observed throughout** and asked to report symptoms **after** the transfusion (fever, **dark urine, jaundice**, anaemia symptoms), because reactions can occur hours later and **delayed haemolysis** days to weeks later.",
+    "Home transfusion only under well-developed policies, in patients judged to be at **low risk**.",
+    "Literature search January 2021, updated January 2022, with the Oxford Systematic Reviews Initiative (**1693** records)."
+   ],
+   "numbers": [
+    [
+     "24 h",
+     "time window that defines an acute transfusion reaction"
+    ],
+    [
+     "0.5–3%",
+     "commonly quoted ATR rate per transfusion"
+    ],
+    [
+     "1 in 7704",
+     "febrile, allergic or hypotensive reaction risk (SHOT 2020)"
+    ],
+    [
+     "1 in 57 425",
+     "haemolytic reaction risk (SHOT 2020)"
+    ],
+    [
+     "65%",
+     "transfusion-related deaths due to pulmonary complications"
+    ]
+   ],
+   "recs": [
+    "recog-1",
+    "recog-2",
+    "recog-3"
+   ],
+   "pitfalls": [
+    "Leucodepletion lowers febrile reactions but does not prevent allergic reactions.",
+    "Early warning score changes during or after transfusion should prompt thinking about a reaction, because the link to transfusion is often missed, especially for pulmonary complications."
+   ],
+   "hook": "Within 24 h. Lungs kill most, platelets react most.",
+   "selfTest": [
+    {
+     "q": "How is an acute transfusion reaction defined?",
+     "a": "A reaction occurring within 24 h of administration of blood or a blood component."
+    },
+    {
+     "q": "What is the leading cause of transfusion-related death in SHOT data?",
+     "a": "Pulmonary complications (TACO, TRALI, TAD), which account for 65% of transfusion-related deaths."
+    },
+    {
+     "q": "Which component has the highest reported reaction rate per 10 000 units?",
+     "a": "Platelets."
+    }
+   ]
+  },
+  {
+   "id": "atr-initial",
+   "domain": "Transfusion Medicine",
+   "name": "First steps: stop, check, assess severity",
+   "sourceResourceId": "bsh_acute_transfusion_reactions_2023",
+   "order": 1,
+   "pages": [
+    4,
+    5,
+    6
+   ],
+   "why": "The first minutes are the same for every reaction: stop the unit, keep the line, check identity, assess ABC, then grade severity. Bleeding patients are the exception to stopping.",
+   "keyPoints": [
+    "**Stop the transfusion temporarily** and keep **venous access with physiological saline**.",
+    "Assess **airway, breathing and circulation (ABC)**.",
+    "Check the patient's identity against the **identity band and the compatibility label**: was this unit meant for someone else?",
+    "**Inspect the component** for clumps, particles or **discolouration** suggesting bacterial contamination.",
+    "If not severe or life-threatening, do **standard observations**: pulse, BP, temperature, respiratory rate. Observe directly until the picture improves.",
+    "**Severe:** call a doctor immediately and **discontinue**. Exception: in a **bleeding patient**, hypotension may be due to haemorrhage, and **continuing may be life-saving**. If the component is the likely cause, stop it or **switch to another component**.",
+    "**Mild** (temperature rise **1–2 °C** to **≥38 °C but <39 °C**, and/or pruritus or rash **without other features**): inform medical staff, and the transfusion **may be restarted under direct observation**.",
+    "**Moderate:** usually seek **urgent medical advice before restarting**, unless there is an obvious alternative explanation or a history of similar, previously investigated, non-serious reactions.",
+    "Features of ATR: fever, chills, rigors, myalgia, nausea or vomiting; urticaria, rash, pruritus; **angioedema** (may be preceded by tingling); dyspnoea, **stridor**, wheeze, hypoxia; hypotension; pain; **severe anxiety or 'feeling of impending doom'**; sudden bleeding.",
+    "Rapidly developing ABC problems with skin or mucosal changes suggest **anaphylaxis**.",
+    "**Treat by symptoms and signs.** Do not wait for investigations before treating severe reactions."
+   ],
+   "numbers": [
+    [
+     "≥38 °C to <39 °C",
+     "temperature range of a mild febrile reaction"
+    ],
+    [
+     "1–2 °C",
+     "temperature rise in a mild reaction"
+    ]
+   ],
+   "recs": [
+    "init-1",
+    "init-2",
+    "init-3",
+    "mgmt-1"
+   ],
+   "pitfalls": [
+    "In a patient bleeding heavily, stopping the transfusion because of hypotension can be fatal. Decide whether haemorrhage or the component is the likely cause.",
+    "A mild reaction does not require the unit to be discarded: it may be continued under direct observation."
+   ],
+   "hook": "Stop, Saline, Check, ABC, then grade it.",
+   "selfTest": [
+    {
+     "q": "What are the first actions when a patient develops new symptoms during a transfusion?",
+     "a": "Stop it temporarily, keep venous access with saline, assess ABC, check identity details against the band and compatibility label, inspect the component, and do standard observations."
+    },
+    {
+     "q": "Which reactions can continue under direct observation?",
+     "a": "Mild reactions: a temperature rise of 1–2 °C to ≥38 °C but <39 °C, and/or pruritus or rash, without other features (2B)."
+    }
+   ]
+  },
+  {
+   "id": "atr-severe",
+   "domain": "Transfusion Medicine",
+   "name": "Severe and moderate reactions: anaphylaxis, haemolysis, sepsis, lung injury",
+   "sourceResourceId": "bsh_acute_transfusion_reactions_2023",
+   "order": 2,
+   "pages": [
+    6,
+    7,
+    8
+   ],
+   "why": "Anaphylaxis treatment (IM adrenaline, even if thrombocytopenic) is the only 1A recommendation, and the differential for shock or dyspnoea is a common long-answer topic.",
+   "keyPoints": [
+    "For any severe reaction: **disconnect the component and giving set and keep them** for investigation, maintain venous access, give **high-flow oxygen** if dyspnoeic, **salbutamol** if wheeze without upper airway obstruction, lie hypotensive patients **flat with legs raised**, and call specialist help.",
+    "**Shock with wheeze or stridor** (especially with angioedema or urticaria) suggests **anaphylaxis**. Give **IM adrenaline** per Resuscitation Council UK. It is **not prohibited by thrombocytopenia or coagulopathy**. IV adrenaline only by experts (ICU, anaesthetists).",
+    "**IM adrenaline 1:1000 into the anterolateral mid-thigh:** **>12 years and adults 0.5 mL (500 µg)**; **6–12 years 0.3 mL (300 µg)**; **<6 years 0.15 mL (150 µg)**. Repeat **every 5 minutes** as needed.",
+    "Anaphylaxis support: **500–1000 mL crystalloid** challenge; **chlorphenamine 10 mg IM or slow IV** after resuscitation if skin symptoms; bronchodilators for ongoing wheeze.",
+    "**Shock without anaphylaxis or overload:** think **ABO incompatibility** or **bacterial contamination**. If the unit was meant for another patient, **contact the laboratory immediately**.",
+    "**Suspected bacterial contamination:** blood cultures (peripheral and any central line), then **broad-spectrum IV antibiotics** (e.g. local neutropenic sepsis regimen). Tell the laboratory and haematologist. The **blood service recalls and quarantines all components from that donation** and cultures the unit.",
+    "**Severe dyspnoea without shock:** consider **TACO, TRALI or TAD** once allergy is excluded. Get a **chest X-ray and oxygen saturation**. The distinction matters: TRALI needs **ventilatory support**, and **loop diuretics can worsen** TRALI because the patient may be volume depleted. TACO and TRALI **can coexist**. Discuss strongly suspected TRALI with the **blood service haematologist** (donor investigation).",
+    "**Moderate febrile:** **≥39 °C** or a rise of **≥2 °C**, and/or chills, rigors, myalgia, nausea or vomiting. If transient and the patient recovers with symptomatic treatment, bacteria or haemolysis are very unlikely. If **sustained**, consider them.",
+    "Haemolysis is occasionally caused by **non-ABO antibodies** (e.g. anti-Wra).",
+    "**Moderate allergic** (angioedema, dyspnoea, not life-threatening): **chlorphenamine** oral or IV, oxygen, salbutamol. **Corticosteroids only damp the late-phase response and have no role in acute symptoms.**",
+    "**Mild febrile:** oral **paracetamol 500–1000 mg** (adults). NSAIDs may work better for chills or rigors, but take care with thrombocytopenia, platelet dysfunction or renal impairment. **Mild allergic:** slow the transfusion and give an antihistamine."
+   ],
+   "numbers": [
+    [
+     "500 µg (0.5 mL 1:1000)",
+     "IM adrenaline, adults and children over 12"
+    ],
+    [
+     "300 µg (0.3 mL)",
+     "IM adrenaline, 6–12 years"
+    ],
+    [
+     "150 µg (0.15 mL)",
+     "IM adrenaline, under 6 years"
+    ],
+    [
+     "5 min",
+     "interval for repeating IM adrenaline"
+    ],
+    [
+     "10 mg",
+     "chlorphenamine IM or slow IV (adult)"
+    ],
+    [
+     "≥39 °C or ≥2 °C rise",
+     "moderate febrile reaction"
+    ]
+   ],
+   "recs": [
+    "mgmt-2",
+    "mgmt-3",
+    "mgmt-4"
+   ],
+   "pitfalls": [
+    "Thrombocytopenia or deranged coagulation is not a reason to avoid IM adrenaline in anaphylaxis (1A).",
+    "Giving furosemide to presumed TACO that is actually TRALI can worsen the patient. Get a chest X-ray and assess fluid status.",
+    "Steroids are not a treatment for the acute allergic reaction."
+   ],
+   "hook": "Anaphylaxis: adrenaline in the thigh, half a mil for adults, even if the platelets are low.",
+   "selfTest": [
+    {
+     "q": "What is the dose and route of adrenaline for an adult with transfusion-associated anaphylaxis?",
+     "a": "0.5 mL of 1:1000 (500 µg) IM into the anterolateral mid-thigh, repeated every 5 minutes if needed (1A)."
+    },
+    {
+     "q": "A patient becomes hypotensive and rigoring 20 minutes into a platelet transfusion, with no rash or wheeze. What two causes must be considered and what do you do for one of them?",
+     "a": "ABO incompatibility and bacterial contamination. For suspected contamination: blood cultures, broad-spectrum IV antibiotics, inform the laboratory and haematologist, and the blood service recalls associated components and cultures the unit."
+    },
+    {
+     "q": "Why does the distinction between TACO and TRALI matter for treatment?",
+     "a": "TRALI is treated with ventilatory support, and loop diuretics may worsen it because the intravascular volume may already be depleted."
+    }
+   ]
+  },
+  {
+   "id": "atr-investigation",
+   "domain": "Transfusion Medicine",
+   "name": "Investigating a reaction (Table 1)",
+   "sourceResourceId": "bsh_acute_transfusion_reactions_2023",
+   "order": 3,
+   "pages": [
+    3,
+    8,
+    9
+   ],
+   "why": "Investigations follow the symptom pattern, not a presumed diagnosis. Table 1 and the NT-proBNP and tryptase timings are likely exam points.",
+   "keyPoints": [
+    "Investigate all reactions thought to be caused by the transfusion **except minor allergic or febrile ones** (and those with a history of similar non-serious reactions). Tell the laboratory how urgent and the clinical details.",
+    "**Standard investigations** for all moderate and severe reactions: **FBC, renal and liver tests**. These give a baseline and an early sign of haemolysis.",
+    "**Fever, chills, rigors, myalgia, nausea, vomiting or loin pain:** standard tests. If **sustained**: return the unit; repeat compatibility and **DAT on pre- and post-transfusion samples** (elution if the post sample is positive or stronger); **haptoglobin, LDH**; coagulation screen; **urine for haemoglobin**; **blood cultures**.",
+    "**Dyspnoea, wheeze or anaphylaxis:** standard tests, **oxygen saturation or blood gases**, **chest X-ray (mandatory if severe)**. If anaphylaxis is suspected, consider **serial mast cell tryptase at once, 1–2 h and 24 h**.",
+    "**Respiratory symptoms not due to allergy:** tests for **left atrial hypertension** such as **echocardiography and pre- and post-transfusion NT-proBNP**, to separate TACO from other pulmonary complications.",
+    "**Hypotension** (isolated **fall in systolic of ≥30 mmHg to ≤80 mmHg**): investigate as for fever, and tryptase if anaphylaxis is suspected.",
+    "In adults, **platelets and plasma rarely cause significant haemolysis**, so a haemolysis screen adds little after those components.",
+    "If febrile symptoms are sustained, **contact the blood service immediately** so associated components from the donation can be withdrawn.",
+    "**Allergic-only reactions do not need repeat compatibility testing.**",
+    "**HLA, HPA or HNA antibody testing** of the patient is **not indicated** unless there is **platelet refractoriness or acute post-transfusion thrombocytopenia or leucopenia**. These antibodies are usually incidental."
+   ],
+   "numbers": [
+    [
+     "immediate, 1–2 h, 24 h",
+     "timing of serial mast cell tryptase"
+    ],
+    [
+     "≥30 mmHg to ≤80 mmHg",
+     "isolated fall in systolic BP defining a hypotensive reaction"
+    ]
+   ],
+   "tables": [
+    {
+     "title": "Table 1: Investigation of moderate or severe ATRs",
+     "page": 9,
+     "columns": [
+      "Symptoms",
+      "Investigations"
+     ],
+     "rows": [
+      [
+       "Fever (≥2 °C rise or ≥39 °C), chills, rigors, myalgia, nausea, vomiting, loin pain",
+       "Standard tests. If sustained: return unit; repeat compatibility and DAT (pre and post); haptoglobin, LDH; coagulation screen; urine Hb; blood cultures"
+      ],
+      [
+       "Dyspnoea, wheeze or anaphylaxis",
+       "Standard tests; SpO2 or blood gas; chest X-ray (mandatory if severe); serial mast cell tryptase if anaphylaxis (immediate, 1–2 h, 24 h); echo and pre/post NT-proBNP if not allergic"
+      ],
+      [
+       "Hypotension (systolic fall ≥30 mmHg to ≤80 mmHg)",
+       "Investigate as for fever; tryptase if severe allergy or anaphylaxis"
+      ]
+     ]
+    }
+   ],
+   "recs": [
+    "inv-1",
+    "inv-2",
+    "inv-3",
+    "inv-4",
+    "inv-5"
+   ],
+   "pitfalls": [
+    "The summary table and the main text give different grades for two recommendations: standard investigations are 1C in the summary but 2C in the text, and 'no repeat compatibility testing for allergic-only reactions' is 1B in the summary but 1C in the text. The app shows the grades from the main text.",
+    "Do not send routine HLA, HPA or HNA antibody screens after a reaction unless there is refractoriness or acute cytopenia."
+   ],
+   "hook": "Fever: send the bag back and culture. Breathless: film and BNP. Allergic: no crossmatch.",
+   "selfTest": [
+    {
+     "q": "When should mast cell tryptase be measured after suspected anaphylaxis?",
+     "a": "Serially: immediately, at 1–2 h and at 24 h."
+    },
+    {
+     "q": "Which investigations help distinguish TACO from other pulmonary complications?",
+     "a": "Tests for left atrial hypertension: echocardiography and pre- and post-transfusion NT-proBNP (2B), plus chest X-ray."
+    },
+    {
+     "q": "When is testing for HLA, HPA or HNA antibodies indicated after an ATR?",
+     "a": "Only with platelet transfusion refractoriness or acute post-transfusion thrombocytopenia or leucopenia (1B)."
+    }
+   ]
+  },
+  {
+   "id": "atr-recurrent",
+   "domain": "Transfusion Medicine",
+   "name": "Preventing recurrent febrile, allergic and hypotensive reactions",
+   "sourceResourceId": "bsh_acute_transfusion_reactions_2023",
+   "order": 4,
+   "pages": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "why": "What to do for the patient who reacts every time is a common practical question, and the evidence for premedication is weak.",
+   "keyPoints": [
+    "Evidence for **premedication** is poor. Paracetamol trials are contradictory, and paracetamol **does not prevent chills or rigors**. Its peak effect is **30–60 min** after an oral dose.",
+    "**Recurrent febrile:** first try **oral paracetamol 1 h before** the reaction is expected (or **NSAIDs** if chills and rigors dominate, weighing the risks). If moderate or severe reactions continue, try **washed red cells and platelets**. **No antihistamine or steroid** without allergic symptoms.",
+    "**Antihistamine premedication** (diphenhydramine, common in the USA) was **not effective** in any study, including a large RCT. **No studies support corticosteroids.**",
+    "**Washed (plasma-reduced) components** reduced allergic reactions in two before-and-after cohorts and a post hoc RCT analysis.",
+    "**Recurrent mild allergic:** no routine prophylaxis. Exclude other causes such as **drug or latex glove allergy**. Further mild reactions are managed by slowing the transfusion and giving an antihistamine.",
+    "**Recurrent moderate or severe allergic**, options: **pooled platelets in platelet additive solution** instead of apheresis platelets (less plasma); consider **antihistamine** prophylaxis (low evidence, low risk); **no routine steroids**; **washed red cells or platelets**; **pooled SD-FFP** for recurrent reactions to FFP during **plasma exchange** (e.g. TTP); if urgent, **standard components under direct monitoring** with resuscitation available.",
+    "After **anaphylaxis**, discuss with an **allergist or immunologist** if the cause is uncertain (e.g. drugs given at the same time), and make a plan for future transfusions.",
+    "**HLA-, HNA- or HPA-matched components** do not reduce reactions and are only needed for **platelet refractoriness**.",
+    "**Unexplained hypotensive reactions:** try **washed red cells or platelets in additive solution**. Rarely due to **bradykinin**: **stop ACE inhibitors** before transfusion if safe.",
+    "**Children and neonates:** reactions are harder to recognise but may be more common. Write drug protocols with paediatricians and follow Resuscitation Council UK for anaphylaxis."
+   ],
+   "recs": [
+    "rep-1",
+    "rep-2",
+    "rep-3",
+    "rep-4",
+    "rep-5",
+    "rep-6",
+    "rep-7",
+    "rep-8",
+    "rep-9"
+   ],
+   "pitfalls": [
+    "Routine antihistamine and steroid premedication is not evidence-based. Steroids are never routine prophylaxis.",
+    "For recurrent febrile reactions the first step is paracetamol 1 h before, not washing. Washed components come next.",
+    "Pooled platelets (in additive solution) have less plasma than apheresis platelets, so fewer allergic reactions."
+   ],
+   "hook": "Febrile: paracetamol, then wash. Allergic: pool, wash, SD-plasma. Steroids: never routine.",
+   "selfTest": [
+    {
+     "q": "What is the first-line approach for a patient with recurrent febrile reactions?",
+     "a": "A trial of oral paracetamol 1 h before the reaction is expected (or NSAIDs for predominant chills or rigors). If moderate or severe reactions continue, washed red cells and platelets (2C)."
+    },
+    {
+     "q": "A patient having plasma exchange for TTP has repeated allergic reactions to FFP. What is recommended?",
+     "a": "Pooled solvent–detergent-treated plasma (2B)."
+    },
+    {
+     "q": "What should be done for unexplained hypotensive reactions?",
+     "a": "Try washed red cells or platelets in platelet additive solution, and stop ACE inhibitors before transfusion if safe (possible bradykinin mechanism)."
+    }
+   ]
+  },
+  {
+   "id": "atr-iga",
+   "domain": "Transfusion Medicine",
+   "name": "IgA deficiency",
+   "sourceResourceId": "bsh_acute_transfusion_reactions_2023",
+   "order": 5,
+   "pages": [
+    10
+   ],
+   "why": "IgA deficiency is the classic textbook cause of transfusion anaphylaxis, but the guideline says the link is unclear and urgent blood must never be withheld.",
+   "keyPoints": [
+    "Anaphylaxis in **severe congenital IgA deficiency**, sometimes with **anti-IgA antibodies**, has been described **rarely**, but a **causal role is unproven**.",
+    "Haemovigilance data do **not** show more IgA deficiency among patients with anaphylaxis. Reactions in IgA-deficient patients more often have **inflammatory features** (fever, rigors, myalgia) starting **within the first 15 min**.",
+    "Check **IgA levels** after **anaphylaxis** or **recurrent severe febrile or inflammatory reactions within the first 15 min**.",
+    "A low IgA on screening (without generalised hypogammaglobulinaemia) should be **confirmed by a more sensitive method**, and **IgA antibodies checked** (by the national blood services).",
+    "**Confirmed IgA deficiency (<0.07 g/L) with a history of reactions:** for elective transfusion give **washed red cells and washed platelets in additive solution**. If FFP is needed, UK blood services keep a small national stock of **IgA-deficient plasma**. If reactions persist, discuss with a blood service transfusion specialist.",
+    "**Never delay life-saving transfusion** waiting for washed components. Give standard components under **direct observation** where severe reactions can be managed.",
+    "**IgA deficiency with no prior reaction:** serious reactions are very rare, so give **standard components with more frequent monitoring**. Discuss if there is a history of allergy or anaphylaxis in other settings."
+   ],
+   "numbers": [
+    [
+     "<0.07 g/L",
+     "IgA level defining confirmed IgA deficiency"
+    ],
+    [
+     "15 min",
+     "typical onset of reactions in IgA-deficient patients"
+    ]
+   ],
+   "recs": [
+    "iga-1",
+    "iga-2",
+    "iga-3"
+   ],
+   "pitfalls": [
+    "IgA deficiency with no history of reactions does not require washed components: standard components with closer monitoring.",
+    "Washed components must not delay life-saving transfusion."
+   ],
+   "hook": "IgA under 0.07 and a past reaction: wash it. No past reaction: watch it.",
+   "selfTest": [
+    {
+     "q": "Which patients should have IgA levels measured after an ATR?",
+     "a": "Those with anaphylactic reactions, or recurrent severe febrile or inflammatory reactions within the first 15 minutes (2C)."
+    },
+    {
+     "q": "How should an elective transfusion be given to a patient with confirmed IgA deficiency and a previous reaction?",
+     "a": "Washed red cells and washed platelets in platelet additive solution (1C); IgA-deficient plasma if FFP is needed. Life-saving transfusion must not be delayed."
+    }
+   ]
+  },
+  {
+   "id": "atr-reporting",
+   "domain": "Transfusion Medicine",
+   "name": "Reporting: MHRA, SHOT, blood service and hospital review",
+   "sourceResourceId": "bsh_acute_transfusion_reactions_2023",
+   "order": 6,
+   "pages": [
+    11
+   ],
+   "why": "Reporting is a legal requirement for serious reactions, and the difference between the MHRA (legal) and SHOT (professional) is commonly asked.",
+   "keyPoints": [
+    "**Moderate and severe ATRs** are **serious adverse reactions**: reporting to the **MHRA** is a **legal requirement** under the **Blood Safety and Quality Regulations 2005** (MHRA is the UK Responsible Body).",
+    "Reporting to **SHOT** is **not a legal requirement** but is mandated by laboratory accreditation and hospital quality schemes, so it is a **professional requirement**. SHOT helps with classification.",
+    "**Only mild febrile and/or allergic reactions are exempt** from external reporting.",
+    "**Tell the blood service** when **bacterial contamination**, **TRALI**, or **severe neutropenia or thrombocytopenia** with an ATR is suspected, so associated components can be **withdrawn**. They also advise on future components and donor investigation.",
+    "**Hospital review** by the Hospital Transfusion Team of every moderate or severe ATR: was management and investigation appropriate; plan future transfusions; confirm reporting to the MHRA, SHOT and blood service; was the transfusion appropriate; identify practice concerns and training needs; monitor trends.",
+    "Suggested audit: documentation, management, internal and external reporting, and planning of subsequent transfusions."
+   ],
+   "recs": [
+    "report-1"
+   ],
+   "pitfalls": [
+    "MHRA (SABRE) reporting is the legal duty. SHOT reporting is professional, not statutory.",
+    "Mild febrile or allergic reactions need not be reported externally, but all others must."
+   ],
+   "hook": "MHRA by law, SHOT by profession, blood service if the bag may be bad.",
+   "selfTest": [
+    {
+     "q": "Which transfusion reactions must be reported externally, and to whom?",
+     "a": "All except mild febrile and/or allergic reactions, to the MHRA (legal requirement under BSQR 2005) and SHOT (professional requirement), and reviewed in hospital (1C)."
+    },
+    {
+     "q": "When must the blood service be contacted?",
+     "a": "Suspected bacterial contamination, suspected TRALI, or severe neutropenia or thrombocytopenia with an ATR, so associated components can be withdrawn."
+    }
+   ]
+  },
+  {
    "id": "eln-classification",
    "domain": "Haemato-Oncology",
    "name": "ICC classification: blast thresholds and the genetic hierarchy",
@@ -5546,6 +7754,795 @@ window.PREPARE_CONTENT = {
    ]
   },
   {
+   "id": "aph-pe-indications",
+   "domain": "Transfusion Medicine",
+   "name": "Plasma exchange: indications and regimens (Table 1)",
+   "sourceResourceId": "bsh_apheresis_2025",
+   "order": 0,
+   "pages": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "why": "TTP is the one plasma exchange indication that is an emergency (within 4 h), and the ASFA categories and Table 1 regimens are frequently examined.",
+   "keyPoints": [
+    "Plasma exchange removes **pathogenic antibodies or other macromolecules**, or rarely **albumin-bound small molecules** (drugs, toxins) that stay mainly intravascular.",
+    "**ASFA categories:** **I** = strong evidence for **first-line**; **II** = strong evidence for **second-line**; **III** = some evidence for second-line; **IV** = evidence of **no benefit or harm** (do not use).",
+    "Category III or **unlisted** conditions: may be used second- or third-line where removing an antibody **makes biological sense** and there is no evidence it is ineffective or harmful.",
+    "**TTP: start within 4 h of presentation.** Daily exchange until the platelet count is **normal for 3 consecutive days**; **150% plasma volume** until response, then **100%**. Very severe cases may need **twice daily** at first. **SD-FFP only.** New therapies may reduce or remove the need for plasma exchange, but **only a specialist TTP service** should decide this.",
+    "Modelling shows the optimal volume per procedure is **100–150% of plasma volume**. Most indications: an initial **five exchanges at 100% plasma volume, daily or alternate days**.",
+    "Exceptions needing more intensive regimens: **TTP, anti-GBM disease, ABO or HLA antibody-mediated transplant rejection, recurrent FSGS after renal transplant, autoimmune encephalitis, ANCA vasculitis**.",
+    "**Myasthenia gravis** (Cat I): crisis, five exchanges daily or alternate days. Before **thymectomy**, 3–5 alternate-day exchanges, and make sure **fibrinogen is normal** before surgery.",
+    "**Autoimmune encephalitis** (Cat I, now a top-10 indication): **5–10 exchanges over 1–3 weeks**.",
+    "**Anti-GBM disease** (Cat I): **no benefit if already dialysis-dependent without pulmonary haemorrhage**. Otherwise **10 exchanges over 14 days** (first three daily). **Avoid exchange for 24 h after renal biopsy.**",
+    "**ANCA vasculitis** is now **Category III**: **7–8 exchanges over 10–12 days**. Referrals fell after **PEXIVAS** cast doubt on survival or renal benefit, although a UK renal consensus still weakly supports it for a subset.",
+    "**Hyperviscosity (mainly Waldenström)** (Cat I): **1–3 exchanges at 100–150%**, weekly to twice weekly, as a **bridge to cytoreduction** or to lower **IgM before rituximab**.",
+    "**Cryoglobulinaemia** (Cat II): **five exchanges over about 2 weeks** for severe features (ulcers, glomerulonephritis, neuropathy, limb ischaemia); maintenance may be needed.",
+    "Other Table 1 indications: **recurrent FSGS after kidney transplant** (Cat I; proteinuria guides response), **NMO** (Cat II; steroid-refractory attacks, about 5 procedures), **CIDP** (Cat I; 5–6 exchanges over 2 weeks).",
+    "**Maintenance** plasma exchange is generally **not** recommended, except for hyperviscosity, cryoproteinaemias and refractory antibody-mediated disease (every **2 to 6 weeks**, guided by symptoms or levels).",
+    "**ABO- or HLA-incompatible transplantation:** transplant units need **detailed local written protocols** based on ASFA."
+   ],
+   "numbers": [
+    [
+     "4 h",
+     "time from presentation to start plasma exchange in TTP (1A)"
+    ],
+    [
+     "150% → 100%",
+     "plasma volume exchanged in TTP, before and after response"
+    ],
+    [
+     "5 × 100%",
+     "standard initial course for most indications (1C)"
+    ],
+    [
+     "24 h",
+     "avoid plasma exchange after renal biopsy"
+    ],
+    [
+     "2–6 weeks",
+     "interval for maintenance exchange when indicated"
+    ]
+   ],
+   "tables": [
+    {
+     "title": "Table 1 (condensed): common plasma exchange indications",
+     "page": 3,
+     "columns": [
+      "Indication (ASFA)",
+      "Regimen",
+      "Replacement fluid"
+     ],
+     "rows": [
+      [
+       "TTP or atypical HUS (I)",
+       "Within 4 h; daily until platelets normal for 3 days; 150% then 100% PV",
+       "SD-FFP only"
+      ],
+      [
+       "Myasthenia gravis (I)",
+       "Crisis: 5 × 100% PV daily or alternate days; pre-thymectomy 3–5",
+       "4.5–5% HAS"
+      ],
+      [
+       "Autoimmune encephalitis (I)",
+       "5–10 × 100% PV over 1–3 weeks",
+       "4.5–5% HAS"
+      ],
+      [
+       "Anti-GBM disease (I)",
+       "10 × 100% PV over 14 days; none if dialysis-dependent without lung haemorrhage",
+       "HAS; FFP for last litre if pulmonary haemorrhage or recent biopsy"
+      ],
+      [
+       "ANCA vasculitis (III)",
+       "7–8 × 100% PV over 10–12 days",
+       "HAS; FFP as for anti-GBM"
+      ],
+      [
+       "Hyperviscosity, Waldenström (I)",
+       "1–3 × 100–150% PV, weekly to twice weekly",
+       "4.5–5% HAS"
+      ],
+      [
+       "Cryoglobulinaemia (II)",
+       "5 × 100% PV over about 2 weeks; maintenance possible",
+       "4.5–5% HAS"
+      ],
+      [
+       "Recurrent FSGS post-transplant (I)",
+       "Daily or alternate days; then by proteinuria",
+       "4.5–5% HAS"
+      ],
+      [
+       "NMO (II)",
+       "About 5 (range 2–20) for steroid-refractory attacks",
+       "4.5–5% HAS"
+      ],
+      [
+       "CIDP (I)",
+       "5–6 × 100% PV over 2 weeks",
+       "4.5–5% HAS"
+      ]
+     ]
+    }
+   ],
+   "recs": [
+    "pe-1",
+    "pe-2",
+    "pe-3",
+    "pe-4",
+    "pe-5",
+    "pe-6",
+    "pe-7",
+    "pe-8"
+   ],
+   "pitfalls": [
+    "ANCA vasculitis is no longer a routine indication. It is ASFA Category III after PEXIVAS.",
+    "In anti-GBM disease, plasma exchange is not helpful if the patient is already dialysis-dependent and has no pulmonary haemorrhage.",
+    "TTP is daily exchange until the platelets are normal, not a fixed course of five."
+   ],
+   "hook": "TTP: four hours, one-fifty, FFP from SD. Everyone else: five at one hundred, with albumin.",
+   "selfTest": [
+    {
+     "q": "How quickly should plasma exchange start in TTP, and what volume is exchanged?",
+     "a": "As soon as possible, ideally within 4 h of presentation (1A). 150% plasma volume initially, reducing to 100% on response, daily until the platelet count is normal."
+    },
+    {
+     "q": "What is the standard initial plasma exchange course for most indications?",
+     "a": "Five exchanges of 100% plasma volume at daily or alternate-day intervals (1C)."
+    },
+    {
+     "q": "What does ASFA Category IV mean?",
+     "a": "Published evidence suggests lack of benefit or harm, so plasma exchange should not be used (1B)."
+    }
+   ]
+  },
+  {
+   "id": "aph-pe-fluids",
+   "domain": "Transfusion Medicine",
+   "name": "Plasma exchange: replacement fluid, fibrinogen and drugs",
+   "sourceResourceId": "bsh_apheresis_2025",
+   "order": 1,
+   "pages": [
+    5
+   ],
+   "why": "Choosing the replacement fluid (SD-FFP for TTP, albumin for everything else) and managing dilutional coagulopathy are practical everyday decisions.",
+   "keyPoints": [
+    "**TTP, complement-mediated HUS and related TMAs:** **SD-FFP is the sole replacement fluid** in the UK.",
+    "Everything else: **4.5–5% human albumin solution (HAS)** is the most widely used. Unlike crystalloid, it maintains **blood viscosity and physiological albumin**.",
+    "**Crystalloid as partial replacement** saves cost and exposure but **increases hypotensive reactions**. **5% HAS with Gelofusine** may be used with careful ongoing surveillance. Gelofusine alone can be used if allergic to HAS or blood products are refused.",
+    "Albumin replacement causes **dilutional coagulopathy**. **Hypofibrinogenaemia is commoner and lasts longer** than prolonged PT or APTT.",
+    "Monitor **coagulation including fibrinogen** throughout a course.",
+    "High bleeding risk (**recent kidney biopsy, pulmonary haemorrhage**, ABO-incompatible renal transplant shortly before surgery): keep **fibrinogen above 1.0 g/L** using **FFP as partial replacement** or **cryoprecipitate after** the exchange.",
+    "In anti-GBM or ANCA disease with pulmonary haemorrhage or recent biopsy, consider **FFP for the last litre**, or **FFP for the whole exchange** if haemorrhage is life-threatening.",
+    "Without bleeding risk, **lengthening the interval** between exchanges can prevent low fibrinogen if this does not harm the outcome.",
+    "**Drugs:** albumin-bound drugs and drugs given by **continuous IV infusion** may be substantially removed. Tell the referring clinician, and give IV drugs **after** the procedure where possible."
+   ],
+   "numbers": [
+    [
+     ">1.0 g/L",
+     "fibrinogen target in patients at high bleeding risk"
+    ],
+    [
+     "4.5–5%",
+     "human albumin solution concentration used as replacement"
+    ]
+   ],
+   "recs": [
+    "rf-1",
+    "rf-2",
+    "rf-3",
+    "rf-4",
+    "rf-5",
+    "rf-6"
+   ],
+   "pitfalls": [
+    "Albumin is the wrong fluid for TTP: SD-FFP replaces ADAMTS13.",
+    "Give IV drugs after the exchange, not before, or they will be removed."
+   ],
+   "hook": "TTP gets plasma, everyone else gets albumin, and watch the fibrinogen fall.",
+   "selfTest": [
+    {
+     "q": "What replacement fluid is used for plasma exchange in TTP?",
+     "a": "Solvent detergent-treated FFP (SD-FFP) as the sole replacement fluid (1A)."
+    },
+    {
+     "q": "A patient with recent kidney biopsy needs plasma exchange. How is fibrinogen managed?",
+     "a": "Keep fibrinogen above 1.0 g/L using FFP as partial replacement or cryoprecipitate after the exchange (2C)."
+    }
+   ]
+  },
+  {
+   "id": "aph-red-cell-exchange",
+   "domain": "Transfusion Medicine",
+   "name": "Red cell exchange (erythrocytapheresis)",
+   "sourceResourceId": "bsh_apheresis_2025",
+   "order": 2,
+   "pages": [
+    5,
+    6,
+    7
+   ],
+   "why": "Automated red cell exchange is central to sickle cell disease care, and the HbS targets and red cell matching rules are common exam material.",
+   "keyPoints": [
+    "Mainly used to **lower the HbS percentage in SCD**. It can also lower Hb, remove other abnormal Hb and, set correctly, **reduce iron loading**. Think of the indication for transfusion first, then choose the modality (top-up, manual exchange or automated exchange).",
+    "Nationally, **adults** on regular programmes mostly receive **automated exchange**, while **children** receive **top-up** transfusion. The commonest reason is **primary or secondary stroke prevention**.",
+    "UK data: automated exchange uses about **10 units every 6 weeks**, against **3 units every 4 weeks** for manual exchange or simple transfusion.",
+    "**Emergency** use is mostly for **acute chest syndrome** (best practice, especially in children). Also sepsis, acute hepatic sequestration, multi-organ failure, intrahepatic cholestasis, acute stroke (exchange lowers subsequent stroke risk more than top-up), **priapism** and before urgent surgery.",
+    "**Elective / chronic** use: stroke prevention, **fewer painful crises, avascular necrosis, priapism**, **less iron loading**, and **lower alloimmunisation** in children than simple transfusion. Also before elective surgery and in **pregnancy** (TAPS-2 trial).",
+    "**Red cells for SCD:** **Rh (C, c, D, E, e) and K compatible**, negative for clinically significant antibodies, and **sickle test negative**. Wider antigen matching may reduce alloimmunisation but is not fully researched.",
+    "**Target HbS:** in the acute setting often **below 30%**. In stroke prevention programmes the trials used a **peak HbS of 30%**. Lowering post-procedure HbS much below **12–15%** gives **diminishing returns**.",
+    "Optimise by changing the post-procedure HbS target or the **interval**. Failure to reach targets is usually due to individual **erythropoietic rate**.",
+    "**Venous access** is often difficult: **ultrasound-guided cannulation** reduces central line use. **Depletion mode** (saline first) reduces blood use and iron loading.",
+    "**Other indications:** malaria and babesiosis with high parasitaemia (>10%; rapid clearance but no proven survival benefit); **polycythaemia vera** (isovolaemic haemoreduction, e.g. unstable patients or before surgery); **haemochromatosis** (faster iron removal, but no outcome benefit shown)."
+   ],
+   "numbers": [
+    [
+     "<30%",
+     "usual HbS target (acute) and peak HbS in stroke prevention"
+    ],
+    [
+     "12–15%",
+     "post-procedure HbS below which returns diminish"
+    ],
+    [
+     "10 units / 6 weeks",
+     "average automated exchange use vs 3 units / 4 weeks for top-up or manual"
+    ]
+   ],
+   "recs": [
+    "rbc-1",
+    "rbc-2",
+    "rbc-3",
+    "rbc-4",
+    "rbc-5",
+    "rbc-6"
+   ],
+   "pitfalls": [
+    "Red cells for SCD must be Rh and K matched and HbS-negative (sickle test negative).",
+    "Exchange in malaria clears parasites quickly but has not been shown to improve survival."
+   ],
+   "hook": "Sickle exchange: Rh-K matched, sickle-negative, aim under 30, stop chasing below 15.",
+   "selfTest": [
+    {
+     "q": "What red cell specification is needed for erythrocytapheresis in SCD?",
+     "a": "Rh (C, c, D, E, e) and K compatible (1B), negative for clinically significant antibodies, and sickle test negative (1C)."
+    },
+    {
+     "q": "Why is automated red cell exchange often preferred for chronic transfusion programmes?",
+     "a": "It is less likely to cause iron loading than other modalities (1B), and is associated with lower alloimmunisation in children."
+    }
+   ]
+  },
+  {
+   "id": "aph-ecp",
+   "domain": "Transfusion Medicine",
+   "name": "Extracorporeal photopheresis (ECP)",
+   "sourceResourceId": "bsh_apheresis_2025",
+   "order": 3,
+   "pages": [
+    7,
+    8
+   ],
+   "why": "ECP is first-line for erythrodermic CTCL and second-line for GvHD, and the open versus closed systems and the treatment schedule are testable.",
+   "keyPoints": [
+    "ECP is **immunomodulatory, not immunosuppressive**: about **5% of mononuclear cells** are collected, exposed to **UV-A with psoralen (8-methoxypsoralen)** and re-infused. Good safety profile.",
+    "**Closed systems:** collection and UV-A irradiation inside one device. **Open systems:** buffy coat collected, irradiated in a separate device and returned, giving a higher cell dose but **higher risk of microbial contamination**.",
+    "**Erythrodermic CTCL** (mycosis fungoides, **Sézary syndrome**): **first-line** therapy (1A) in UK, European and US guidance.",
+    "**Chronic GvHD:** second-line for **steroid-intolerant, -refractory or -dependent** disease of skin, mouth, eye, liver and gut. **Best response is in the skin.** ASFA Category II.",
+    "**Acute GvHD:** one of several second-line agents for **steroid-refractory stage II–IV** disease (2C; **ASFA 1C**, Category II).",
+    "**Schedule:** **paired treatments every 2 weeks** for at least **3 months** before assessing response.",
+    "Some evidence for **heart and lung transplant rejection** (ASFA Category II). Crohn's disease and immune skin diseases only in **trials**."
+   ],
+   "numbers": [
+    [
+     "5%",
+     "proportion of mononuclear cells treated"
+    ],
+    [
+     "Fortnightly pairs",
+     "ECP schedule"
+    ],
+    [
+     "3 months",
+     "minimum assessment period"
+    ]
+   ],
+   "recs": [
+    "ecp-1",
+    "ecp-2",
+    "ecp-3",
+    "ecp-4",
+    "ecp-5",
+    "ecp-6"
+   ],
+   "pitfalls": [
+    "ECP is not immunosuppressive, which is why it suits patients at risk of infection.",
+    "Do not judge response to ECP before 3 months of fortnightly paired treatments."
+   ],
+   "hook": "Light and psoralen: first for Sézary, second for GvHD, judge at 3 months.",
+   "selfTest": [
+    {
+     "q": "For which condition is ECP recommended first-line?",
+     "a": "Erythrodermic cutaneous T-cell lymphoma, including Sézary syndrome (1A)."
+    },
+    {
+     "q": "What is the recommended ECP schedule?",
+     "a": "Fortnightly paired treatments for a minimum assessment period of 3 months (1C)."
+    }
+   ]
+  },
+  {
+   "id": "aph-cytoreduction",
+   "domain": "Transfusion Medicine",
+   "name": "Leukocytapheresis and thrombocytapheresis",
+   "sourceResourceId": "bsh_apheresis_2025",
+   "order": 4,
+   "pages": [
+    8,
+    9
+   ],
+   "why": "Leukapheresis for hyperleukocytosis is often requested but has no proven survival benefit, and it is contraindicated in APL.",
+   "keyPoints": [
+    "**Hyperleukocytosis:** WBC usually **>100 × 10⁹/L** in leukaemia or MPN.",
+    "**Do not leukapherese in acute promyelocytic leukaemia**: it may worsen the coagulopathy.",
+    "There are **no RCTs**. A meta-analysis of **21 studies** found **no effect on early mortality**. A propensity-matched study found no difference in early death, TLS or DIC. A large international study (**n=113**) found no improvement in **30-day mortality or overall survival** on multivariate analysis. **No study shows better overall survival.**",
+    "**Priority is early chemotherapy and supportive care** (1A). Leukapheresis **cannot be generally recommended** but may help in **clinical leukostasis** (pulmonary, cerebral, renal, priapism) or when chemotherapy is a problem, e.g. **pregnancy** (CML in pregnancy has been managed this way).",
+    "Response: clinical improvement and/or a **≥20% fall in count**. Most need **one** procedure, some two or three.",
+    "**Adsorptive granulocyte and monocyte apheresis** (GMA) for ulcerative colitis has mixed RCT results. **Not routinely recommended** in non-haematological disease.",
+    "**Thrombocytapheresis:** primary thrombocytosis in **MPN** raises thrombosis risk and can cause bleeding from **acquired von Willebrand disease**, especially with platelets **>1000–1500 × 10⁹/L**. Secondary (reactive) thrombocytosis does not, so thrombocytapheresis is **not recommended** for it.",
+    "Each procedure lowers platelets by only **30–60%** and they **reaccumulate quickly**, so use it as an **adjunct to cytoreductive drugs**, e.g. before emergency surgery, during acute events, in **pregnancy with high risk of fetal loss**, or after splenectomy rebound.",
+    "Aim for **<450 × 10⁹/L** with resolution of symptoms in acute events. Use **citrate** (anticoagulant to whole blood **1:6 to 1:12**), **avoid heparin** (circuit clotting). Replacement fluid is not usually needed; in **children**, 5% HAS if **>15% of TBV** is removed. It can be done **daily**."
+   ],
+   "numbers": [
+    [
+     ">100 × 10⁹/L",
+     "WBC defining hyperleukocytosis"
+    ],
+    [
+     "≥20%",
+     "fall in count indicating response to leukocytapheresis"
+    ],
+    [
+     ">1000–1500 × 10⁹/L",
+     "platelet count with sharply higher thrombosis and bleeding risk in MPN"
+    ],
+    [
+     "30–60%",
+     "platelet fall per thrombocytapheresis procedure"
+    ],
+    [
+     "<450 × 10⁹/L",
+     "platelet target in acute thrombotic or haemorrhagic events"
+    ]
+   ],
+   "recs": [
+    "leuk-1",
+    "leuk-2",
+    "gma-1",
+    "plt-1",
+    "plt-2",
+    "plt-3"
+   ],
+   "pitfalls": [
+    "Leukapheresis is contraindicated in APL because it can worsen the coagulopathy.",
+    "Leukapheresis must never delay chemotherapy (1A).",
+    "Use citrate, not heparin, for thrombocytapheresis."
+   ],
+   "hook": "White cells: chemo first, apheresis only for stasis, never for APL.",
+   "selfTest": [
+    {
+     "q": "In which leukaemia is leukocytapheresis not recommended, and why?",
+     "a": "Acute promyelocytic leukaemia, because it may worsen the associated coagulopathy."
+    },
+    {
+     "q": "When might leukapheresis be appropriate in hyperleukocytosis?",
+     "a": "In selected patients with clinical leukostasis (pulmonary, cerebral, renal, priapism) or when chemotherapy is problematic, e.g. pregnancy (2C)."
+    },
+    {
+     "q": "How much does one thrombocytapheresis procedure lower the platelet count?",
+     "a": "By about 30–60%, temporarily, so it is used alongside cytoreductive drugs."
+    }
+   ]
+  },
+  {
+   "id": "aph-hpc-collection",
+   "domain": "Transfusion Medicine",
+   "name": "Stem cell (HPC-A), lymphocyte and ATMP collection",
+   "sourceResourceId": "bsh_apheresis_2025",
+   "order": 5,
+   "pages": [
+    9,
+    10
+   ],
+   "why": "The CD34+ thresholds (5, 10, 15, 20 per µL) and collection targets (2 and 5 × 10⁶/kg) are favourite numbers for questions.",
+   "keyPoints": [
+    "**Allogeneic donors:** **G-CSF alone, 10 µg/kg/day for 4 days**, apheresis from **day 5**. **Biosimilar G-CSF** may now be used (originator-only advice has been withdrawn).",
+    "**Autologous patients:** G-CSF alone or **chemo-mobilisation** (chemotherapy plus G-CSF; rebound after marrow suppression).",
+    "**Plerixafor** (CXCR4 antagonist): **rescue** after one failed standard mobilisation, or **pre-emptively** if peripheral **CD34+ <15/µL** on the expected harvest day.",
+    "Measure **peripheral CD34+ by flow cytometry** before starting (after 4 days of G-CSF, or at white count recovery after chemo-mobilisation).",
+    "**Do not apherese if CD34+ <5/µL.** Most UK centres start at **10/µL**.",
+    "Machines default to **two blood volumes**. Consider **large-volume leukapheresis (≥3 blood volumes)** if CD34+ **<20/µL**.",
+    "**Targets:** minimum **2 × 10⁶ CD34+/kg** (autologous) for stable engraftment. **3–5 × 10⁶/kg** gives faster neutrophil and platelet recovery. **Myeloma** targets are higher, to store cells for further transplants. **Allogeneic:** set by the transplant centre; **5 × 10⁶/kg of recipient weight** is not unusual.",
+    "**Donor lymphocytes (DLI)** for mixed chimerism or MRD: standard mononuclear cell collection of 2–3 blood volumes, **no G-CSF and no CD34+ count**.",
+    "**ATMPs (e.g. CAR-T):** **unstimulated** mononuclear cell collections (no G-CSF or plerixafor), mostly lymphocytes and monocytes. Respect **wash-out periods** after chemotherapy or steroids. Follow the **manufacturer or trial protocol** (1A).",
+    "**SCD gene therapy** may increase collections. **G-CSF is risky in SCD**, so **single-agent plerixafor** may be used."
+   ],
+   "numbers": [
+    [
+     "10 µg/kg/day × 4 days",
+     "G-CSF for allogeneic donors; apheresis from day 5"
+    ],
+    [
+     "<5/µL",
+     "peripheral CD34+ below which apheresis should not be done"
+    ],
+    [
+     "10/µL",
+     "usual CD34+ trigger to start apheresis (2C)"
+    ],
+    [
+     "<15/µL",
+     "CD34+ on harvest day supporting pre-emptive plerixafor"
+    ],
+    [
+     "<20/µL",
+     "CD34+ at which large-volume leukapheresis is considered"
+    ],
+    [
+     "2 × 10⁶/kg",
+     "minimum autologous CD34+ target (3–5 desirable)"
+    ]
+   ],
+   "recs": [
+    "hpc-1",
+    "hpc-2",
+    "hpc-3",
+    "hpc-4",
+    "hpc-5",
+    "hpc-6",
+    "hpc-7",
+    "atmp-1"
+   ],
+   "pitfalls": [
+    "G-CSF is dangerous in sickle cell disease, so plerixafor alone may be used for mobilisation.",
+    "CAR-T starting material is collected unstimulated: no G-CSF or plerixafor."
+   ],
+   "hook": "CD34: under 5 don't bother, 10 start, under 15 add plerixafor, under 20 go large. Collect at least 2.",
+   "selfTest": [
+    {
+     "q": "How are allogeneic peripheral blood stem cell donors mobilised?",
+     "a": "G-CSF alone, 10 µg/kg/day for 4 days, with apheresis from day 5 onwards (1A), unless in an approved research study."
+    },
+    {
+     "q": "When is plerixafor indicated for autologous mobilisation?",
+     "a": "After one failed standard mobilisation (rescue), or pre-emptively when the peripheral CD34+ is below 15/µL on the expected harvest day (1B)."
+    },
+    {
+     "q": "What is the minimum CD34+ dose for autologous transplant?",
+     "a": "2 × 10⁶ CD34+ cells/kg, with 3–5 × 10⁶/kg associated with faster engraftment."
+    }
+   ]
+  },
+  {
+   "id": "aph-lipoprotein",
+   "domain": "Transfusion Medicine",
+   "name": "Lipoprotein apheresis",
+   "sourceResourceId": "bsh_apheresis_2025",
+   "order": 6,
+   "pages": [
+    10,
+    11,
+    12
+   ],
+   "why": "The cholesterol thresholds for starting lipoprotein apheresis in familial hypercholesterolaemia are specific numbers that are easy to examine.",
+   "keyPoints": [
+    "Removes **LDL and Lp(a)** from whole blood or plasma by **adsorption, precipitation or filtration** (several UK platforms; Table 2). Efficacy and safety are **broadly equivalent**. Removal depends on the volume treated and column size.",
+    "**Familial hypercholesterolaemia (FH):** untreated heterozygotes usually develop cardiovascular disease **before 55**; homozygotes earlier, with death in childhood.",
+    "**Homozygous FH or compound heterozygotes:** LA is **required** if cholesterol stays **>9 mmol/L** or falls by **<50%** despite high-dose statin plus ezetimibe and/or other agents (1A).",
+    "**Heterozygous FH or severe hypercholesterolaemia with progressive CHD:** consider LA if LDL stays **>5 mmol/L** or falls by **<40%** on maximal combined drugs (1B).",
+    "**Raised Lp(a) with progressive CHD** despite maximal drugs: consider LA (1B). UK registry: **LDL −43%, Lp(a) −38%, major cardiovascular events −62.5%**.",
+    "Systematic review: LDL lowered by **57–75%** (homozygous) and **58–63%** (heterozygous). New drugs (**evolocumab, alirocumab**) may mean fewer heterozygotes need LA.",
+    "**Treatment:** **weekly or every 2 weeks** in **specialised regional or supra-regional units**. Targets: interval mean **LDL <2.6 mmol/L** or a **60–75% reduction**; **Lp(a) <500 mg/L**. **Quarterly** safety review.",
+    "**Pregnancy:** LA can **safely continue**.",
+    "**Children** with homozygous FH not controlled by drugs should start LA **before 7 years or 50 kg**.",
+    "Hypertriglyceridaemia-induced pancreatitis and renal conditions: evidence is too weak to recommend."
+   ],
+   "numbers": [
+    [
+     ">9 mmol/L or <50% fall",
+     "cholesterol threshold making LA required in homozygous FH"
+    ],
+    [
+     ">5 mmol/L or <40% fall",
+     "LDL threshold for considering LA in heterozygous FH with progressive CHD"
+    ],
+    [
+     "<2.6 mmol/L",
+     "interval mean LDL target (or 60–75% reduction)"
+    ],
+    [
+     "<500 mg/L",
+     "interval mean Lp(a) target"
+    ],
+    [
+     "7 years or 50 kg",
+     "start LA before this in children with homozygous FH"
+    ]
+   ],
+   "recs": [
+    "la-1",
+    "la-2",
+    "la-3",
+    "la-4",
+    "la-5",
+    "la-6",
+    "la-7",
+    "paed-5"
+   ],
+   "pitfalls": [
+    "Homozygous FH thresholds (>9 mmol/L, <50% fall) differ from heterozygous FH thresholds (>5 mmol/L LDL, <40% fall, and only with progressive CHD).",
+    "Stop ACE inhibitors 24–72 h before LDL apheresis with dextran sulphate systems because of bradykinin reactions."
+   ],
+   "hook": "Homozygous 9 and 50, heterozygous 5 and 40, aim for 2.6.",
+   "selfTest": [
+    {
+     "q": "When is lipoprotein apheresis required in homozygous FH?",
+     "a": "When serum cholesterol remains above 9 mmol/L or falls by less than 50% despite high-dose statin plus ezetimibe and/or other agents (1A)."
+    },
+    {
+     "q": "What are the LA treatment targets?",
+     "a": "Interval mean LDL below 2.6 mmol/L or a 60–75% reduction, and Lp(a) below 500 mg/L (1B)."
+    }
+   ]
+  },
+  {
+   "id": "aph-patient-care",
+   "domain": "Transfusion Medicine",
+   "name": "Caring for the patient: consent, plan, adverse events",
+   "sourceResourceId": "bsh_apheresis_2025",
+   "order": 7,
+   "pages": [
+    12,
+    13,
+    14,
+    15
+   ],
+   "why": "Citrate toxicity is the commonest apheresis adverse event, and the ACE inhibitor interaction is a classic question.",
+   "keyPoints": [
+    "The decision to offer apheresis is made by a **physician with expertise** (usually a haematologist or nephrologist), weighing alternatives, benefits and risks.",
+    "**Consent** by trained staff, documented, following HTA codes for HPC collection. **Allogeneic donors must be free to decline**, and their counselling must be done by someone **not involved in the recipient's care**.",
+    "**Assessment:** capacity, haemodynamic stability and **autonomic dysfunction**, **venous access**, effects of G-CSF, anticoagulant and replacement fluid, and for allogeneic donors **travel, lifestyle and vaccination** (WMDA standards). Baseline **FBC, biochemistry, coagulation with fibrinogen**; **mandatory microbiology** for HPC donors.",
+    "**Treatment plan:** reason and expected benefit, procedure and frequency, access, monitoring, **medication management** (e.g. anticoagulants if heparin is used), technical details and **end point**.",
+    "During the procedure a trained professional is **present throughout and afterwards** with resuscitation available. Monitor vital signs (**NEWS2**). **Drugs must not be added to replacement fluids.** A **light meal** before and good fluid intake the day before.",
+    "After: assess, check results, document completion and the **clinical outcome** of the course. Give written information on discharge, including **care after CVC removal**.",
+    "**Adverse events** occur in **4.3–12.9%**, mostly moderate. Severe AEs **0.025–0.2%**; overall death rate **0.05%**, mostly in very sick patients; the WAA registry recorded **no deaths in over 50 000 procedures**.",
+    "**Citrate toxicity (hypocalcaemia)** is commonest, highest with **FFP (about 15% citrate by volume)**: perioral or peripheral tingling, then nausea and hypotension, then tetany, **prolonged QT**, arrhythmia. Treat by slowing citrate; **oral calcium for grade I or early grade II**, **IV calcium for persistent grade II or grade III**.",
+    "**Prophylactic calcium** for renal or hepatic impairment, uncorrectable low calcium or magnesium, **long procedures such as large-volume leukapheresis**, or previous citrate toxicity.",
+    "**Vasovagal:** Trendelenburg position and a **250 mL saline** bolus. **ACE inhibitors** raise the risk of vasovagal problems and cause **bradykinin reactions** (flushing, hypotension), especially with **FFP exchange and dextran sulphate LDL apheresis**: stop them **24–72 h before**.",
+    "**Allergic reactions** are mostly to replacement fluid and are **much commoner with FFP than HAS**. Consider **antihistamine or hydrocortisone premedication** after a previous reaction.",
+    "Other risks: **dilutional coagulopathy** (fibrinogen, antithrombin, protein C), heparin-related bleeding and **HIT**, **iron deficiency** with long-term treatment, and removal of albumin-bound drugs. **Central access causes more severe AEs**; peripheral access causes more interrupted procedures."
+   ],
+   "numbers": [
+    [
+     "4.3–12.9%",
+     "adverse event rate in apheresis"
+    ],
+    [
+     "0.025–0.2%",
+     "severe adverse event rate"
+    ],
+    [
+     "15%",
+     "citrate content of FFP by volume"
+    ],
+    [
+     "24–72 h",
+     "stop ACE inhibitors before FFP exchange or dextran sulphate LA"
+    ],
+    [
+     "250 mL",
+     "saline bolus for a vasovagal episode"
+    ]
+   ],
+   "tables": [
+    {
+     "title": "Table 3 (condensed): adverse events of apheresis",
+     "page": 14,
+     "columns": [
+      "Event",
+      "Features",
+      "Management"
+     ],
+     "rows": [
+      [
+       "Citrate toxicity",
+       "Tingling → nausea, hypotension → tetany, long QT, arrhythmia",
+       "Slow citrate; oral or IV calcium; correct alkalosis"
+      ],
+      [
+       "Vasovagal",
+       "Hypotension, bradycardia, pallor, sweating, syncope",
+       "Trendelenburg; 250 mL saline; reassure"
+      ],
+      [
+       "Hypovolaemia",
+       "Hypotension",
+       "Adjust fluid balance and type; stop ACE inhibitors 24–72 h before"
+      ],
+      [
+       "Bradykinin (lipid apheresis, ACE inhibitors)",
+       "Flushing, headache, dyspnoea, hypotension",
+       "Lower flow; stop ACE inhibitors 24–72 h before"
+      ],
+      [
+       "Allergic",
+       "Urticaria, wheeze, angioedema, stridor",
+       "Stop component; antihistamine, hydrocortisone, adrenaline; change fluid"
+      ]
+     ]
+    }
+   ],
+   "recs": [
+    "consent-1",
+    "plan-1",
+    "care-1",
+    "care-2",
+    "care-3",
+    "post-1",
+    "ae-1",
+    "ae-2",
+    "ae-3",
+    "ae-4",
+    "ae-5"
+   ],
+   "pitfalls": [
+    "Children show citrate toxicity differently: abdominal pain, vomiting and pallor rather than tingling.",
+    "Counselling of an allogeneic donor must not be done by the recipient's clinical team."
+   ],
+   "hook": "Tingling lips: slow the citrate, give calcium. ACE inhibitor on board: stop 1–3 days before.",
+   "selfTest": [
+    {
+     "q": "What is the commonest adverse event in apheresis and how is it treated?",
+     "a": "Citrate toxicity (hypocalcaemia). Slow the citrate rate; oral calcium for grade I or early grade II; IV calcium for persistent grade II or grade III."
+    },
+    {
+     "q": "Why are ACE inhibitors stopped before some apheresis procedures, and when?",
+     "a": "They increase vasovagal and bradykinin-mediated reactions, particularly with FFP exchange and dextran sulphate LDL apheresis. Stop them 24–72 h before (1B)."
+    }
+   ]
+  },
+  {
+   "id": "aph-paeds-access",
+   "domain": "Transfusion Medicine",
+   "name": "Children and vascular access",
+   "sourceResourceId": "bsh_apheresis_2025",
+   "order": 8,
+   "pages": [
+    15,
+    16,
+    17
+   ],
+   "why": "The 15% extracorporeal volume rule for red cell priming and the hierarchy of venous access are practical rules often asked about.",
+   "keyPoints": [
+    "In children the **extracorporeal volume (ECV)** is proportionately larger. Most machines **cannot calculate total blood volume (TBV) below 30 kg**, so calculate it manually.",
+    "**Red cell prime** when ECV is **>15% of TBV**: in practice **always under 20 kg** and often up to 30 kg. Consider a **5% albumin prime** if ECV is **10–15%** of TBV. Consider red cell prime in significantly **anaemic** children even if ECV ≤15%.",
+    "**Continuous-flow** machines (lower ECV) suit children. **Omit rinse-back after a blood prime**, because it causes circulatory overload and polycythaemia.",
+    "Citrate toxicity in children presents as **abdominal pain, vomiting and pallor**. Procedures should be in a **children's hospital** under a named paediatrician experienced in apheresis.",
+    "**Peripheral veins are safest** and should always be tried first (16–17G dialysis-type needle for draw). **Ultrasound-guided** deep arm vein cannulation reduces central line need.",
+    "**CVCs** should be **dual-lumen, short, rigid-bodied** and wide enough for the flow. With **non-staggered** lumens, use a **peripheral cannula for return** to avoid recirculation.",
+    "**Femoral lines:** higher risk of **thrombosis, infection and kinking**, but quick to place, so suitable for **urgent or short** courses. **Internal jugular** has fewer mechanical problems; **subclavian** fewer infections; both need expert placement and imaging.",
+    "**Ports:** only apheresis-suitable ones (one has **FDA approval**), more complications and longer procedures, specialist settings only. **AV fistulae** are used in lipid apheresis and increasingly red cell exchange, but have **high complication rates** (stenosis, thrombosis, steal). Gore-Tex grafts if fistulae fail.",
+    "Narrow, soft infusion lines (e.g. Hickman) seldom give adequate flow for access."
+   ],
+   "numbers": [
+    [
+     ">15% of TBV",
+     "ECV requiring red cell prime"
+    ],
+    [
+     "10–15% of TBV",
+     "ECV where a 5% albumin prime may be considered"
+    ],
+    [
+     "<20 kg",
+     "red cell prime always needed"
+    ],
+    [
+     "30 kg",
+     "weight below which machines cannot calculate TBV"
+    ]
+   ],
+   "recs": [
+    "paed-1",
+    "paed-2",
+    "paed-3",
+    "paed-4",
+    "paed-6",
+    "vasc-1",
+    "vasc-2",
+    "vasc-3",
+    "vasc-4",
+    "vasc-5",
+    "vasc-6",
+    "vasc-7"
+   ],
+   "pitfalls": [
+    "Do not rinse back the circuit after a red cell prime in a child (1A).",
+    "A dual-lumen line with non-staggered tips recirculates blood: return through a separate peripheral cannula."
+   ],
+   "hook": "Over 15% out of the body, prime with red cells and skip the rinse.",
+   "selfTest": [
+    {
+     "q": "When should an apheresis circuit be primed with red cells in a child?",
+     "a": "When the extracorporeal volume is more than 15% of total blood volume (1A), and considered in significantly anaemic children even below this."
+    },
+    {
+     "q": "What CVC is recommended for apheresis?",
+     "a": "Dual-lumen, short and rigid-bodied, with a gauge large enough for the required flow (1A)."
+    }
+   ]
+  },
+  {
+   "id": "aph-service",
+   "domain": "Transfusion Medicine",
+   "name": "Service design, staffing and quality management",
+   "sourceResourceId": "bsh_apheresis_2025",
+   "order": 9,
+   "pages": [
+    17,
+    18,
+    19,
+    20
+   ],
+   "why": "Governance questions focus on HTA licensing for stem cell collection, the apheresis lead and the elements of a quality management programme.",
+   "keyPoints": [
+    "Every Trust should name a single **Apheresis Lead**, whether or not it provides apheresis itself. Trusts without a service need a **policy for access, including emergencies and out of hours**.",
+    "If another organisation provides the service, a **written agreement** must define responsibilities. This is **mandatory for CTP collection**.",
+    "Facilities must be licensed and accredited as required; **CTP collection requires an HTA licence**.",
+    "Enough trained staff for the workload. The lead clinician is responsible for procedures, complications, staff, administration and the **quality management programme**, with time in the job plan, and joins regular education.",
+    "All staff need documented competency, **CPR and anaphylaxis training** (Resuscitation Council UK) and periodic reassessment. Paediatric work needs specific training.",
+    "**Facilities:** suitable areas (ICU or HDU for the critically ill), private examination, resuscitation, couches or beds suitable for hypotension, and **rapid laboratory support** for SD-FFP, FFP, red cells, cryoprecipitate and platelets. CTP collection needs designated storage areas.",
+    "**Quality management programme (Table 5):** quality manager, **SOPs**, **disaster plan**, staff training records, **incident reporting (including near misses)** with corrective and preventive action, **validation**, **change control**, audit, and third-party and service level agreements. **JACIE accreditation** has been linked to better transplant outcomes.",
+    "**Machines:** continuous or intermittent flow. Choose by procedures done, efficiency and the manufacturer's **maintenance and training support**. **Validate all equipment and critical procedures** (1A)."
+   ],
+   "numbers": [
+    [
+     "1",
+     "named Apheresis Lead per Trust"
+    ]
+   ],
+   "recs": [
+    "svc-1",
+    "svc-2",
+    "svc-3",
+    "staff-1",
+    "staff-2",
+    "fac-1",
+    "fac-2",
+    "qmp-1",
+    "mach-1",
+    "mach-2"
+   ],
+   "pitfalls": [
+    "Even Trusts that send patients elsewhere for apheresis need an Apheresis Lead and an access policy.",
+    "Stem cell or CAR-T starting material collection requires an HTA licence."
+   ],
+   "hook": "One Lead, one licence (HTA), one written agreement, everything validated.",
+   "selfTest": [
+    {
+     "q": "Which body must license facilities collecting cellular therapy products?",
+     "a": "The Human Tissue Authority (HTA) (1A)."
+    },
+    {
+     "q": "Name four elements of an apheresis quality management programme.",
+     "a": "Any four of: quality manager, SOPs, disaster plan, training records, incident reporting, validation, change control, audit, third-party and service level agreements."
+    }
+   ]
+  },
+  {
    "id": "amllab-context",
    "domain": "Haemato-Oncology",
    "name": "Why lab work-up changed: classification, new drugs and sampling",
@@ -6113,6 +9110,386 @@ window.PREPARE_CONTENT = {
     {
      "q": "Which NPM1 MRD sample is treated as urgent?",
      "a": "The peripheral blood sample after course 2, which is essential for risk stratification (3–7 day turnaround)."
+    }
+   ]
+  },
+  {
+   "id": "lims-scope",
+   "domain": "Transfusion Medicine",
+   "name": "Scope, what changed in 2024, and recording sex",
+   "sourceResourceId": "bsh_transfusion_it_systems_2024",
+   "order": 0,
+   "pages": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "why": "This is the newest transfusion IT guideline, and its definition of 'gender' and the new regulatory status of software are likely exam points.",
+   "keyPoints": [
+    "Updates the **2014** guideline (Jones et al.). Search **January 2010 to May 2023**. Formulated mainly from **expert opinion** and **SHOT** recommendations.",
+    "**LIMS is the hub** of laboratory IT. The guideline covers applications that **interface directly with the LIMS**. Blood tracking systems are covered only for interoperability. Cells and tissues are not specifically covered.",
+    "Five sections: **I operational use; II electronic blood management (tracking); III final fate; IV information management; V system management**. **Appendix I**: planning and implementing system change.",
+    "Audit IT systems against the guideline **regularly**, in line with **MHRA** guidance, with an action plan for gaps. A **gap analysis tool** is on the BSH website.",
+    "**New since 2014:** IT systems can be **in vitro diagnostic (IVD) medical devices** (software as a medical device, **SaMD**); infrastructure and **environments**; **data integrity** and data protection law; **clinical decision support** (regulated as SaMD); **red cell genotyping** data; **business continuity**; data for **audit and benchmarking**.",
+    "**'Gender' means genetic sex at birth.** Component selection depends on **childbearing potential**, to prevent **HDFN** (e.g. D-negative and K-negative red cells, anti-D prophylaxis).",
+    "Recording that a patient is **transgender** without **explicit permission** is **not legally permissible** (a protected characteristic under the **Equality Act 2010**). Suppliers can provide rules for case-by-case component selection and anti-D.",
+    "Four high-level recommendations (all **2B**): **formal change control** with risk assessment and validation; **adequate control and resources** for any IT project; **electronic, coded data transfer** reduces risk; **patient identification** is critical and merging must keep traceability."
+   ],
+   "numbers": [
+    [
+     "2014",
+     "previous version of the guideline"
+    ],
+    [
+     "5",
+     "sections of the guideline, plus Appendix I"
+    ]
+   ],
+   "recs": [
+    "sum-1",
+    "sum-2",
+    "sum-3",
+    "sum-4"
+   ],
+   "pitfalls": [
+    "'Gender' in transfusion IT means sex at birth, because selection rules protect future pregnancies from HDFN.",
+    "A LIMS that interprets results can be regulated as an IVD medical device."
+   ],
+   "hook": "Change control, coded data, correct ID: the three Cs of transfusion IT.",
+   "selfTest": [
+    {
+     "q": "What does 'gender' mean when used in this guideline, and why?",
+     "a": "The patient's sex at birth, because component selection (e.g. avoiding D-positive red cells) depends on childbearing potential to prevent HDFN."
+    },
+    {
+     "q": "Can a transfusion LIMS record that a patient is transgender?",
+     "a": "Not without the patient's explicit permission: it is a protected characteristic under the Equality Act 2010."
+    }
+   ]
+  },
+  {
+   "id": "lims-stock-patient",
+   "domain": "Transfusion Medicine",
+   "name": "Stock, patient records and merging duplicates",
+   "sourceResourceId": "bsh_transfusion_it_systems_2024",
+   "order": 1,
+   "pages": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "why": "Duplicate and merged records cause wrong blood and missed antibodies, so the merging controls are a key safety topic.",
+   "keyPoints": [
+    "**Traceability** from source to recipient or final fate is required by the **BSQR** and EU Directive 2001/83/EC.",
+    "Minimum data for each unit: **donation number, ABO and D group, component code (with division numbers), expiry date (and time), date and time received, source**. Also antigen typing, **CMV-negative, irradiation, HbS status, high-titre anti-A/B**, volume, comments.",
+    "Must support **ISBT 128 and Codabar**, and future **2D Data Matrix** codes.",
+    "**Electronic delivery notes (EDN)**: reconcile each unit by scanning. They can carry phenotype or genotype, stored so it is **searchable** for antigen-negative selection. **HL7 FHIR** messaging is being developed.",
+    "Without EDN, **scan every barcode**. **Pre-filled fields must not be used**. **Manual keyboard entry** only as backup, and it **must prevent electronic issue** of those red cells.",
+    "**PDMPs** (plasma-derived products) are traced at batch level by the manufacturer. The LIMS should trace **each item**, e.g. with local serial numbers.",
+    "Stock functions: location tracking, transfers, **electronic de-reservation** with lists of overdue reserved units, **recall and quarantine**, and blocking unsuitable units (expired, out of temperature).",
+    "**Patient record:** demographics must be **consistent across PAS, EPR, LIMS, tracking and Order Comms**. **External systems must not be able to update LIMS demographics**. When details change, the **previous details stay linked** to old samples.",
+    "Use the **NHS number** (CHI in Scotland, H&C in Northern Ireland). Support temporary numbers for **unknown patients** (NHS Patient Safety Alert 2018).",
+    "Store full history: groups, **special requirements**, antibodies and antigens (**ISBT coded**), previous names, diagnosis, and links such as **mother–infant and partner**.",
+    "**Merging** (into one record) vs **linking** (records kept but connected; easier to undo). Only **nominated staff with passwords**, a written policy and SOPs, training, and an audit trail of both original records, time and person.",
+    "The system **must alert** if records to be merged differ in **ABO/D group, antibody or antigen profiles, or special requirements**, and the difference must be resolved by a qualified person.",
+    "**External merges** (e.g. on PAS) must not automatically merge LIMS records. The LIMS should **alert** transfusion staff. **Undoing a merge is high risk** and needs a full audit trail.",
+    "Looking up an old or non-interfaced system is a **manual look-up** that **cannot support electronic issue**. Record that it was done."
+   ],
+   "numbers": [
+    [
+     "30 years",
+     "retention of traceability records (BSQR)"
+    ]
+   ],
+   "recs": [
+    "ops-4",
+    "ops-5"
+   ],
+   "pitfalls": [
+    "Units entered by keyboard (not scanned) must be excluded from electronic issue.",
+    "A PAS merge must never silently merge transfusion records. The laboratory verifies it."
+   ],
+   "hook": "Scan, don't type. Link before you merge. Never let PAS write to the LIMS.",
+   "selfTest": [
+    {
+     "q": "What must the LIMS do before two patient records are merged?",
+     "a": "Alert if the records differ in ABO/D group, antibody or antigen profile, or special requirements. Differences must be resolved or accepted by a qualified person, with password control and a full audit trail."
+    },
+    {
+     "q": "What is the difference between merging and linking records?",
+     "a": "Merging converts records into one; linking keeps separate records but gives access to all of them. Linking is generally easier to undo."
+    }
+   ]
+  },
+  {
+   "id": "lims-requests-testing",
+   "domain": "Transfusion Medicine",
+   "name": "Electronic requests, samples and laboratory testing",
+   "sourceResourceId": "bsh_transfusion_it_systems_2024",
+   "order": 2,
+   "pages": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "why": "Order Comms, bedside labelling and the rules for storing and editing results feed directly into whether electronic issue is safe.",
+   "keyPoints": [
+    "Order Comms must **not compromise positive patient ID at the bedside**. The **Transfusion Laboratory Manager** must be told about all changes to interfacing systems.",
+    "**Clinical decision support (CDS)** compares Hb with guidelines and flags special requirements such as irradiation. Improvements in appropriate ordering continued for up to **4 years**.",
+    "Good Order Comms practice: **bidirectional** with the LIMS, access only for transfusion-trained staff, special requirements captured, rules for when a sample is needed, **interface failure alerts**, demographic discrepancy alerts, rejection reasons, turnaround monitoring.",
+    "**Sample labels printed by Order Comms must be printed at the bedside** at the time of phlebotomy, with time limits and locks. Printing labels away from the bedside **must be suppressed**. Electronic ID wristbands reduce errors but **do not replace positive ID**.",
+    "Prefer a unique barcoded sample number used throughout the laboratory (**'run-through labelling'**) to avoid relabelling. Record the **date and time of collection**.",
+    "Link analysers to the LIMS electronically. Manual result entry needs **double-blind entry** or a second check, **without showing historic results** on screen.",
+    "Record whether each result was **automatic or manual**, **whether edited**, date, time and audit trail. **Edited analyser results must be flagged**, because this matters for electronic issue.",
+    "**ABO/D:** derive the group from individual results. Flag any discrepancy with history (wrong sample, or a genuine change after **ABO/D-incompatible stem cell transplant**) and **investigate before issue**.",
+    "**Antibody screen:** store results per cell per technique. A positive screen should **alert** and **automatically request identification**. Classify antibodies by **clinical significance**.",
+    "**Genotype and phenotype** stored separately; cross-check for discrepancies. Suppliers should consider **extended matching algorithms** (Rh, K and beyond), but matching is guided by diagnosis, alloantibodies and transfusion dependency, **not applied to all**.",
+    "**Pregnancy:** gestation (calculated from EDD), partner phenotype, **titres or quantitation**, **anti-D dates and doses**, **cffDNA** fetal genotype; recall testing and **RAADP** prompts.",
+    "**IQC** must be linked to every test. **EQA** samples processed like patient samples but flagged.",
+    "**Auto-validation** only when results come from a **fully automated analyser**, are **unedited**, and **agree with previous results**. Otherwise a manual review."
+   ],
+   "numbers": [
+    [
+     "4 years",
+     "duration of continued ordering improvement after CDS"
+    ]
+   ],
+   "recs": [
+    "ops-1",
+    "ops-6"
+   ],
+   "pitfalls": [
+    "Order Comms labels printed away from the bedside are a wrong-blood-in-tube risk and must be suppressed.",
+    "An edited analyser result must be flagged: an edited group or screen excludes electronic issue."
+   ],
+   "hook": "Print at the bed, run one number through, flag every edit.",
+   "selfTest": [
+    {
+     "q": "When can a LIMS auto-validate transfusion results?",
+     "a": "When results come from a fully automated analyser, have not been edited, and show no discrepancy with previous results."
+    },
+    {
+     "q": "What must happen when a patient's ABO/D group differs from their historical group?",
+     "a": "The LIMS must flag it, and it must be investigated before components are issued (it may be misidentification or a genuine change after ABO/D-incompatible HSCT)."
+    }
+   ]
+  },
+  {
+   "id": "lims-issue",
+   "domain": "Transfusion Medicine",
+   "name": "Component selection, electronic issue and remote issue",
+   "sourceResourceId": "bsh_transfusion_it_systems_2024",
+   "order": 3,
+   "pages": [
+    12,
+    13,
+    14,
+    15
+   ],
+   "why": "The criteria that exclude electronic issue (EI) and the controls on remote issue fridges are high-yield transfusion laboratory facts.",
+   "keyPoints": [
+    "The LIMS must ensure selected components meet **all special requirements**. Overrides in emergencies need a **pre-agreed protocol and full audit trail**. **Incorrect component selection** is a common SHOT event.",
+    "Requirements come from history, the request, current testing or **demographic and clinical rules** (e.g. **haemoglobinopathy, ABO/D-incompatible HSCT**).",
+    "Red cells go by **serological crossmatch, electronic issue (EI) or emergency issue**. The LIMS **must not allow ABO-incompatible selection** or use of an **invalid sample**.",
+    "Without an authorised override the LIMS must prevent: **D-positive red cells to a D-negative female of childbearing potential**; incompatible or previously incompatible units for a patient with antibodies; **antigen-positive units** for clinically significant antibodies.",
+    "**EI must not be used:** during **LIMS downtime**; if the group or screen was **not transferred electronically** from the analyser; with units **not entered into stock electronically**; or if automated results were **manually edited**.",
+    "Validate EI **extensively** before use and after maintenance or upgrades. Ideally the LIMS tells the user **why EI is excluded**. MHRA guidance on EI applies.",
+    "**Emergency issue** must be possible: **group O D-positive red cells** and **group A high-titre-negative FFP and platelets** where appropriate, with **retrospective entry and reconciliation** and full audit trail.",
+    "**Labelling:** authorise and label **one patient at a time at one workstation**. Labels must not cover donation information. **Verify electronically** that the donation number on the compatibility tag matches the pack (scanning the same barcode twice must be detected).",
+    "**Remote electronic issue** (fridges away from the laboratory, under LIMS control): only for **EI-eligible patients**; user **positively identified**; LIMS verifies the request and **special requirements**; units scanned and labelled; **alarms** if the wrong unit is taken; an **alarmed emergency override** for group O. **Not to be used if the interface fails.**",
+    "**Reports:** state the **date of final authorisation** (EI eligibility may lapse). Issued-component reports must be **dynamic** (transfused, returned). **Correcting a report is a quality incident**: withdraw copies, inform users, follow through downstream actions, track trends."
+   ],
+   "recs": [
+    "ops-2",
+    "ops-3"
+   ],
+   "pitfalls": [
+    "Any manual step (keyboard stock entry, manually entered or edited group or screen, downtime) excludes electronic issue.",
+    "Emergency plasma and platelets are group A high-titre negative, not group O."
+   ],
+   "hook": "EI needs everything Electronic: results, stock, system up, nothing edited.",
+   "selfTest": [
+    {
+     "q": "List the situations in which electronic issue must not be used.",
+     "a": "LIMS downtime; group or screen results not transferred electronically from the analyser; units not entered into stock electronically; automated results that have been manually edited."
+    },
+    {
+     "q": "What components does the LIMS need to allow for emergency issue?",
+     "a": "Group O D-positive red cells, and group A high-titre-negative FFP and platelets where appropriate, with later reconciliation."
+    }
+   ]
+  },
+  {
+   "id": "lims-ebms",
+   "domain": "Transfusion Medicine",
+   "name": "Electronic blood tracking, bedside checks and final fate",
+   "sourceResourceId": "bsh_transfusion_it_systems_2024",
+   "order": 4,
+   "pages": [
+    15,
+    16,
+    17
+   ],
+   "why": "Electronic bedside checking has proven safety benefits (the only grade 1 recommendation in this guideline), and final fate traceability is a legal requirement.",
+   "keyPoints": [
+    "**Electronic blood management systems (EBMS)** extend control from the laboratory to **collection, remote issue, administration, prescription and decision support**.",
+    "General rules: **unique user ID**, training before access, **machine-readable data**, alerts where action is needed **and in the laboratory**, every transaction logged, **defined boundaries** between LIMS and EBMS, documented downtime procedures, robust back-up.",
+    "All traceability information should end up in **one system**, ideally the **LIMS**, for the legal **30 years**.",
+    "**Fridge tracking:** real-time link with the LIMS; access to **group O emergency units**; unique location codes; patient ID read electronically (ideally from the **wristband**); **electronic locks** that open only if units are available for that patient; alerts for unsuitable units; full transaction history; contingency for failure.",
+    "**Bedside tracking:** electronically captures the **wristband ID** and the unit's **donation number, component code, group and expiry**, verifies them against LIMS data, and **alerts in real time**. It **does not replace trained, competent staff**. SHOT shows it reduces transcription errors, so it **should be considered for all transfusions**.",
+    "**Electronic prescribing** ('authorisation'): minimum identifiers, component, **volume and rate**; consider indication, **consent**, prompts for **single-unit transfusion** and a **TACO assessment**. Keep it workable in ED and theatres. **CDS** should accompany it where possible.",
+    "**Final fate** must be captured for every unit: transfused, discarded, transferred or recalled. Manual entry soon after transfusion, ideally by **barcode**; otherwise **double-blind entry with check characters**.",
+    "Unused units return to the laboratory. The tracking system should **warn of cold chain breaches**, with auditable overrides."
+   ],
+   "numbers": [
+    [
+     "30 years",
+     "traceability retention, ideally held in the LIMS"
+    ]
+   ],
+   "recs": [
+    "ebms-1"
+   ],
+   "pitfalls": [
+    "Bedside electronic checking supports but does not replace the trained person doing the check.",
+    "The tracking system's alerts must also reach the transfusion laboratory, not only the ward."
+   ],
+   "hook": "Scan the band, scan the bag, unlock only for the right patient.",
+   "selfTest": [
+    {
+     "q": "What must a bedside tracking system capture during pre-transfusion checks?",
+     "a": "The patient ID from the wristband, and the unit's donation number, component code, blood group and expiry, verified against LIMS data with real-time error alerts."
+    },
+    {
+     "q": "What is the grade of the recommendation on electronic blood management systems?",
+     "a": "1D: they have proven patient safety benefits, and ongoing user support and equipment maintenance must be considered at procurement."
+    }
+   ]
+  },
+  {
+   "id": "lims-information-system",
+   "domain": "Transfusion Medicine",
+   "name": "Information management, security, continuity and change control",
+   "sourceResourceId": "bsh_transfusion_it_systems_2024",
+   "order": 5,
+   "pages": [
+    17,
+    18,
+    19,
+    20
+   ],
+   "why": "Business continuity and back-up are the only 2A recommendations, and data integrity and audit trails come up in MHRA inspection questions.",
+   "keyPoints": [
+    "**Traceability data** kept for **30 years**: donation number, component type, supplier, date and time received, **recipient or final fate**, and its date and time. Document where it is held, how systems link, and the **audit** schedule. Update the strategy with any system change.",
+    "The LIMS must support reporting: **KPIs** (turnaround times), data for **MHRA SABRE** reports and **blood bank compliance reports**, billing, and data for **Blood Stocks Management Scheme** (England, Wales, NI), **Account for Blood** (Scotland), registries and benchmarking. Use **standard codes (e.g. SNOMED CT)**.",
+    "**Clinical data:** code the **indication and reason for transfusion**, link Hb or platelet counts to orders for audit against triggers, record **consent**, and send transfusion details to the EPR and **discharge summary**.",
+    "**Security:** **UK GDPR** and Data Protection Act 2018. A request to delete data may have to wait until the **30-year traceability period** has passed. Access by role and training; remove access promptly; **no shared or generic logins** for GxP data. Follow NHS Digital and National Cyber Security Centre guidance.",
+    "**Business continuity:** systems usually need **24/7** availability. **No single point of failure**. Plans compliant with **ISO 22301**, **tested** including the recovery phase.",
+    "**Data integrity** (MHRA GxP definition): data **complete, consistent, accurate, trustworthy and reliable** throughout its life. For example, a unit cannot be 'in stock' in the LIMS but 'issued' in the tracking system. Run integrity reviews.",
+    "**Duplicate searches** should run **automatically**, with user-defined criteria, allowance for misspellings, and **Soundex-type** matching.",
+    "**Back-up:** regular copies stored **separately**, plus a **journal** to recover data since the last back-up. Validate and test recovery: data fully retrieved, system restored to the point of failure, operations resumed.",
+    "**Change control** applies to every change, however minor, and to everyone (including hospital IT). **Vendor access must be controlled**. Keep software within the vendor support strategy.",
+    "**Audit trails:** record create, amend and delete actions with **date, time and user**, keeping the original data.",
+    "**Risk:** no IT system without a documented **risk assessment**. IT brings different risks from manual systems, not none."
+   ],
+   "numbers": [
+    [
+     "30 years",
+     "traceability retention, which can override a GDPR deletion request"
+    ],
+    [
+     "ISO 22301",
+     "business continuity management standard"
+    ],
+    [
+     "24/7",
+     "usual availability requirement"
+    ]
+   ],
+   "recs": [
+    "sys-1",
+    "sys-2",
+    "sys-3",
+    "sys-4"
+   ],
+   "pitfalls": [
+    "Shared or generic logins are not acceptable for systems generating or storing GxP data.",
+    "Even a 'minor' configuration change needs change control, risk assessment and the right level of validation."
+   ],
+   "hook": "Plan for failure (continuity), copy everything (back-up), change nothing without control.",
+   "selfTest": [
+    {
+     "q": "Which two recommendations in this guideline are graded 2A?",
+     "a": "Every transfusion laboratory must have an effective business continuity plan for IT failure, and all IT systems including EBMS must have an appropriate back-up strategy."
+    },
+    {
+     "q": "How does the MHRA define data integrity?",
+     "a": "The degree to which data are complete, consistent, accurate, trustworthy and reliable, maintained throughout the data lifecycle."
+    }
+   ]
+  },
+  {
+   "id": "lims-procurement",
+   "domain": "Transfusion Medicine",
+   "name": "Buying and implementing a new system (Appendix A)",
+   "sourceResourceId": "bsh_transfusion_it_systems_2024",
+   "order": 6,
+   "pages": [
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29
+   ],
+   "why": "Procurement steps, operational environments and implementation strategies (parallel, phased, big bang) are the kind of management detail asked in transfusion laboratory questions.",
+   "keyPoints": [
+    "**Business case:** background, benefits, options, costs, risks, **scope**, project owner and team, resources, and impact on links to other systems. IT that interprets results may be an **IVD device (Directive 98/79/EC)**.",
+    "**Project planning:** a multidisciplinary team with a project manager; **change management, risk or impact assessment** throughout (to focus validation on higher-risk areas) and defined responsibilities. Transfusion needs may differ from wider pathology.",
+    "**Process maps** of current and future processes inform the requirements.",
+    "**Operational Requirement Document (ORD)** goes to suppliers with the tender: each requirement marked **essential or desirable** (failing an essential one eliminates a bid). The **User Requirement Specification (URS)** gives detail: one numbered, testable requirement per paragraph, saying **what, not how**.",
+    "Specify interfaces and **middleware**. Decide and record whether the LIMS or the middleware interprets results (whichever does is an **IVD device**). **PAS links must never alter existing LIMS data automatically.**",
+    "**Environments:** at least **two** (live separated from validation or training). Ideal: **test, validation, live, training and disaster recovery**, each independent and version-controlled.",
+    "**Legacy data:** migrate or archive after a risk assessment. Archives must be searchable by patient, donation number and batch, with the same security, for **30 years**. Keeping operational data on an **unlinked legacy system is not acceptable**.",
+    "Before go-live: **data cleansing** (especially antibodies and special requirements) and resolving **duplicates**.",
+    "**Implementation strategies:** **parallel running** (both systems; high assurance but resource-hungry), **phased** (by function or site; each phase risk-assessed), or **big bang** (one date; needs a **fallback plan** and a defined **point of no return**).",
+    "**Validation** follows **GAMP 5**, the BSH validation guideline and ISBT guidance. **Configuration logic rules** are set by a **transfusion expert** with trained super-users. Overrides only at defined security levels, with a reason recorded.",
+    "Training: a **critical mass** trained before go-live; SOPs at least in draft first; competency signed off before live access.",
+    "**Service level agreements** with any IT provider (internal or external) whose work could affect the LIMS. **Informal user testing** before formal validation, then the system goes under change control."
+   ],
+   "numbers": [
+    [
+     "2",
+     "minimum number of operational environments"
+    ],
+    [
+     "3",
+     "implementation strategies: parallel, phased, big bang"
+    ]
+   ],
+   "recs": [
+    "app-1"
+   ],
+   "pitfalls": [
+    "The URS says what is needed, not how to achieve it, unless the how is operationally essential.",
+    "A big bang implementation needs a fallback plan and a defined point of no return."
+   ],
+   "hook": "Case, Plan, Map, Specify, Buy, Contract, Cleanse, Go live, Validate.",
+   "selfTest": [
+    {
+     "q": "What is the minimum number of operational environments a LIMS should support, and what is ideal?",
+     "a": "At least two (live separate from validation or training). Ideally test, validation, live, training and disaster recovery."
+    },
+    {
+     "q": "Compare parallel running with big bang implementation.",
+     "a": "Parallel running puts work through both systems, giving high assurance but needing many staff. Big bang switches on a set date and needs thorough preparation, a fallback plan and a point of no return."
     }
    ]
   },
@@ -7343,6 +10720,258 @@ window.PREPARE_CONTENT = {
    "sourceResourceId": "bsh_pv_2018",
    "topicId": "pv-risk-stratification",
    "recId": null
+  },
+  {
+   "id": "q_admin_01",
+   "domain": "Transfusion Medicine",
+   "questionType": "MCQ",
+   "title": "Robinson 2017: Observations During Transfusion",
+   "stem": "A 74-year-old man with heart failure is having a unit of red cells on a medical ward. According to the 2017 BSH guideline on the administration of blood components, which is the minimum observation schedule for this unit?",
+   "options": [
+    "Pulse, BP, temperature and respiratory rate within 60 min before starting, 15 min after the start, and within 60 min after the end, with visual monitoring throughout",
+    "Pulse and temperature at the start and end of the transfusion only",
+    "Observations every 15 minutes throughout the whole unit",
+    "Pulse, BP and temperature at 15 minutes for the first unit only",
+    "Oxygen saturation and respiratory rate hourly; other observations are optional"
+   ],
+   "correct": 0,
+   "explanation": "The guideline (Grade 2B) requires pulse, blood pressure, temperature and respiratory rate for every unit: before (no more than 60 min before the start), 15 min after the start, and after (no more than 60 min after the end), plus regular visual monitoring. Respiratory rate is included because dyspnoea and tachypnoea are early features of serious reactions. This patient is at TACO risk, so fluid balance and SpO2 should also be recorded.",
+   "ref": "Monitoring the patient",
+   "evidenceGrade": "Grade 2B",
+   "sourceResourceId": "bsh_administration_blood_components_2017",
+   "topicId": "admin-monitoring",
+   "recId": "mon-1"
+  },
+  {
+   "id": "q_admin_02",
+   "domain": "Transfusion Medicine",
+   "questionType": "MCQ",
+   "title": "Robinson 2017: Thawed Plasma Components",
+   "stem": "A unit of standard FFP was thawed for a patient whose procedure has been delayed. It has been kept at 2–6 °C. The patient does not have major bleeding. According to the guidance cited in the 2017 BSH administration guideline, what is the maximum storage time after thawing?",
+   "options": [
+    "4 hours",
+    "24 hours",
+    "120 hours",
+    "8 hours",
+    "7 days"
+   ],
+   "correct": 1,
+   "explanation": "Thawed standard FFP may be kept 4 h at 20–24 °C or 24 h at 2–6 °C. Storage for up to 120 h at 2–6 °C is allowed only for patients with unexpected major bleeding (e.g. trauma) where delay would be harmful, accepting a fall in labile factors. Thawed SD-FFP keeps 24 h at 2–8 °C or 8 h at room temperature; thawed cryoprecipitate must be used within 4 h.",
+   "ref": "Return of blood components: frozen plasma components",
+   "evidenceGrade": "JPAC/BSH guidance",
+   "sourceResourceId": "bsh_administration_blood_components_2017",
+   "topicId": "admin-collection-storage",
+   "recId": null
+  },
+  {
+   "id": "q_admin_03",
+   "domain": "Transfusion Medicine",
+   "questionType": "MCQ",
+   "title": "Robinson 2017: Pre-Transfusion Sample Labelling",
+   "stem": "A phlebotomist on a busy ward takes a group and screen sample. Which labelling practice is acceptable under the 2017 BSH guideline?",
+   "options": [
+    "A label printed on demand next to the patient and attached immediately by the person who took the sample",
+    "An addressograph label from the patient's notes attached at the bedside",
+    "A tube pre-labelled at the nurses' station before phlebotomy to save time",
+    "A tube labelled later by the ward clerk from the request form",
+    "Any label, provided a second person countersigns the request form"
+   ],
+   "correct": 0,
+   "explanation": "Sampling and labelling must be one continuous, uninterrupted event at the bedside involving one patient and one member of staff (1C). Tubes are hand-labelled at the bedside by the person who took the sample; the only exception is a label printed on demand next to the patient and attached immediately (1C). Pre-labelled tubes and addressograph labels must never be used.",
+   "ref": "Pre-transfusion blood sampling",
+   "evidenceGrade": "Grade 1C",
+   "sourceResourceId": "bsh_administration_blood_components_2017",
+   "topicId": "admin-request-sampling",
+   "recId": "samp-3"
+  },
+  {
+   "id": "q_atr_01",
+   "domain": "Transfusion Medicine",
+   "questionType": "MCQ",
+   "title": "Soutar 2023: Anaphylaxis in a Thrombocytopenic Patient",
+   "stem": "Ten minutes into a platelet transfusion, a 55-year-old woman with AML (platelets 8 × 10⁹/L) develops stridor, facial swelling, widespread urticaria and a BP of 70/40 mmHg. The transfusion is stopped. What is the most appropriate next step according to the 2023 BSH guideline?",
+   "options": [
+    "Intramuscular adrenaline 500 µg (0.5 mL of 1:1000) into the anterolateral thigh",
+    "IV hydrocortisone 200 mg alone, as IM injection is contraindicated by thrombocytopenia",
+    "Restart the transfusion more slowly with chlorphenamine cover",
+    "Wait for mast cell tryptase and IgA levels before giving adrenaline",
+    "IV adrenaline 1 mg bolus given by the ward nurse"
+   ],
+   "correct": 0,
+   "explanation": "This is anaphylaxis with airway involvement. Anaphylaxis should be treated with IM adrenaline, and patients who are thrombocytopenic or have deranged coagulation should also receive IM adrenaline (1A). The adult dose is 0.5 mL of 1:1000 (500 µg), repeated every 5 min if needed. IV adrenaline should only be given by expert practitioners. Steroids have no role in acute symptoms. Treatment should never wait for investigations (1C).",
+   "ref": "Shock/severe hypotension associated with wheeze or stridor",
+   "evidenceGrade": "Grade 1A",
+   "sourceResourceId": "bsh_acute_transfusion_reactions_2023",
+   "topicId": "atr-severe",
+   "recId": "mgmt-2"
+  },
+  {
+   "id": "q_atr_02",
+   "domain": "Transfusion Medicine",
+   "questionType": "MCQ",
+   "title": "Soutar 2023: Recurrent Febrile Reactions",
+   "stem": "A man with myelodysplasia on regular red cell transfusions has had three febrile non-haemolytic reactions (fever 38.6 °C with mild rigors), each fully investigated. What does the 2023 BSH guideline recommend first?",
+   "options": [
+    "A trial of oral paracetamol given 1 h before the reaction is expected",
+    "Routine hydrocortisone and chlorphenamine before every transfusion",
+    "HLA-matched red cells",
+    "Irradiated components",
+    "Stop transfusing and rely on erythropoietin alone"
+   ],
+   "correct": 0,
+   "explanation": "For recurrent febrile reactions the guideline recommends a trial of oral paracetamol 1 h before the reaction is anticipated (or NSAIDs if chills or rigors predominate, weighing risks). If moderate or severe reactions continue despite premedication, try washed red cells and platelets. There is no role for prophylactic antihistamine or corticosteroids without allergic symptoms (2C). HLA-matched components are only needed for platelet refractoriness.",
+   "ref": "Management of patients with repeated reactions",
+   "evidenceGrade": "Grade 2C",
+   "sourceResourceId": "bsh_acute_transfusion_reactions_2023",
+   "topicId": "atr-recurrent",
+   "recId": "rep-1"
+  },
+  {
+   "id": "q_atr_03",
+   "domain": "Transfusion Medicine",
+   "questionType": "MCQ",
+   "title": "Soutar 2023: Investigating Post-Transfusion Dyspnoea",
+   "stem": "Two hours after two units of red cells, an 82-year-old woman becomes breathless with SpO2 88% on air, raised BP and bilateral crackles. There is no rash or wheeze. Which investigation does the guideline specifically recommend to help classify this pulmonary complication?",
+   "options": [
+    "Echocardiography and pre- and post-transfusion NT-proBNP",
+    "Testing the patient for HLA and HNA antibodies",
+    "Serum IgA level",
+    "Repeat crossmatch with direct antiglobulin test only",
+    "Serial mast cell tryptase at 0, 1–2 and 24 h"
+   ],
+   "correct": 0,
+   "explanation": "Patients with respiratory symptoms not caused by anaphylaxis or allergy should have investigations for left atrial hypertension, such as echocardiography and pre- and post-transfusion NT-proBNP, to help distinguish the type of pulmonary complication (e.g. TACO vs TRALI) (2B), plus a chest X-ray. HLA, HPA or HNA antibody testing of the patient is not indicated without refractoriness or acute cytopenia (1B). Tryptase is for suspected anaphylaxis.",
+   "ref": "Table 1: Investigation of moderate or severe ATRs",
+   "evidenceGrade": "Grade 2B",
+   "sourceResourceId": "bsh_acute_transfusion_reactions_2023",
+   "topicId": "atr-investigation",
+   "recId": "inv-5"
+  },
+  {
+   "id": "q_aph_01",
+   "domain": "Transfusion Medicine",
+   "questionType": "MCQ",
+   "title": "Howell 2025: Replacement Fluid in Plasma Exchange",
+   "stem": "A patient with anti-GBM disease is starting plasma exchange. A renal biopsy was done 12 hours ago. According to the 2025 BSH apheresis guideline, which approach is most appropriate?",
+   "options": [
+    "Avoid exchange for 24 h after the biopsy; then use albumin with FFP for the last litre, keeping fibrinogen above 1.0 g/L",
+    "Use SD-FFP as the sole replacement fluid, as for TTP",
+    "Use 0.9% saline as the sole replacement fluid to avoid blood products",
+    "Exchange immediately with albumin only; fibrinogen does not need monitoring",
+    "Plasma exchange is not indicated in anti-GBM disease"
+   ],
+   "correct": 0,
+   "explanation": "Table 1 advises avoiding plasma exchange for 24 h after renal biopsy, then using 4.5–5% albumin with FFP considered for the last litre if there is pulmonary haemorrhage or recent biopsy. Patients at significant bleeding risk should have fibrinogen kept above 1.0 g/L, using FFP as partial replacement or cryoprecipitate after exchange (2C), and coagulation including fibrinogen should be monitored (1B). SD-FFP as sole fluid is for TTP and related TMAs. Anti-GBM disease is ASFA Category I (unless already dialysis-dependent without pulmonary haemorrhage).",
+   "ref": "Replacement fluid; Table 1",
+   "evidenceGrade": "Grade 2C",
+   "sourceResourceId": "bsh_apheresis_2025",
+   "topicId": "aph-pe-fluids",
+   "recId": "rf-5"
+  },
+  {
+   "id": "q_aph_02",
+   "domain": "Transfusion Medicine",
+   "questionType": "MCQ",
+   "title": "Howell 2025: Mobilising an Allogeneic Donor",
+   "stem": "A healthy sibling donor is to give peripheral blood stem cells for allogeneic transplant. Outside a research study, how should the donor be mobilised?",
+   "options": [
+    "G-CSF alone, 10 µg/kg/day for 4 days, with apheresis from day 5",
+    "Cyclophosphamide plus G-CSF, with apheresis at white cell recovery",
+    "Plerixafor alone on the day before collection",
+    "G-CSF 5 µg/kg/day until the peripheral CD34+ count exceeds 50/µL",
+    "No mobilisation: an unstimulated mononuclear cell collection"
+   ],
+   "correct": 0,
+   "explanation": "Allogeneic HPC-A donors should be mobilised with G-CSF alone at 10 µg/kg/day for 4 days, with apheresis from day 5 onwards, unless in an ethics-approved study (1A). Biosimilar G-CSF may now be used. Chemo-mobilisation is only for autologous patients. Unstimulated collections are used for donor lymphocytes and ATMP (e.g. CAR-T) starting material.",
+   "ref": "CTP collection by apheresis",
+   "evidenceGrade": "Grade 1A",
+   "sourceResourceId": "bsh_apheresis_2025",
+   "topicId": "aph-hpc-collection",
+   "recId": "hpc-1"
+  },
+  {
+   "id": "q_aph_03",
+   "domain": "Transfusion Medicine",
+   "questionType": "MCQ",
+   "title": "Howell 2025: Red Cell Exchange in Sickle Cell Disease",
+   "stem": "An adult with HbSS is starting a regular automated red cell exchange programme for secondary stroke prevention. Which red cell specification does the 2025 BSH apheresis guideline recommend?",
+   "options": [
+    "Rh (C, c, D, E, e) and K compatible, negative for clinically significant antibodies, and sickle test negative",
+    "ABO-compatible only; extended matching is unnecessary",
+    "Fully genotype-matched across all blood group systems for every patient",
+    "Irradiated and CMV-negative red cells are the key requirement",
+    "Washed red cells to reduce iron loading"
+   ],
+   "correct": 0,
+   "explanation": "For erythrocytapheresis in SCD, red cells should be Rh c, C, D, e, E and K compatible (1B) and negative for clinically significant antibodies, and sickle test (HbS) negative (1C). Wider antigen matching may reduce alloimmunisation but the evidence on who benefits is incomplete. Automated exchange is preferred for chronic programmes partly because it causes less iron loading (1B).",
+   "ref": "Technical aspects of erythrocytapheresis",
+   "evidenceGrade": "Grades 1B/1C",
+   "sourceResourceId": "bsh_apheresis_2025",
+   "topicId": "aph-red-cell-exchange",
+   "recId": "rbc-4"
+  },
+  {
+   "id": "q_lims_01",
+   "domain": "Transfusion Medicine",
+   "questionType": "MCQ",
+   "title": "Staves 2024: Electronic Issue Eligibility",
+   "stem": "Overnight, the transfusion analyser fails and a BMS performs a manual tube group and antibody screen on a patient with no antibody history, entering the results into the LIMS by keyboard. The patient needs 2 units of red cells. According to the 2024 BSH IT guideline, which statement is correct?",
+   "options": [
+    "Electronic issue must not be used, because the group and screen were not transferred electronically from automation",
+    "Electronic issue is acceptable if a second BMS checks the keyboard entry",
+    "Electronic issue is acceptable because the patient has no antibody history",
+    "Remote electronic issue may be used instead of electronic issue",
+    "Electronic issue is acceptable if the patient has a historical group on record"
+   ],
+   "correct": 0,
+   "explanation": "EI must not be used during LIMS downtime, when group or screen results have not been transferred electronically from automation to the LIMS, with units not entered into stock electronically, or when automated results have been manually edited. EI and remote EI should only be used if all criteria are met (2B). A serological crossmatch is needed here.",
+   "ref": "Electronic issue without serological crossmatch",
+   "evidenceGrade": "Grade 2B",
+   "sourceResourceId": "bsh_transfusion_it_systems_2024",
+   "topicId": "lims-issue",
+   "recId": "ops-2"
+  },
+  {
+   "id": "q_lims_02",
+   "domain": "Transfusion Medicine",
+   "questionType": "MCQ",
+   "title": "Staves 2024: External Record Merges",
+   "stem": "The hospital's PAS team merges two records for the same patient. One record holds an anti-K and a requirement for irradiated components. What does the 2024 BSH guideline require?",
+   "options": [
+    "External merges must not automatically update the LIMS; the laboratory should be alerted and verify the merge so traceability and special requirements are kept",
+    "The LIMS should accept the PAS merge automatically to avoid duplicate records",
+    "The older LIMS record should be deleted to prevent confusion",
+    "Merging is never permitted once a patient has transfusion history",
+    "The merge can be undone at any time without risk, so no checks are needed"
+   ],
+   "correct": 0,
+   "explanation": "External systems must not be able to update LIMS demographics or merge LIMS records directly (2B). The LIMS should recognise an external merge and alert transfusion staff, who verify it. Before any merge the LIMS must alert to differences in group, antibodies or special requirements, and traceability must be kept (2B). Undoing a merge is high risk and needs a full audit trail.",
+   "ref": "Merging/linking outside the LIMS",
+   "evidenceGrade": "Grade 2B",
+   "sourceResourceId": "bsh_transfusion_it_systems_2024",
+   "topicId": "lims-stock-patient",
+   "recId": "ops-4"
+  },
+  {
+   "id": "q_lims_03",
+   "domain": "Transfusion Medicine",
+   "questionType": "MCQ",
+   "title": "Staves 2024: Remote Electronic Issue",
+   "stem": "A theatre blood fridge is run as a remote electronic issue site under LIMS control. Which patient group may have red cells issued from it?",
+   "options": [
+    "Patients determined by the LIMS to be eligible for electronic issue",
+    "Any patient with a valid group and screen, including those with antibodies",
+    "Only patients needing irradiated components",
+    "Any patient, provided two staff check the unit at the fridge",
+    "Patients whose samples were tested manually during analyser downtime"
+   ],
+   "correct": 0,
+   "explanation": "Remote electronic issue of red cells must only be used for patients determined as eligible for electronic issue, controlled by the LIMS. The user must be positively identified, the LIMS verifies the request and special requirements, units are scanned and labelled, and alarms sound if the wrong unit is taken. It must not be used if the LIMS interface fails. Each organisation decides whether patients with special requirements can use it.",
+   "ref": "Remote electronic issue",
+   "evidenceGrade": "Grade 2B",
+   "sourceResourceId": "bsh_transfusion_it_systems_2024",
+   "topicId": "lims-issue",
+   "recId": "ops-2"
   }
  ],
  "flashcards": [
@@ -8137,6 +11766,182 @@ window.PREPARE_CONTENT = {
    "back": "3 months. HC is not safe in pregnancy, and patients taking it should use adequate contraception.",
    "sourceResourceId": "bsh_pv_2018",
    "recId": null
+  },
+  {
+   "id": "fc_admin_01",
+   "domain": "Transfusion Medicine",
+   "topicId": "admin-monitoring",
+   "topic": "Monitoring, completion and discharge",
+   "ref": "Robinson 2017 (Grade 2B)",
+   "front": "What is the minimum observation schedule for each unit of blood transfused (BSH 2017)?",
+   "back": "Pulse, BP, temperature AND respiratory rate:\n• Before: within 60 min of starting the unit\n• 15 min after the start of each unit\n• After: within 60 min of finishing the unit\n• Visual monitoring throughout (Grade 2B)\n\nRespiratory rate matters because dyspnoea and tachypnoea are early signs of serious reactions (TACO, TRALI).",
+   "sourceResourceId": "bsh_administration_blood_components_2017",
+   "recId": "mon-1"
+  },
+  {
+   "id": "fc_admin_02",
+   "domain": "Transfusion Medicine",
+   "topicId": "admin-collection-storage",
+   "topic": "Collection, return and time out of temperature control",
+   "ref": "Robinson 2017, Appendix 1 (JPAC 2016)",
+   "front": "What are the JPAC rules for a red cell unit that has been out of temperature-controlled storage?",
+   "back": "• Best kept <30 min out; if so, may go back to the issue fridge\n• 30–60 min: do NOT return to the issue fridge; quarantine ≥6 h to return to 2–6 °C before reissue\n• No unit may have more than 3 such 30–60 min excursions\n• Once started, complete transfusion within 4 h of removal from controlled storage (Grade 2B)",
+   "sourceResourceId": "bsh_administration_blood_components_2017",
+   "recId": null
+  },
+  {
+   "id": "fc_admin_03",
+   "domain": "Transfusion Medicine",
+   "topicId": "admin-principles",
+   "topic": "Three principles: identification, documentation, communication",
+   "ref": "Robinson 2017 (Blood components and blood products)",
+   "front": "Blood components are 'authorised', not 'prescribed'. Why, and which exception must be prescribed?",
+   "back": "Blood components (red cells, platelets, FFP, cryo, granulocytes) are excluded from the legal definition of medicinal products (Human Medicines Regulations 2012), so they are authorised.\n\nBlood products made from plasma, e.g. SD-FFP (Octaplas), albumin and anti-D immunoglobulin, are medicines and must be prescribed. SD-FFP is otherwise administered like a component.",
+   "sourceResourceId": "bsh_administration_blood_components_2017",
+   "recId": null
+  },
+  {
+   "id": "fc_admin_04",
+   "domain": "Transfusion Medicine",
+   "topicId": "admin-bedside",
+   "topic": "Bedside check, equipment, warmers and rates",
+   "ref": "Robinson 2017 (Grade 1C)",
+   "front": "Where and by whom must the final pre-administration check be done, and what must NOT be used for it?",
+   "back": "• Next to the patient (not at the nurses' station), by the registered HCP who will give the unit (Grade 1C)\n• Patient states name and DOB; ID band must match the written authorisation and the laboratory label on the pack\n• Check component type, special requirements, donation number, group, expiry and the pack itself\n• The compatibility report form and the clinical notes must NOT be used for the final ID check\n• If interrupted, restart the whole check",
+   "sourceResourceId": "bsh_administration_blood_components_2017",
+   "recId": "admin-3"
+  },
+  {
+   "id": "fc_atr_01",
+   "domain": "Transfusion Medicine",
+   "topicId": "atr-severe",
+   "topic": "Severe and moderate reactions: anaphylaxis, haemolysis, sepsis, lung injury",
+   "ref": "Soutar 2023 (Grade 1A)",
+   "front": "How is anaphylaxis during a transfusion treated (doses by age)?",
+   "back": "IM adrenaline 1:1000 into the anterolateral mid-thigh (Grade 1A), even if thrombocytopenic or coagulopathic:\n• >12 years and adults: 0.5 mL (500 µg)\n• 6–12 years: 0.3 mL (300 µg)\n• <6 years: 0.15 mL (150 µg)\nRepeat every 5 min if needed.\nSupportive: 500–1000 mL crystalloid; chlorphenamine 10 mg IM/slow IV after resuscitation if skin features; bronchodilator for wheeze.",
+   "sourceResourceId": "bsh_acute_transfusion_reactions_2023",
+   "recId": "mgmt-2"
+  },
+  {
+   "id": "fc_atr_02",
+   "domain": "Transfusion Medicine",
+   "topicId": "atr-initial",
+   "topic": "First steps: stop, check, assess severity",
+   "ref": "Soutar 2023",
+   "front": "How are mild and moderate febrile transfusion reactions defined, and which can continue?",
+   "back": "Mild: temperature rise 1–2 °C to ≥38 °C but <39 °C, and/or pruritus or rash, WITHOUT other features. Transfusion may continue with treatment and direct observation (Grade 2B).\n\nModerate: ≥39 °C or a rise of ≥2 °C, and/or chills, rigors, myalgia, nausea or vomiting. Seek medical advice before restarting; if sustained, consider bacterial contamination or haemolysis (Grade 1C).",
+   "sourceResourceId": "bsh_acute_transfusion_reactions_2023",
+   "recId": "init-3"
+  },
+  {
+   "id": "fc_atr_03",
+   "domain": "Transfusion Medicine",
+   "topicId": "atr-iga",
+   "topic": "IgA deficiency",
+   "ref": "Soutar 2023 (Grades 1C/2C)",
+   "front": "How should patients with IgA deficiency be transfused (BSH 2023)?",
+   "back": "• Measure IgA after anaphylaxis or recurrent severe febrile/inflammatory reactions within the first 15 min (2C)\n• Confirmed deficiency (<0.07 g/L) WITH previous reaction: washed red cells and washed platelets in additive solution for elective transfusion (1C); IgA-deficient plasma from the blood service if FFP needed\n• NO previous reaction: standard components with more frequent monitoring (2C)\n• Never delay life-saving transfusion waiting for washed components",
+   "sourceResourceId": "bsh_acute_transfusion_reactions_2023",
+   "recId": "iga-2"
+  },
+  {
+   "id": "fc_atr_04",
+   "domain": "Transfusion Medicine",
+   "topicId": "atr-reporting",
+   "topic": "Reporting: MHRA, SHOT, blood service and hospital review",
+   "ref": "Soutar 2023 (Grade 1C)",
+   "front": "Which acute transfusion reactions must be reported externally, and is SHOT reporting a legal requirement?",
+   "back": "All reactions EXCEPT mild febrile and/or allergic reactions must be reported to the MHRA and SHOT and reviewed in hospital (Grade 1C).\n\n• MHRA: legal requirement (Blood Safety and Quality Regulations 2005)\n• SHOT: professional requirement (mandated by accreditation), not statutory\n• Blood service: if bacterial contamination, TRALI, or severe neutropenia or thrombocytopenia is suspected, so associated components can be withdrawn",
+   "sourceResourceId": "bsh_acute_transfusion_reactions_2023",
+   "recId": "report-1"
+  },
+  {
+   "id": "fc_aph_01",
+   "domain": "Transfusion Medicine",
+   "topicId": "aph-pe-indications",
+   "topic": "Plasma exchange: indications and regimens (Table 1)",
+   "ref": "Howell 2025 (Grade 1A)",
+   "front": "What is the plasma exchange regimen for acute TTP (BSH 2025)?",
+   "back": "• Start as soon as possible, ideally within 4 h of presentation (1A)\n• At least daily until the platelet count is normal (Table 1: normal for 3 consecutive days)\n• 150% plasma volume initially, reducing to 100% on clinical response (1A); twice daily occasionally in very severe cases\n• Replacement fluid: SD-FFP only (1A)\n• Reducing the need for exchange with new therapies is a decision for a specialist TTP service",
+   "sourceResourceId": "bsh_apheresis_2025",
+   "recId": "pe-5"
+  },
+  {
+   "id": "fc_aph_02",
+   "domain": "Transfusion Medicine",
+   "topicId": "aph-hpc-collection",
+   "topic": "Stem cell (HPC-A), lymphocyte and ATMP collection",
+   "ref": "Howell 2025",
+   "front": "Peripheral CD34+ thresholds for autologous stem cell collection (BSH 2025)?",
+   "back": "• <5/µL: do not apherese\n• 10/µL: usual minimum to start apheresis (2C)\n• <15/µL on expected harvest day: pre-emptive plerixafor (1B)\n• <20/µL: consider large-volume leukapheresis, ≥3 blood volumes (1C)\n\nTarget: ≥2 × 10⁶ CD34+/kg (3–5 × 10⁶/kg gives faster engraftment; higher in myeloma).",
+   "sourceResourceId": "bsh_apheresis_2025",
+   "recId": "hpc-5"
+  },
+  {
+   "id": "fc_aph_03",
+   "domain": "Transfusion Medicine",
+   "topicId": "aph-patient-care",
+   "topic": "Caring for the patient: consent, plan, adverse events",
+   "ref": "Howell 2025, Table 3",
+   "front": "How is citrate toxicity during apheresis recognised and treated?",
+   "back": "Commonest apheresis adverse event; worst with FFP (about 15% citrate by volume).\n• Mild: perioral or peripheral tingling\n• Moderate: nausea, vomiting, hypotension\n• Severe: chest tightness, tetany, prolonged QT, arrhythmia\nTreat: slow the citrate; oral calcium for grade I or early grade II; IV calcium for persistent grade II or grade III; correct metabolic alkalosis.\nChildren present with abdominal pain, vomiting and pallor.",
+   "sourceResourceId": "bsh_apheresis_2025",
+   "recId": "ae-2"
+  },
+  {
+   "id": "fc_aph_04",
+   "domain": "Transfusion Medicine",
+   "topicId": "aph-cytoreduction",
+   "topic": "Leukocytapheresis and thrombocytapheresis",
+   "ref": "Howell 2025 (Grades 1A/2C)",
+   "front": "What does the 2025 BSH guideline say about leukapheresis for hyperleukocytosis?",
+   "back": "• Hyperleukocytosis: WBC >100 × 10⁹/L\n• Priority: early chemotherapy and supportive care (1A)\n• No RCTs; no proven benefit in early mortality or overall survival → not generally recommended\n• May be appropriate with clinical leukostasis (pulmonary, cerebral, renal, priapism) or when chemotherapy is problematic, e.g. pregnancy (2C)\n• NOT in acute promyelocytic leukaemia (worsens coagulopathy)",
+   "sourceResourceId": "bsh_apheresis_2025",
+   "recId": "leuk-2"
+  },
+  {
+   "id": "fc_lims_01",
+   "domain": "Transfusion Medicine",
+   "topicId": "lims-issue",
+   "topic": "Component selection, electronic issue and remote issue",
+   "ref": "Staves 2024 (Grade 2B)",
+   "front": "When must electronic issue (EI) of red cells NOT be used?",
+   "back": "• During planned or unplanned LIMS downtime\n• When the group or antibody screen was not transferred electronically from automation to the LIMS\n• With units not entered into stock electronically (e.g. keyboard entry)\n• When automated results have been manually edited\n\nEI and remote EI only if all criteria are met (Grade 2B); validate before use and after upgrades.",
+   "sourceResourceId": "bsh_transfusion_it_systems_2024",
+   "recId": "ops-2"
+  },
+  {
+   "id": "fc_lims_02",
+   "domain": "Transfusion Medicine",
+   "topicId": "lims-stock-patient",
+   "topic": "Stock, patient records and merging duplicates",
+   "ref": "Staves 2024 (Grade 2B)",
+   "front": "What must a transfusion LIMS check before merging two patient records?",
+   "back": "It must alert if the records differ in:\n• ABO and/or D group\n• Antibody and/or antigen profiles\n• Special transfusion requirements\nDifferences must be resolved by a qualified person (password override). Only nominated staff merge, under a written policy, with an audit trail of both original records, date and time, and who did it. Traceability must be kept (Grade 2B). External (e.g. PAS) merges must not automatically merge LIMS records.",
+   "sourceResourceId": "bsh_transfusion_it_systems_2024",
+   "recId": "ops-5"
+  },
+  {
+   "id": "fc_lims_03",
+   "domain": "Transfusion Medicine",
+   "topicId": "lims-scope",
+   "topic": "Scope, what changed in 2024, and recording sex",
+   "ref": "Staves 2024 (Use of the term gender)",
+   "front": "In the 2024 BSH transfusion IT guideline, what does 'gender' mean, and why?",
+   "back": "The patient's genetic sex at birth, because component selection (e.g. D-negative, K-negative red cells, anti-D prophylaxis) depends on childbearing potential, to prevent HDFN.\n\nRecording that a patient is transgender requires their explicit permission (protected characteristic, Equality Act 2010). Systems can support case-by-case selection rules.",
+   "sourceResourceId": "bsh_transfusion_it_systems_2024",
+   "recId": null
+  },
+  {
+   "id": "fc_lims_04",
+   "domain": "Transfusion Medicine",
+   "topicId": "lims-information-system",
+   "topic": "Information management, security, continuity and change control",
+   "ref": "Staves 2024 (Grade 2A)",
+   "front": "Which two recommendations in the transfusion IT guideline are graded 2A?",
+   "back": "1. All transfusion laboratories must have an effective business continuity plan allowing safe service if IT fails (2A).\n2. All IT systems including EBMS must have an appropriate back-up strategy that protects data and supports recovery (2A).\n\nRelated: continuity plans should meet ISO 22301 and be tested, including recovery; no single point of failure.",
+   "sourceResourceId": "bsh_transfusion_it_systems_2024",
+   "recId": "sys-1"
   }
  ],
  "schedule": {
@@ -8987,7 +12792,8 @@ window.PREPARE_CONTENT = {
       "source": "BSH",
       "type": "guideline",
       "url": "https://b-s-h.org.uk/guidelines/guidelines/the-administration-of-blood-components",
-      "minutes": 75
+      "minutes": 75,
+      "paperId": "bsh_administration_blood_components_2017"
      },
      {
       "id": "guideline-on-the-investigation-and-management-of-acute-trans",
@@ -8995,7 +12801,8 @@ window.PREPARE_CONTENT = {
       "source": "BSH",
       "type": "guideline",
       "url": "https://b-s-h.org.uk/guidelines/guidelines/guideline-on-the-investigation-and-management-of-acute-transfusion-reactions",
-      "minutes": 60
+      "minutes": 60,
+      "paperId": "bsh_acute_transfusion_reactions_2023"
      },
      {
       "id": "apheresis-procedures-for-the-treatment-of-patients-and-for-t",
@@ -9003,7 +12810,8 @@ window.PREPARE_CONTENT = {
       "source": "BSH",
       "type": "guideline",
       "url": "https://b-s-h.org.uk/guidelines/guidelines/apheresis-procedures-for-the-treatment-of-patients-and-for-the-collection-of-cellular-therapy-products",
-      "minutes": 60
+      "minutes": 60,
+      "paperId": "bsh_apheresis_2025"
      },
      {
       "id": "guidelines-for-the-specification-implementation-and-manageme",
@@ -9011,7 +12819,8 @@ window.PREPARE_CONTENT = {
       "source": "BSH",
       "type": "guideline",
       "url": "https://b-s-h.org.uk/guidelines/guidelines/guidelines-for-the-specification-implementation-and-management-of-it-systems-in-hospital-transfusion-laboratories",
-      "minutes": 60
+      "minutes": 60,
+      "paperId": "bsh_transfusion_it_systems_2024"
      }
     ]
    },

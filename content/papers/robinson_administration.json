@@ -1,0 +1,586 @@
+{
+  "guideline": {
+    "id": "bsh_administration_blood_components_2017",
+    "title": "The administration of blood components: a British Society for Haematology Guideline",
+    "issuingBody": "British Society for Haematology",
+    "year": 2017,
+    "category": "Transfusion Medicine",
+    "order": 10,
+    "citation": "Robinson S, Harris A, Atkinson S, Atterbury C, Bolton-Maggs P, Elliott C, et al. Transfus Med. 2018;28(1):3–21.",
+    "url": "https://doi.org/10.1111/tme.12481",
+    "isVerified": true,
+    "pdf": "TME_2017_Robinson_Administration_of_blood_components.pdf",
+    "overview": "The minimum requirements for safely giving blood components (red cells, platelets, FFP, cryoprecipitate and granulocytes) in hospital or the community. Autologous cell salvage is excluded. It is built on three principles: **patient identification, documentation and communication**. It follows the transfusion chain step by step: training, the decision to transfuse, consent and authorisation, requests, sampling, collection and return (including the JPAC rules for time out of temperature control), the bedside administration check, equipment and rates, monitoring, and completion. Most recommendations are 1C because high-quality evidence is scarce, and the writing group relied on SHOT data and expert opinion."
+  },
+  "recommendations": [
+    {
+      "id": "id-1",
+      "group": "Key principles: patient identification, documentation and communication",
+      "grade": "1C",
+      "page": 4,
+      "text": "A patient identification band (or risk-assessed equivalent), including the core identifiers (first name, last name, date of birth and unique patient identification number), must be worn by all patients receiving a blood transfusion"
+    },
+    {
+      "id": "id-2",
+      "group": "Key principles: patient identification, documentation and communication",
+      "grade": "1C",
+      "page": 4,
+      "text": "If electronic patient identification is used, the systems employed must be robustly designed and implemented to ensure that patient safety is enhanced"
+    },
+    {
+      "id": "id-3",
+      "group": "Key principles: patient identification, documentation and communication",
+      "grade": "1C",
+      "page": 4,
+      "text": "All patients must be robustly and correctly identified using positive patient identification at all stages of the transfusion process"
+    },
+    {
+      "id": "id-4",
+      "group": "Key principles: patient identification, documentation and communication",
+      "grade": "1C",
+      "page": 5,
+      "text": "If there are any patient identification discrepancies at any stage of the transfusion process, they must be investigated and the information verified and corrected before proceeding to the next stage of the process. They must not be assumed to be clerical errors"
+    },
+    {
+      "id": "doc-1",
+      "group": "Key principles: patient identification, documentation and communication",
+      "grade": "1C",
+      "page": 5,
+      "text": "Full and complete documentation, governed by local policies and guidelines, is required at every stage of the transfusion process to provide a robust and unambiguous audit trail"
+    },
+    {
+      "id": "comm-1",
+      "group": "Key principles: patient identification, documentation and communication",
+      "grade": "1C",
+      "page": 5,
+      "text": "Mechanisms should be employed to ensure clear and unambiguous communications between all involved in the transfusion process, using documented communications wherever possible"
+    },
+    {
+      "id": "train-1",
+      "group": "Training and competencies",
+      "grade": "2C",
+      "page": 5,
+      "text": "All staff should receive regular (minimum three yearly) knowledge and skills training in blood transfusion for all of the processes they are involved in"
+    },
+    {
+      "id": "train-2",
+      "group": "Training and competencies",
+      "grade": "2C",
+      "page": 5,
+      "text": "Competency assessment of all staff should be undertaken as determined by the individual UK countries and the Medicines and Healthcare Products Regulatory Authority (MHRA)"
+    },
+    {
+      "id": "decision-1",
+      "group": "Decision to transfuse, consent and authorisation",
+      "grade": "1C",
+      "page": 7,
+      "text": "The decision to transfuse must be based on a thorough clinical assessment of the patient and his or her individual needs, including an evaluation of the patient's age, body weight, symptoms and concomitant medical conditions, and documented in the patient's clinical record"
+    },
+    {
+      "id": "consent-1",
+      "group": "Decision to transfuse, consent and authorisation",
+      "grade": null,
+      "page": 7,
+      "text": "All organisations involved in the transfusion of blood components should implement the recommendations on patient consent from the General Medical Council and the Advisory Committee on the Safety of Blood Tissues and Organs."
+    },
+    {
+      "id": "auth-1",
+      "group": "Decision to transfuse, consent and authorisation",
+      "grade": "1C",
+      "page": 7,
+      "text": "Blood components should only be authorised by an appropriately trained, competent and locally designated registered regulated healthcare practitioner"
+    },
+    {
+      "id": "request-1",
+      "group": "Requests for blood transfusion",
+      "grade": "1C",
+      "page": 8,
+      "text": "Organisations should have local policies detailing the minimum data required on requests for transfusion in both routine and urgent situations and the action to be taken in the transfusion laboratory if these requirements are not met"
+    },
+    {
+      "id": "samp-1",
+      "group": "Pre-transfusion blood sampling",
+      "grade": "1C",
+      "page": 8,
+      "text": "All patients having a blood sample taken must be positively identified"
+    },
+    {
+      "id": "samp-2",
+      "group": "Pre-transfusion blood sampling",
+      "grade": "1C",
+      "page": 8,
+      "text": "The collection of the blood sample from the patient and the subsequent completion of details on the blood sample tube must be performed as one continuous, uninterrupted event at the patient's (bed)side involving one patient and one trained, competent and locally designated member of staff"
+    },
+    {
+      "id": "samp-3",
+      "group": "Pre-transfusion blood sampling",
+      "grade": "1C",
+      "page": 8,
+      "text": "Sample tubes must be labelled by hand at the patient's (bed)side by the individual who took the blood sample, the exception being labels printed 'on demand' next to the patient attached to the sample tube immediately at the time of phlebotomy by the individual who took the blood sample"
+    },
+    {
+      "id": "samp-4",
+      "group": "Pre-transfusion blood sampling",
+      "grade": "2C",
+      "page": 8,
+      "text": "The minimum sample tube information requirements are as follows: Patient core identifiers (first name, last name, date of birth and unique identification number), Date and time blood sample taken and The identification of the member of staff who took the blood sample"
+    },
+    {
+      "id": "samp-5",
+      "group": "Pre-transfusion blood sampling",
+      "grade": "1C",
+      "page": 8,
+      "text": "Laboratories should have a policy on the acceptance and rejection of blood samples and request forms, which includes acceptable labelling and actions to be taken if minimum requirements are not met"
+    },
+    {
+      "id": "coll-1",
+      "group": "Collection and delivery of blood components",
+      "grade": "1C",
+      "page": 10,
+      "text": "Blood components should only be collected by trained, competent and locally designated staff, in compliance with Blood Safety and Quality Regulations (BSQR SI 2005/50) requirements"
+    },
+    {
+      "id": "coll-2",
+      "group": "Collection and delivery of blood components",
+      "grade": "1C",
+      "page": 10,
+      "text": "Authorised documentation containing the patient's verified core identifiers must be used in the blood component collection checking procedure"
+    },
+    {
+      "id": "coll-3",
+      "group": "Collection and delivery of blood components",
+      "grade": "1C",
+      "page": 10,
+      "text": "There must a clear audit trail of the collection, delivery and receipt (and return) of all blood components"
+    },
+    {
+      "id": "admin-1",
+      "group": "Administration of blood components",
+      "grade": "1C",
+      "page": 13,
+      "text": "Transfusions should only take place if there are sufficient appropriately trained staff available to administer, monitor and manage transfusion reactions and where resuscitation facilities are readily available"
+    },
+    {
+      "id": "admin-2",
+      "group": "Administration of blood components",
+      "grade": "1C",
+      "page": 13,
+      "text": "All patients receiving a transfusion must be positively identified and must wear an identification band (or risk-assessed equivalent)"
+    },
+    {
+      "id": "admin-3",
+      "group": "Administration of blood components",
+      "grade": "1C",
+      "page": 13,
+      "text": "The final administration check (matching the patient details attached to the blood component with the patient identification band) must always be conducted next to the patient by the trained, competent and locally designated registered regulated HCP who is going to administer the unit"
+    },
+    {
+      "id": "admin-4",
+      "group": "Administration of blood components",
+      "grade": "2B",
+      "page": 13,
+      "text": "Transfusion should be completed within 4 h of removal from temperature-controlled storage"
+    },
+    {
+      "id": "admin-5",
+      "group": "Administration of blood components",
+      "grade": "2C",
+      "page": 13,
+      "text": "The unique component donation number and the date, start time, and volumes of all blood components administered and the identification of the person administering the component should be recorded in the patient's clinical record"
+    },
+    {
+      "id": "admin-6",
+      "group": "Administration of blood components",
+      "grade": null,
+      "page": 13,
+      "text": "Organisations should have a local policy detailing how transfusion documentation and traceability, in accordance with the Blood Safety and Quality Regulations (BSQR SI 2005 No. 50 as amended), are maintained."
+    },
+    {
+      "id": "mon-1",
+      "group": "Monitoring the patient",
+      "grade": "2B",
+      "page": 14,
+      "text": "Observations (pulse, blood pressure, temperature and respiratory rate) should be undertaken and documented for every unit transfused. Minimum monitoring of the patient should include the following: Pre-transfusion observations taken and recorded no more than 60 min before the start of the component transfusion, Observations 15 min after the start of each unit and Post-transfusion observations taken and recorded not more than 60 min after the end of the component transfusion. There should also be regular visual monitoring of the patient throughout the transfusion episode"
+    },
+    {
+      "id": "mon-2",
+      "group": "Monitoring the patient",
+      "grade": "1C",
+      "page": 14,
+      "text": "Transfusion observations must be documented in the patient's clinical record and should be distinguishable from other routine observations"
+    },
+    {
+      "id": "mon-3",
+      "group": "Monitoring the patient",
+      "grade": "1C",
+      "page": 14,
+      "text": "Patients and/or parents/carers should be informed about the possibility of acute and delayed haemolytic transfusion reactions. Organisations should consider developing mechanisms that give patients access to clinical advice especially when discharged home shortly after completing a transfusion"
+    },
+    {
+      "id": "comp-1",
+      "group": "Completion of the transfusion episode",
+      "grade": "1C",
+      "page": 14,
+      "text": "The date and time each unit was completed should be documented"
+    },
+    {
+      "id": "comp-2",
+      "group": "Completion of the transfusion episode",
+      "grade": "1C",
+      "page": 14,
+      "text": "An indication of whether or not the transfusion achieved the desired effect (increment in haemoglobin concentration or other blood indices or improvement in patient symptoms) and details of any transfusion reaction should be documented in the patient's clinical records"
+    },
+    {
+      "id": "comp-3",
+      "group": "Completion of the transfusion episode",
+      "grade": "1C",
+      "page": 14,
+      "text": "On discharge, ensure that the patient's GP is informed that the patient has received a transfusion"
+    },
+    {
+      "id": "research-1",
+      "group": "Further evidence and research",
+      "grade": null,
+      "page": 15,
+      "text": "Further research to improve the safety of transfusion processes should be undertaken."
+    }
+  ],
+  "topics": [
+    {
+      "id": "admin-principles",
+      "name": "Three principles: identification, documentation, communication",
+      "pages": [1, 2, 3, 4, 5],
+      "why": "Wrong blood incidents are mostly human error in patient identification. SHOT has reported them every year since 1996, and they can cause fatal ABO-incompatible transfusion.",
+      "keyPoints": [
+        "**Scope:** all blood components (red cells, platelets, FFP, cryoprecipitate, granulocytes), **in hospital or in the community**. **Autologous cell salvage is excluded** (see UK Cell Salvage Action Group guidance).",
+        "**Blood components** (red cells, platelets, FFP, cryo, granulocytes) are **not medicinal products**, so they are **'authorised', not 'prescribed'**. **Blood products** made from whole blood or plasma (e.g. **SD-FFP, albumin, anti-D immunoglobulin**) **are medicinal products and must be prescribed**. SD-FFP is still administered following the component guidance.",
+        "Three key principles: **patient identification, documentation and communication**.",
+        "**Core identifiers** on the ID band: **first name, last name, date of birth and unique patient ID number** (NHS number in England and Wales, **CHI** in Scotland, **H&C** number in Northern Ireland).",
+        "**Positive patient ID:** wherever possible, the patient **states their full name and date of birth**, which must **match exactly** the ID band and documentation. If the patient cannot (unconscious, confused, young child, language barrier), follow local policy, for example verification by a parent or carer at the bedside.",
+        "**Unknown patients:** at least **one unique identifier** (often a temporary emergency number) **plus gender**. Issue emergency numbers **non-consecutively**, because consecutive numbers differ by one digit between patients admitted together.",
+        "Whoever removes an ID band is responsible for **replacing it without delay**.",
+        "Electronic ID (bar code, RFID) generally improves safety but must be designed so users **cannot inappropriately override** it. Report significant IT-related errors to SHOT.",
+        "Documentation should cover pre-transfusion (indication, indices, **body weight**, components, rate, information given, consent, special requirements, who decided), administration (time, **donation number**, volume, observations, staff ID) and post-transfusion (completion time, **effect achieved**, reactions, advice, **GP notified**).",
+        "Communication should be **written wherever possible**, because verbal communication invites misinterpretation and transcription errors."
+      ],
+      "numbers": [
+        ["4", "core identifiers: first name, last name, DOB, unique ID number"],
+        ["1996", "SHOT haemovigilance scheme launched"]
+      ],
+      "recs": ["id-1", "id-2", "id-3", "id-4", "doc-1", "comm-1"],
+      "pitfalls": [
+        "SD-FFP is a blood product (a licensed medicine), so it is prescribed. Standard FFP is a component, so it is authorised.",
+        "An ID discrepancy must never be assumed to be a clerical error. Investigate and correct it before moving to the next step (id-4)."
+      ],
+      "hook": "Right patient, right blood: ID, Document, Communicate.",
+      "selfTest": [
+        {
+          "q": "What are the four core patient identifiers?",
+          "a": "First name, last name, date of birth and unique patient identification number (e.g. NHS number)."
+        },
+        {
+          "q": "Why must blood components be 'authorised' rather than 'prescribed'?",
+          "a": "They are excluded from the legal definition of medicinal products (Human Medicines Regulations 2012). Blood products such as SD-FFP are medicines and are prescribed."
+        },
+        {
+          "q": "How should temporary emergency ID numbers be issued?",
+          "a": "Non-consecutively, so that patients admitted together are not separated by a single digit."
+        }
+      ]
+    },
+    {
+      "id": "admin-training",
+      "name": "Training and competency assessment",
+      "pages": [5, 6],
+      "why": "The training intervals differ between the UK nations and the MHRA, and the 3-yearly versus 2-yearly distinction is easy to examine.",
+      "keyPoints": [
+        "All staff need **regular knowledge and skills training at least every three years** for the processes they do. Intervals can be shorter, using a **risk-assessed approach** (how often they transfuse, self-reflection, local error rates).",
+        "Earlier BSH guidance asked for **three-yearly observed competency assessments** (based on the NPSA), but SHOT showed errors continued despite assessment, so each UK country now sets its own requirements.",
+        "The **BSQR** require regular competency assessment for **staff collecting and distributing** blood. The **MHRA** says this should be **at least every two years**.",
+        "**England:** training and knowledge assessment at least 3-yearly (**2-yearly for blood collection**). A **one-off practical competency assessment** after initial training, repeated only if more than **1 year out** of transfusion work or performance is poor.",
+        "**Wales:** **annual** competence-based updates for staff collecting blood. **Biennial** training for others doing sampling or administration.",
+        "**Scotland:** **two-yearly** theoretical training for all staff in the transfusion process. **Collection** competency at least every **two years**.",
+        "**Northern Ireland:** **three-yearly** knowledge updates ('Right Patient Right Blood'), three-yearly training in components and indications for doctors who authorise, **practical competency at least 3-yearly**, and collection competency at least **2-yearly**."
+      ],
+      "tables": [
+        {
+          "title": "Table 1 (condensed): training and competency by UK country",
+          "page": 6,
+          "columns": ["Country", "Knowledge training", "Practical competency"],
+          "rows": [
+            ["England", "≥3-yearly (2-yearly for collection)", "One-off; repeat if >1 year out of transfusion"],
+            ["Wales", "Annual for collection; biennial for others", "New staff; evidence from elsewhere accepted"],
+            ["Scotland", "2-yearly for all", "Collection at least 2-yearly"],
+            ["Northern Ireland", "3-yearly; 3-yearly for authorising doctors", "≥3-yearly; collection ≥2-yearly"]
+          ]
+        }
+      ],
+      "numbers": [
+        ["3 years", "maximum interval between transfusion training (2C)"],
+        ["2 years", "MHRA minimum frequency of competency assessment for blood collection"],
+        [">1 year", "time out of transfusion work that triggers repeat practical assessment (England)"]
+      ],
+      "recs": ["train-1", "train-2"],
+      "pitfalls": [
+        "Collection is the exception to the 3-yearly rule: because of the BSQR, the MHRA expects assessment at least every two years.",
+        "In England the observed practical competency assessment is one-off, not repeated every 3 years."
+      ],
+      "hook": "Learn every 3, collect every 2.",
+      "selfTest": [
+        {
+          "q": "What is the minimum frequency of transfusion training for staff?",
+          "a": "At least every three years (2C), shorter if risk assessment suggests it."
+        },
+        {
+          "q": "How often must staff who collect blood be competency assessed, according to the MHRA?",
+          "a": "At least every two years, under the BSQR requirement for those collecting and distributing blood."
+        }
+      ]
+    },
+    {
+      "id": "admin-decision-authorisation",
+      "name": "Decision to transfuse, TACO risk, consent and authorisation",
+      "pages": [5, 6, 7],
+      "why": "TACO is the commonest cause of transfusion-related death and major morbidity, and the decision and authorisation steps are where it can be prevented.",
+      "keyPoints": [
+        "The decision must rest on **clinical assessment**, including **age, body weight, symptoms and comorbidities**, and be documented with the reason and components chosen.",
+        "**TACO** is the **most commonly reported cause of transfusion-related death and major morbidity**. Vulnerable groups: **low body weight, age >70, cardiac failure, renal impairment, hypoalbuminaemia, fluid overload**. SHOT recommends a **formal pre-transfusion TACO risk assessment** (cardiac and renal risk, fluid balance) and mitigation such as **prophylactic diuretics** or postponing.",
+        "**Single-unit red cell transfusions** (NICE 2015) for non-bleeding adults, with reassessment before more.",
+        "One unit raises Hb by about **10 g/L only for a 70–80 kg adult**. In low-weight adults, **4 mL/kg** of red cells gives about a 10 g/L rise. Children are dosed in **mL/kg** and authorised **in mL**.",
+        "**Consent:** after **Montgomery v Lanarkshire (2015)**, patients must be given accurate, up-to-date information. SaBTO advises **valid consent documented** by the HCP, a **modified consent for long-term multi-transfused** patients, standard information resources, and **retrospective information** for patients transfused without prior consent.",
+        "Refusal or an **Advance Decision** must be documented and communicated to all relevant HCPs.",
+        "Any appropriately trained, competent, locally designated **registered regulated HCP** can authorise (there is no legal barrier). Ideally, the **person deciding** should authorise.",
+        "**Authorisation must contain:** core identifiers, date (and time), component type, special requirements (e.g. irradiated, CMV-negative), number of units or volume, **duration or rate**, special instructions (e.g. a **diuretic** for TACO risk), and the authoriser's **ID and signature**.",
+        "**Blood components must not be authorised PRN.**"
+      ],
+      "numbers": [
+        ["10 g/L", "approximate Hb rise per red cell unit in a 70–80 kg adult"],
+        ["4 mL/kg", "red cell volume giving about a 10 g/L rise in low-weight adults"],
+        [">70 years", "age that increases TACO risk"]
+      ],
+      "recs": ["decision-1", "consent-1", "auth-1"],
+      "pitfalls": [
+        "'One unit = 10 g/L' is only an approximation for a 70–80 kg adult. For a 45 kg patient, think 4 mL/kg.",
+        "Components must never be written up 'PRN'."
+      ],
+      "hook": "Weigh the patient before you weigh up the blood: one unit, reassess.",
+      "selfTest": [
+        {
+          "q": "List four patient groups at increased risk of TACO named in the guideline.",
+          "a": "Low body weight, age over 70, and conditions such as cardiac failure, renal impairment, hypoalbuminaemia or fluid overload."
+        },
+        {
+          "q": "What must a blood component authorisation include?",
+          "a": "Core identifiers, date (and time), component, special requirements, number of units or volume, duration or rate, special instructions (e.g. diuretic), and the authoriser's ID and signature."
+        },
+        {
+          "q": "Which court case changed the standard for consent?",
+          "a": "Montgomery v Lanarkshire Health Board (2015)."
+        }
+      ]
+    },
+    {
+      "id": "admin-request-sampling",
+      "name": "Requests and pre-transfusion samples",
+      "pages": [7, 8],
+      "why": "Wrong blood in tube is a sampling error that leads to ABO-incompatible transfusion, and a third of those have caused serious harm or death.",
+      "keyPoints": [
+        "Only trained, competent, locally designated **registered regulated HCPs** should request components. Requests should be **written or electronic** where possible, with a real-time alert for urgent cases.",
+        "A request must include **core identifiers and gender** (gender matters for component selection), a **clear reason** ('pre-op', 'anaemia' or 'low Hb' alone are **not acceptable**), when and how urgent, where the patient is and where the blood will be given.",
+        "Relevant factors to state: **antibodies** (current and historical), **previous reactions**, **pregnant now or in the past 3 months**, **anti-D in the past 12 weeks**, **haemoglobinopathy**, **interfering drugs (e.g. daratumumab)**, special requirements, and **transfusion in the past 3 months**.",
+        "Sampling: positively identify the patient. Taking and labelling the sample is **one continuous, uninterrupted event at the bedside**, with **one patient and one member of staff**.",
+        "Minimum tube details: **core identifiers, date and time taken, and ID of the person taking it**. These must match the request form and ID band.",
+        "Tubes must **never be pre-written or pre-labelled**. **Addressograph labels must not be used**. The only acceptable printed label is one **printed on demand next to the patient** and attached immediately by the person who took the sample.",
+        "In outpatient or community settings without ID bands, use a **risk-assessed alternative** for positive ID.",
+        "Unless secure electronic ID is in place, a **second confirmatory sample** should be taken to confirm the ABO group of a **first-time patient**, provided this does not delay urgent transfusion."
+      ],
+      "numbers": [
+        ["3 months", "pregnancy or transfusion window to declare on the request"],
+        ["12 weeks", "anti-D immunoglobulin window to declare on the request"],
+        ["1/3", "ABO-incompatible transfusions from wrong samples that caused serious harm or death"]
+      ],
+      "recs": ["request-1", "samp-1", "samp-2", "samp-3", "samp-4", "samp-5"],
+      "pitfalls": [
+        "Addressograph and pre-printed labels from the notes are never acceptable on a transfusion sample. Bedside on-demand labels are the only printed exception.",
+        "'Low Hb' is not an acceptable indication on a request."
+      ],
+      "hook": "One patient, one person, one go, at the bedside.",
+      "selfTest": [
+        {
+          "q": "What information must be on a pre-transfusion sample tube (2C)?",
+          "a": "Core identifiers (first name, last name, DOB, unique ID number), date and time taken, and the ID of the staff member who took it."
+        },
+        {
+          "q": "When is a second (group check) sample recommended?",
+          "a": "For first-time patients, to confirm the ABO group before transfusion, unless secure electronic ID is in place, and only where it does not delay urgent transfusion."
+        },
+        {
+          "q": "Why must anti-D in the last 12 weeks be declared on a request?",
+          "a": "Passive anti-D can be detected in the antibody screen and must be distinguished from immune anti-D."
+        }
+      ]
+    },
+    {
+      "id": "admin-collection-storage",
+      "name": "Collection, return and time out of temperature control",
+      "pages": [8, 9, 10, 17, 18],
+      "why": "Collecting the wrong unit is a major source of error, and the JPAC time limits (30 min, 60 min, 4 h) are classic exam numbers.",
+      "keyPoints": [
+        "Before collection: the patient has an **ID band**, the reason and consent are documented, the transfusion is **authorised**, there is **patent IV access**, enough staff, and **baseline observations done and satisfactory**.",
+        "Collection is a **BSQR-regulated** step: only trained, competent, designated staff. Use **authorised documentation with verified core identifiers** and check it against the **laboratory label** on the pack, plus component type and expiry. Record **who collected it and when**.",
+        "**Telephone requests** to collect blood only after a **formal risk assessment**. Collect **one unit for one patient at a time** unless rapid large-volume transfusion is needed or a validated transport box is used.",
+        "**Emergency group O** red cells: controlled and documented issue, the **laboratory told immediately**, and stored **separately** from patient-labelled units.",
+        "**Red cells (JPAC):** keep time out of 2–6 °C storage **under 30 min**. If **30–60 min**, the unit is not returned to the issue fridge but **quarantined for at least 6 h** before reissue, and a unit may have **no more than three** such excursions. Over 60 min, it cannot be reissued.",
+        "**Standard FFP** once thawed: use within **4 h at 20–24 °C**, **24 h at 2–6 °C**, or **120 h at 2–6 °C** only for unexpected **major bleeding** (labile factors fall). Thawed FFP may go back into 2–6 °C storage **once only if out for under 30 min**, and must be finished within **4 h of issue**.",
+        "**SD-FFP (Octaplas)** after thawing: **24 h at 2–8 °C** or **8 h at room temperature**.",
+        "**Cryoprecipitate** cannot be refrigerated after thawing: use **within 4 h**.",
+        "**Platelets:** stored at **20–24 °C with agitation**. No single interruption **over 8 h**, and **no more than 24 h in total**.",
+        "**Granulocytes** are named-patient only, kept at 20–24 °C **without agitation**, and can be reissued to that patient within their life."
+      ],
+      "tables": [
+        {
+          "title": "Time limits for thawed and returned components (JPAC/BSH)",
+          "page": 9,
+          "columns": ["Component", "Rule"],
+          "rows": [
+            ["Red cells", "<30 min out: may return to stock. 30–60 min: quarantine ≥6 h, maximum 3 such excursions. Finish transfusion within 4 h of removal"],
+            ["Standard FFP (thawed)", "4 h at 20–24 °C; 24 h at 2–6 °C; 120 h at 2–6 °C only for unexpected major bleeding"],
+            ["SD-FFP (thawed)", "24 h at 2–8 °C or 8 h at room temperature"],
+            ["Cryoprecipitate (thawed)", "Use within 4 h; cannot be refrigerated"],
+            ["Platelets", "20–24 °C with agitation; interruption ≤8 h at a time, ≤24 h total"],
+            ["Granulocytes", "20–24 °C without agitation; named patient only"]
+          ]
+        }
+      ],
+      "numbers": [
+        ["30 min", "preferred maximum time out of storage for red cells before return"],
+        ["6 h", "minimum quarantine for red cells out 30–60 min"],
+        ["3", "maximum number of 30–60 min excursions per red cell unit"],
+        ["120 h", "thawed FFP at 2–6 °C, only for unexpected major bleeding"],
+        ["8 h / 24 h", "maximum single / total interruption to platelet agitation"]
+      ],
+      "recs": ["coll-1", "coll-2", "coll-3"],
+      "pitfalls": [
+        "Thawed cryoprecipitate cannot go back in the fridge. It must be used within 4 h.",
+        "The 120 h thawed FFP extension is only for unexpected major bleeding, not routine use.",
+        "Appendix 1 says hospital policy should still say 30 min, with the 30–60 min allowance handled by the laboratory."
+      ],
+      "hook": "Red cells: 30 is best, 60 needs a 6-hour rest, three strikes and out.",
+      "selfTest": [
+        {
+          "q": "A red cell unit has been out of the fridge for 45 minutes and is not needed. What happens?",
+          "a": "It is not returned to the issue fridge. It is quarantined in secure storage for at least 6 h to return to 2–6 °C before reissue, and no unit may have more than three such excursions."
+        },
+        {
+          "q": "How long can thawed standard FFP be kept at 2–6 °C?",
+          "a": "24 h, or up to 120 h only for patients with unexpected major bleeding where delay would be harmful."
+        },
+        {
+          "q": "What checks must be done before blood is collected?",
+          "a": "ID band on, reason and consent documented, transfusion authorised, patent IV access, enough staff, and baseline observations done and satisfactory."
+        }
+      ]
+    },
+    {
+      "id": "admin-bedside",
+      "name": "Bedside check, equipment, warmers and rates",
+      "pages": [10, 11, 12, 13],
+      "why": "Failing to do the bedside identity check properly is the final barrier to a wrong blood transfusion, and the practical rules (giving sets, warmers, drugs, 4 h) are commonly tested.",
+      "keyPoints": [
+        "Only trained, competent, designated **registered regulated HCPs** administer. There must be enough staff to monitor and manage reactions, including **anaphylaxis**, and resuscitation facilities.",
+        "**Night transfusions** proceed only with a **clear clinical indication** and enough staff, because errors are more likely at night. Otherwise consider deferring to the next day.",
+        "There is **no evidence that two-person checking is safer** than one. If local policy uses two, each must check **independently**.",
+        "The **final administration check** is done **next to the patient** (not at the nurses' station) by the person giving it. If interrupted, **restart the whole check**. The **compatibility report form and clinical notes are not part of the final bedside ID check**.",
+        "**Patient checks:** ID band on; patient states name and DOB; band matches the **written authorisation** and the **laboratory label** on the pack.",
+        "**Component checks:** type matches the authorisation and **special requirements are met**; **donation number and group** match the laboratory label; group is appropriate; **expiry** (midnight on the date shown unless a time is given); inspect for leaks, **unusual colour, turbidity or clumping**.",
+        "**Equipment:** a CE-marked transfusion set, changed **at least every 12 h**. Red cells and plasma can share a set. Use a **new set for platelets** or before another infusion. Intraosseous use is allowed.",
+        "**Blood warmers:** for **clinically significant cold agglutinins**, **major haemorrhage** and **adults having surgery** (NICE). There is no evidence that warming platelets or FFP is harmful.",
+        "**Drugs must never be added to a component bag.** Avoid giving IV fluids or drugs through the same line (calcium antagonises citrate and causes clots). A separate lumen of a multi-lumen central line is generally safe. Desferrioxamine may share the **cannula but not the line**.",
+        "**Priming or flushing the set with saline is not necessary**. If done, use only **0.9% sodium chloride**.",
+        "**Rates (adults):** red cells usually **90–120 min per unit**; platelets **30–60 min per adult dose**; FFP and cryoprecipitate **10–20 mL/kg/h**. Faster rates may cause more acute reactions.",
+        "**Every component should be completed within 4 h of removal from temperature-controlled storage** (2B), to limit bacterial growth. For slow neonatal transfusions, allow **no more than 30 min from removal to start**, so the total is **no more than 4.5 h**. Non-bleeding neonates now usually get **15 mL/kg**.",
+        "Emergency O red cells still need a **pre-administration check**, and the laboratory must be given the patient details as soon as possible for **traceability (30 years)**."
+      ],
+      "tables": [
+        {
+          "title": "Table 3: Blood component administration rates (adults)",
+          "page": 13,
+          "columns": ["Component", "Typical rate", "Note"],
+          "rows": [
+            ["Red cells", "90–120 min per unit", "Faster in major haemorrhage; slower if poorly tolerant of volume"],
+            ["Platelets", "30–60 min per adult therapeutic dose", "Complete within 4 h of removal from storage"],
+            ["FFP", "10–20 mL/kg/h", "Rapid if replacing factors in major haemorrhage"],
+            ["Cryoprecipitate", "10–20 mL/kg/h", "Complete within 4 h of removal from storage"]
+          ]
+        }
+      ],
+      "numbers": [
+        ["12 h", "minimum frequency of changing the administration set"],
+        ["4 h", "complete transfusion after removal from controlled storage (2B)"],
+        ["4.5 h", "absolute maximum out of storage (30 min to start + 4 h transfusion)"],
+        ["90–120 min", "typical red cell unit"],
+        ["15 mL/kg", "usual neonatal top-up volume (maximum 20 mL/kg)"]
+      ],
+      "recs": ["admin-1", "admin-2", "admin-3", "admin-4", "admin-5", "admin-6"],
+      "pitfalls": [
+        "The compatibility report form must not be used for the bedside identity check.",
+        "Two-person checking is not proven safer. If used, the checks must be independent.",
+        "Saline flushing is not required, and drugs are never added to the bag."
+      ],
+      "hook": "Check at the bed, start straight away, finish in 4.",
+      "selfTest": [
+        {
+          "q": "When should a blood warmer be used?",
+          "a": "For clinically significant cold agglutinins, in major haemorrhage, and in adults having elective or emergency surgery."
+        },
+        {
+          "q": "When must a new giving set be used?",
+          "a": "At least every 12 h, for platelets, and before another infusion follows the transfusion."
+        },
+        {
+          "q": "What is the typical infusion time for a unit of red cells in a stable adult?",
+          "a": "90–120 minutes, completed within 4 h of removal from controlled storage."
+        }
+      ]
+    },
+    {
+      "id": "admin-monitoring",
+      "name": "Monitoring, completion and discharge",
+      "pages": [13, 14, 15],
+      "why": "Most serious reactions start early in the unit, and the minimum observation schedule (before, 15 min, after) is a standard exam question.",
+      "keyPoints": [
+        "**Pulse, BP, temperature and respiratory rate** for **every unit**: **before** (within **60 min** of starting), **15 min after the start**, and **after** (within **60 min** of finishing). Watch the patient visually throughout.",
+        "**Respiratory rate** is included because **dyspnoea and tachypnoea are early signs of serious reactions** (also a NICE recommendation).",
+        "Extra observations (**oxygen saturation, urine output, fluid balance**) as indicated, especially for anyone at **TACO risk**. TACO can follow a **single unit** at any age.",
+        "Transfusion observations must be **distinguishable from routine observations** in the record.",
+        "Tell patients to report shivering, rash, flushing, breathlessness, pain at the site or loin pain, and symptoms in the **24 h after** transfusion, plus **delayed haemolysis** symptoms. Give day-case patients a **contact card**.",
+        "Take extra care with patients who cannot report symptoms (unconscious, confused, very young) and in neonates, where reactions are subtle.",
+        "**Completion:** record when each unit finished and **whether it worked** (increment or symptoms) and any reaction. Dispose of the empty pack and set as clinical waste if uneventful.",
+        "If other IV fluids follow, use a **new administration set**.",
+        "**On discharge, tell the GP** that the patient was transfused (SaBTO)."
+      ],
+      "numbers": [
+        ["≤60 min", "before start: pre-transfusion observations"],
+        ["15 min", "after the start of each unit"],
+        ["≤60 min", "after the end: post-transfusion observations"],
+        ["24 h", "window in which patients should report symptoms"]
+      ],
+      "recs": ["mon-1", "mon-2", "mon-3", "comp-1", "comp-2", "comp-3", "research-1"],
+      "pitfalls": [
+        "Observations are needed for every unit, not just the first.",
+        "Respiratory rate is part of the minimum set. Leaving it out misses early TACO and TRALI."
+      ],
+      "hook": "Before, Fifteen, After, for every bag.",
+      "selfTest": [
+        {
+          "q": "What is the minimum observation schedule for each unit transfused (2B)?",
+          "a": "P, BP, T and RR within 60 min before the start, at 15 min after the start, and within 60 min after the end, plus visual monitoring throughout."
+        },
+        {
+          "q": "What should be documented at completion?",
+          "a": "The date and time each unit finished, whether it achieved the desired effect, and any reaction. The GP is informed at discharge."
+        }
+      ]
+    }
+  ]
+}

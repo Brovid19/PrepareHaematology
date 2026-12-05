@@ -808,5 +808,256 @@
     "topicId": "pv-risk-stratification",
     "guidelineSection": "Thrombosis and bleeding risk; Recommendations: management options for all PV",
     "evidenceGrade": "Grade 1B"
+  },
+  {
+    "id": "q_admin_01",
+    "type": "MCQ",
+    "title": "Robinson 2017: Observations During Transfusion",
+    "stem": "A 74-year-old man with heart failure is having a unit of red cells on a medical ward. According to the 2017 BSH guideline on the administration of blood components, which is the minimum observation schedule for this unit?",
+    "options": [
+      "Pulse, BP, temperature and respiratory rate within 60 min before starting, 15 min after the start, and within 60 min after the end, with visual monitoring throughout",
+      "Pulse and temperature at the start and end of the transfusion only",
+      "Observations every 15 minutes throughout the whole unit",
+      "Pulse, BP and temperature at 15 minutes for the first unit only",
+      "Oxygen saturation and respiratory rate hourly; other observations are optional"
+    ],
+    "correctIndex": 0,
+    "rationale": "The guideline (Grade 2B) requires pulse, blood pressure, temperature and respiratory rate for every unit: before (no more than 60 min before the start), 15 min after the start, and after (no more than 60 min after the end), plus regular visual monitoring. Respiratory rate is included because dyspnoea and tachypnoea are early features of serious reactions. This patient is at TACO risk, so fluid balance and SpO2 should also be recorded.",
+    "sourceResourceId": "bsh_administration_blood_components_2017",
+    "topicId": "admin-monitoring",
+    "recId": "mon-1",
+    "guidelineSection": "Monitoring the patient",
+    "evidenceGrade": "Grade 2B",
+    "domain": "Transfusion Medicine"
+  },
+  {
+    "id": "q_admin_02",
+    "type": "MCQ",
+    "title": "Robinson 2017: Thawed Plasma Components",
+    "stem": "A unit of standard FFP was thawed for a patient whose procedure has been delayed. It has been kept at 2–6 °C. The patient does not have major bleeding. According to the guidance cited in the 2017 BSH administration guideline, what is the maximum storage time after thawing?",
+    "options": [
+      "4 hours",
+      "24 hours",
+      "120 hours",
+      "8 hours",
+      "7 days"
+    ],
+    "correctIndex": 1,
+    "rationale": "Thawed standard FFP may be kept 4 h at 20–24 °C or 24 h at 2–6 °C. Storage for up to 120 h at 2–6 °C is allowed only for patients with unexpected major bleeding (e.g. trauma) where delay would be harmful, accepting a fall in labile factors. Thawed SD-FFP keeps 24 h at 2–8 °C or 8 h at room temperature; thawed cryoprecipitate must be used within 4 h.",
+    "sourceResourceId": "bsh_administration_blood_components_2017",
+    "topicId": "admin-collection-storage",
+    "guidelineSection": "Return of blood components: frozen plasma components",
+    "evidenceGrade": "JPAC/BSH guidance",
+    "domain": "Transfusion Medicine"
+  },
+  {
+    "id": "q_admin_03",
+    "type": "MCQ",
+    "title": "Robinson 2017: Pre-Transfusion Sample Labelling",
+    "stem": "A phlebotomist on a busy ward takes a group and screen sample. Which labelling practice is acceptable under the 2017 BSH guideline?",
+    "options": [
+      "A label printed on demand next to the patient and attached immediately by the person who took the sample",
+      "An addressograph label from the patient's notes attached at the bedside",
+      "A tube pre-labelled at the nurses' station before phlebotomy to save time",
+      "A tube labelled later by the ward clerk from the request form",
+      "Any label, provided a second person countersigns the request form"
+    ],
+    "correctIndex": 0,
+    "rationale": "Sampling and labelling must be one continuous, uninterrupted event at the bedside involving one patient and one member of staff (1C). Tubes are hand-labelled at the bedside by the person who took the sample; the only exception is a label printed on demand next to the patient and attached immediately (1C). Pre-labelled tubes and addressograph labels must never be used.",
+    "sourceResourceId": "bsh_administration_blood_components_2017",
+    "topicId": "admin-request-sampling",
+    "recId": "samp-3",
+    "guidelineSection": "Pre-transfusion blood sampling",
+    "evidenceGrade": "Grade 1C",
+    "domain": "Transfusion Medicine"
+  },
+  {
+    "id": "q_atr_01",
+    "type": "MCQ",
+    "title": "Soutar 2023: Anaphylaxis in a Thrombocytopenic Patient",
+    "stem": "Ten minutes into a platelet transfusion, a 55-year-old woman with AML (platelets 8 × 10⁹/L) develops stridor, facial swelling, widespread urticaria and a BP of 70/40 mmHg. The transfusion is stopped. What is the most appropriate next step according to the 2023 BSH guideline?",
+    "options": [
+      "Intramuscular adrenaline 500 µg (0.5 mL of 1:1000) into the anterolateral thigh",
+      "IV hydrocortisone 200 mg alone, as IM injection is contraindicated by thrombocytopenia",
+      "Restart the transfusion more slowly with chlorphenamine cover",
+      "Wait for mast cell tryptase and IgA levels before giving adrenaline",
+      "IV adrenaline 1 mg bolus given by the ward nurse"
+    ],
+    "correctIndex": 0,
+    "rationale": "This is anaphylaxis with airway involvement. Anaphylaxis should be treated with IM adrenaline, and patients who are thrombocytopenic or have deranged coagulation should also receive IM adrenaline (1A). The adult dose is 0.5 mL of 1:1000 (500 µg), repeated every 5 min if needed. IV adrenaline should only be given by expert practitioners. Steroids have no role in acute symptoms. Treatment should never wait for investigations (1C).",
+    "sourceResourceId": "bsh_acute_transfusion_reactions_2023",
+    "topicId": "atr-severe",
+    "recId": "mgmt-2",
+    "guidelineSection": "Shock/severe hypotension associated with wheeze or stridor",
+    "evidenceGrade": "Grade 1A",
+    "domain": "Transfusion Medicine"
+  },
+  {
+    "id": "q_atr_02",
+    "type": "MCQ",
+    "title": "Soutar 2023: Recurrent Febrile Reactions",
+    "stem": "A man with myelodysplasia on regular red cell transfusions has had three febrile non-haemolytic reactions (fever 38.6 °C with mild rigors), each fully investigated. What does the 2023 BSH guideline recommend first?",
+    "options": [
+      "A trial of oral paracetamol given 1 h before the reaction is expected",
+      "Routine hydrocortisone and chlorphenamine before every transfusion",
+      "HLA-matched red cells",
+      "Irradiated components",
+      "Stop transfusing and rely on erythropoietin alone"
+    ],
+    "correctIndex": 0,
+    "rationale": "For recurrent febrile reactions the guideline recommends a trial of oral paracetamol 1 h before the reaction is anticipated (or NSAIDs if chills or rigors predominate, weighing risks). If moderate or severe reactions continue despite premedication, try washed red cells and platelets. There is no role for prophylactic antihistamine or corticosteroids without allergic symptoms (2C). HLA-matched components are only needed for platelet refractoriness.",
+    "sourceResourceId": "bsh_acute_transfusion_reactions_2023",
+    "topicId": "atr-recurrent",
+    "recId": "rep-1",
+    "guidelineSection": "Management of patients with repeated reactions",
+    "evidenceGrade": "Grade 2C",
+    "domain": "Transfusion Medicine"
+  },
+  {
+    "id": "q_atr_03",
+    "type": "MCQ",
+    "title": "Soutar 2023: Investigating Post-Transfusion Dyspnoea",
+    "stem": "Two hours after two units of red cells, an 82-year-old woman becomes breathless with SpO2 88% on air, raised BP and bilateral crackles. There is no rash or wheeze. Which investigation does the guideline specifically recommend to help classify this pulmonary complication?",
+    "options": [
+      "Echocardiography and pre- and post-transfusion NT-proBNP",
+      "Testing the patient for HLA and HNA antibodies",
+      "Serum IgA level",
+      "Repeat crossmatch with direct antiglobulin test only",
+      "Serial mast cell tryptase at 0, 1–2 and 24 h"
+    ],
+    "correctIndex": 0,
+    "rationale": "Patients with respiratory symptoms not caused by anaphylaxis or allergy should have investigations for left atrial hypertension, such as echocardiography and pre- and post-transfusion NT-proBNP, to help distinguish the type of pulmonary complication (e.g. TACO vs TRALI) (2B), plus a chest X-ray. HLA, HPA or HNA antibody testing of the patient is not indicated without refractoriness or acute cytopenia (1B). Tryptase is for suspected anaphylaxis.",
+    "sourceResourceId": "bsh_acute_transfusion_reactions_2023",
+    "topicId": "atr-investigation",
+    "recId": "inv-5",
+    "guidelineSection": "Table 1: Investigation of moderate or severe ATRs",
+    "evidenceGrade": "Grade 2B",
+    "domain": "Transfusion Medicine"
+  },
+  {
+    "id": "q_aph_01",
+    "type": "MCQ",
+    "title": "Howell 2025: Replacement Fluid in Plasma Exchange",
+    "stem": "A patient with anti-GBM disease is starting plasma exchange. A renal biopsy was done 12 hours ago. According to the 2025 BSH apheresis guideline, which approach is most appropriate?",
+    "options": [
+      "Avoid exchange for 24 h after the biopsy; then use albumin with FFP for the last litre, keeping fibrinogen above 1.0 g/L",
+      "Use SD-FFP as the sole replacement fluid, as for TTP",
+      "Use 0.9% saline as the sole replacement fluid to avoid blood products",
+      "Exchange immediately with albumin only; fibrinogen does not need monitoring",
+      "Plasma exchange is not indicated in anti-GBM disease"
+    ],
+    "correctIndex": 0,
+    "rationale": "Table 1 advises avoiding plasma exchange for 24 h after renal biopsy, then using 4.5–5% albumin with FFP considered for the last litre if there is pulmonary haemorrhage or recent biopsy. Patients at significant bleeding risk should have fibrinogen kept above 1.0 g/L, using FFP as partial replacement or cryoprecipitate after exchange (2C), and coagulation including fibrinogen should be monitored (1B). SD-FFP as sole fluid is for TTP and related TMAs. Anti-GBM disease is ASFA Category I (unless already dialysis-dependent without pulmonary haemorrhage).",
+    "sourceResourceId": "bsh_apheresis_2025",
+    "topicId": "aph-pe-fluids",
+    "recId": "rf-5",
+    "guidelineSection": "Replacement fluid; Table 1",
+    "evidenceGrade": "Grade 2C",
+    "domain": "Transfusion Medicine"
+  },
+  {
+    "id": "q_aph_02",
+    "type": "MCQ",
+    "title": "Howell 2025: Mobilising an Allogeneic Donor",
+    "stem": "A healthy sibling donor is to give peripheral blood stem cells for allogeneic transplant. Outside a research study, how should the donor be mobilised?",
+    "options": [
+      "G-CSF alone, 10 µg/kg/day for 4 days, with apheresis from day 5",
+      "Cyclophosphamide plus G-CSF, with apheresis at white cell recovery",
+      "Plerixafor alone on the day before collection",
+      "G-CSF 5 µg/kg/day until the peripheral CD34+ count exceeds 50/µL",
+      "No mobilisation: an unstimulated mononuclear cell collection"
+    ],
+    "correctIndex": 0,
+    "rationale": "Allogeneic HPC-A donors should be mobilised with G-CSF alone at 10 µg/kg/day for 4 days, with apheresis from day 5 onwards, unless in an ethics-approved study (1A). Biosimilar G-CSF may now be used. Chemo-mobilisation is only for autologous patients. Unstimulated collections are used for donor lymphocytes and ATMP (e.g. CAR-T) starting material.",
+    "sourceResourceId": "bsh_apheresis_2025",
+    "topicId": "aph-hpc-collection",
+    "recId": "hpc-1",
+    "guidelineSection": "CTP collection by apheresis",
+    "evidenceGrade": "Grade 1A",
+    "domain": "Transfusion Medicine"
+  },
+  {
+    "id": "q_aph_03",
+    "type": "MCQ",
+    "title": "Howell 2025: Red Cell Exchange in Sickle Cell Disease",
+    "stem": "An adult with HbSS is starting a regular automated red cell exchange programme for secondary stroke prevention. Which red cell specification does the 2025 BSH apheresis guideline recommend?",
+    "options": [
+      "Rh (C, c, D, E, e) and K compatible, negative for clinically significant antibodies, and sickle test negative",
+      "ABO-compatible only; extended matching is unnecessary",
+      "Fully genotype-matched across all blood group systems for every patient",
+      "Irradiated and CMV-negative red cells are the key requirement",
+      "Washed red cells to reduce iron loading"
+    ],
+    "correctIndex": 0,
+    "rationale": "For erythrocytapheresis in SCD, red cells should be Rh c, C, D, e, E and K compatible (1B) and negative for clinically significant antibodies, and sickle test (HbS) negative (1C). Wider antigen matching may reduce alloimmunisation but the evidence on who benefits is incomplete. Automated exchange is preferred for chronic programmes partly because it causes less iron loading (1B).",
+    "sourceResourceId": "bsh_apheresis_2025",
+    "topicId": "aph-red-cell-exchange",
+    "recId": "rbc-4",
+    "guidelineSection": "Technical aspects of erythrocytapheresis",
+    "evidenceGrade": "Grades 1B/1C",
+    "domain": "Transfusion Medicine"
+  },
+  {
+    "id": "q_lims_01",
+    "type": "MCQ",
+    "title": "Staves 2024: Electronic Issue Eligibility",
+    "stem": "Overnight, the transfusion analyser fails and a BMS performs a manual tube group and antibody screen on a patient with no antibody history, entering the results into the LIMS by keyboard. The patient needs 2 units of red cells. According to the 2024 BSH IT guideline, which statement is correct?",
+    "options": [
+      "Electronic issue must not be used, because the group and screen were not transferred electronically from automation",
+      "Electronic issue is acceptable if a second BMS checks the keyboard entry",
+      "Electronic issue is acceptable because the patient has no antibody history",
+      "Remote electronic issue may be used instead of electronic issue",
+      "Electronic issue is acceptable if the patient has a historical group on record"
+    ],
+    "correctIndex": 0,
+    "rationale": "EI must not be used during LIMS downtime, when group or screen results have not been transferred electronically from automation to the LIMS, with units not entered into stock electronically, or when automated results have been manually edited. EI and remote EI should only be used if all criteria are met (2B). A serological crossmatch is needed here.",
+    "sourceResourceId": "bsh_transfusion_it_systems_2024",
+    "topicId": "lims-issue",
+    "recId": "ops-2",
+    "guidelineSection": "Electronic issue without serological crossmatch",
+    "evidenceGrade": "Grade 2B",
+    "domain": "Transfusion Medicine"
+  },
+  {
+    "id": "q_lims_02",
+    "type": "MCQ",
+    "title": "Staves 2024: External Record Merges",
+    "stem": "The hospital's PAS team merges two records for the same patient. One record holds an anti-K and a requirement for irradiated components. What does the 2024 BSH guideline require?",
+    "options": [
+      "External merges must not automatically update the LIMS; the laboratory should be alerted and verify the merge so traceability and special requirements are kept",
+      "The LIMS should accept the PAS merge automatically to avoid duplicate records",
+      "The older LIMS record should be deleted to prevent confusion",
+      "Merging is never permitted once a patient has transfusion history",
+      "The merge can be undone at any time without risk, so no checks are needed"
+    ],
+    "correctIndex": 0,
+    "rationale": "External systems must not be able to update LIMS demographics or merge LIMS records directly (2B). The LIMS should recognise an external merge and alert transfusion staff, who verify it. Before any merge the LIMS must alert to differences in group, antibodies or special requirements, and traceability must be kept (2B). Undoing a merge is high risk and needs a full audit trail.",
+    "sourceResourceId": "bsh_transfusion_it_systems_2024",
+    "topicId": "lims-stock-patient",
+    "recId": "ops-4",
+    "guidelineSection": "Merging/linking outside the LIMS",
+    "evidenceGrade": "Grade 2B",
+    "domain": "Transfusion Medicine"
+  },
+  {
+    "id": "q_lims_03",
+    "type": "MCQ",
+    "title": "Staves 2024: Remote Electronic Issue",
+    "stem": "A theatre blood fridge is run as a remote electronic issue site under LIMS control. Which patient group may have red cells issued from it?",
+    "options": [
+      "Patients determined by the LIMS to be eligible for electronic issue",
+      "Any patient with a valid group and screen, including those with antibodies",
+      "Only patients needing irradiated components",
+      "Any patient, provided two staff check the unit at the fridge",
+      "Patients whose samples were tested manually during analyser downtime"
+    ],
+    "correctIndex": 0,
+    "rationale": "Remote electronic issue of red cells must only be used for patients determined as eligible for electronic issue, controlled by the LIMS. The user must be positively identified, the LIMS verifies the request and special requirements, units are scanned and labelled, and alarms sound if the wrong unit is taken. It must not be used if the LIMS interface fails. Each organisation decides whether patients with special requirements can use it.",
+    "sourceResourceId": "bsh_transfusion_it_systems_2024",
+    "topicId": "lims-issue",
+    "recId": "ops-2",
+    "guidelineSection": "Remote electronic issue",
+    "evidenceGrade": "Grade 2B",
+    "domain": "Transfusion Medicine"
   }
 ]

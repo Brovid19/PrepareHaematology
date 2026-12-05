@@ -1,0 +1,301 @@
+{
+  "guideline": {
+    "id": "bsh_transfusion_it_systems_2024",
+    "title": "Guidelines for the specification, implementation and management of IT systems in hospital transfusion laboratories: A British Society for Haematology Guideline",
+    "issuingBody": "British Society for Haematology",
+    "year": 2024,
+    "category": "Transfusion Medicine",
+    "order": 40,
+    "citation": "Staves J, Ashford P, Bullock T, Coates T, Lodge L, Patel N, et al. Transfus Med. 2024;34(2):83–111.",
+    "url": "https://doi.org/10.1111/tme.13027",
+    "isVerified": true,
+    "pdf": "TME_2024_Staves_IT_systems_in_transfusion_laboratories.pdf",
+    "overview": "Updates the 2014 guideline. It helps hospital transfusion laboratories procure, validate and run their **Laboratory Information Management System (LIMS)**, the hub of transfusion IT, and the systems that interface with it. Five sections: **operational use** (stock, patient records and merging, requests and Order Comms, testing, component selection, electronic and remote issue, labelling, reporting); **electronic blood management (tracking) systems**; **final fate recording**; **information management** (30-year traceability, data and audit); and **system management** (security, business continuity, data integrity, back-up, change control, audit trails). Procurement and implementation are in Appendix I. New since 2014: IT as an **in vitro diagnostic medical device / software as a medical device**, infrastructure environments, data integrity and data protection law, **clinical decision support**, **red cell genotyping** data, business continuity and audit data. Most recommendations are **2B**, from expert opinion and SHOT."
+  },
+  "recommendations": [
+    {"id": "sum-1", "group": "Summary of recommendations", "grade": "2B", "page": 4, "text": "Any change to an IT system must be managed through a formal change control process, risk assessment and appropriate validation effort"},
+    {"id": "sum-2", "group": "Summary of recommendations", "grade": "2B", "page": 4, "text": "Adequate control and resources are required for any IT project"},
+    {"id": "sum-3", "group": "Summary of recommendations", "grade": "2B", "page": 4, "text": "Electronic transfer of data with the use of control and coded data entry will reduce risks to patient safety"},
+    {"id": "sum-4", "group": "Summary of recommendations", "grade": "2B", "page": 4, "text": "Patient identification is critical across all IT systems and merging of patient data must ensure traceability is retained"},
+    {"id": "ops-1", "group": "Operational use of IT systems", "grade": "2B", "page": 15, "text": "Electronic transfer of data is recommended to ensure patient safety"},
+    {"id": "ops-2", "group": "Operational use of IT systems", "grade": "2B", "page": 15, "text": "Electronic issue and remote electronic issue should only be used if all criteria identified in the relevant sections in these guidelines are met"},
+    {"id": "ops-3", "group": "Operational use of IT systems", "grade": "2B", "page": 15, "text": "The IT system should use configurable logic rules to support good transfusion practice (based on current guidance). These should also control the issue of components where patients have special requirements"},
+    {"id": "ops-4", "group": "Operational use of IT systems", "grade": "2B", "page": 15, "text": "Processes must be in place to ensure that patient identification data are consistent and accurate across all interlinked systems. Special consideration should be given to the interface between the transfusion system and external systems to ensure changes in the external systems cannot automatically update the transfusion system"},
+    {"id": "ops-5", "group": "Operational use of IT systems", "grade": "2B", "page": 15, "text": "There must be a method available to merge/link and unmerge/unlink duplicate records in a way which ensures the integrity of the transfusion record and maintains traceability"},
+    {"id": "ops-6", "group": "Operational use of IT systems", "grade": "2B", "page": 15, "text": "Wherever possible, information should be entered in a structured manner (i.e. coded) to ensure data is easily retrieved and auditable. This should include the clinical indication for transfusion"},
+    {"id": "ebms-1", "group": "Electronic blood management (tracking) systems", "grade": "1D", "page": 17, "text": "Electronic blood management (tracking) systems have proven patient safety benefits. The ongoing requirements of user support and equipment maintenance should be considered when the systems are being procured and implemented"},
+    {"id": "sys-1", "group": "System management", "grade": "2A", "page": 20, "text": "All transfusion laboratories must have an effective business continuity plan which allows safe continuation of service provision in the event of an IT system failure"},
+    {"id": "sys-2", "group": "System management", "grade": "2A", "page": 20, "text": "All IT systems including EBMS must have an appropriate backup strategy that safeguards system data and supports system recovery to minimise the time the business continuity plan needs to be in operation"},
+    {"id": "sys-3", "group": "System management", "grade": "2B", "page": 20, "text": "Any updates or amendments to the system must be controlled through the QMS using a formal change control and validation process"},
+    {"id": "sys-4", "group": "System management", "grade": "2B", "page": 20, "text": "Access and security of the system must be controlled in line with the Trust/Hospital and National IT policies and recommendations"},
+    {"id": "app-1", "group": "Appendix A: planning and implementing system change", "grade": "2B", "page": 29, "text": "A formal process of change control is essential when implementing a new IT system. All of the steps identified in section I are necessary and must be adequately resourced and change controlled"}
+  ],
+  "topics": [
+    {
+      "id": "lims-scope",
+      "name": "Scope, what changed in 2024, and recording sex",
+      "pages": [1, 2, 3, 4],
+      "why": "This is the newest transfusion IT guideline, and its definition of 'gender' and the new regulatory status of software are likely exam points.",
+      "keyPoints": [
+        "Updates the **2014** guideline (Jones et al.). Search **January 2010 to May 2023**. Formulated mainly from **expert opinion** and **SHOT** recommendations.",
+        "**LIMS is the hub** of laboratory IT. The guideline covers applications that **interface directly with the LIMS**. Blood tracking systems are covered only for interoperability. Cells and tissues are not specifically covered.",
+        "Five sections: **I operational use; II electronic blood management (tracking); III final fate; IV information management; V system management**. **Appendix I**: planning and implementing system change.",
+        "Audit IT systems against the guideline **regularly**, in line with **MHRA** guidance, with an action plan for gaps. A **gap analysis tool** is on the BSH website.",
+        "**New since 2014:** IT systems can be **in vitro diagnostic (IVD) medical devices** (software as a medical device, **SaMD**); infrastructure and **environments**; **data integrity** and data protection law; **clinical decision support** (regulated as SaMD); **red cell genotyping** data; **business continuity**; data for **audit and benchmarking**.",
+        "**'Gender' means genetic sex at birth.** Component selection depends on **childbearing potential**, to prevent **HDFN** (e.g. D-negative and K-negative red cells, anti-D prophylaxis).",
+        "Recording that a patient is **transgender** without **explicit permission** is **not legally permissible** (a protected characteristic under the **Equality Act 2010**). Suppliers can provide rules for case-by-case component selection and anti-D.",
+        "Four high-level recommendations (all **2B**): **formal change control** with risk assessment and validation; **adequate control and resources** for any IT project; **electronic, coded data transfer** reduces risk; **patient identification** is critical and merging must keep traceability."
+      ],
+      "numbers": [
+        ["2014", "previous version of the guideline"],
+        ["5", "sections of the guideline, plus Appendix I"]
+      ],
+      "recs": ["sum-1", "sum-2", "sum-3", "sum-4"],
+      "pitfalls": [
+        "'Gender' in transfusion IT means sex at birth, because selection rules protect future pregnancies from HDFN.",
+        "A LIMS that interprets results can be regulated as an IVD medical device."
+      ],
+      "hook": "Change control, coded data, correct ID: the three Cs of transfusion IT.",
+      "selfTest": [
+        {
+          "q": "What does 'gender' mean when used in this guideline, and why?",
+          "a": "The patient's sex at birth, because component selection (e.g. avoiding D-positive red cells) depends on childbearing potential to prevent HDFN."
+        },
+        {
+          "q": "Can a transfusion LIMS record that a patient is transgender?",
+          "a": "Not without the patient's explicit permission: it is a protected characteristic under the Equality Act 2010."
+        }
+      ]
+    },
+    {
+      "id": "lims-stock-patient",
+      "name": "Stock, patient records and merging duplicates",
+      "pages": [4, 5, 6, 7],
+      "why": "Duplicate and merged records cause wrong blood and missed antibodies, so the merging controls are a key safety topic.",
+      "keyPoints": [
+        "**Traceability** from source to recipient or final fate is required by the **BSQR** and EU Directive 2001/83/EC.",
+        "Minimum data for each unit: **donation number, ABO and D group, component code (with division numbers), expiry date (and time), date and time received, source**. Also antigen typing, **CMV-negative, irradiation, HbS status, high-titre anti-A/B**, volume, comments.",
+        "Must support **ISBT 128 and Codabar**, and future **2D Data Matrix** codes.",
+        "**Electronic delivery notes (EDN)**: reconcile each unit by scanning. They can carry phenotype or genotype, stored so it is **searchable** for antigen-negative selection. **HL7 FHIR** messaging is being developed.",
+        "Without EDN, **scan every barcode**. **Pre-filled fields must not be used**. **Manual keyboard entry** only as backup, and it **must prevent electronic issue** of those red cells.",
+        "**PDMPs** (plasma-derived products) are traced at batch level by the manufacturer. The LIMS should trace **each item**, e.g. with local serial numbers.",
+        "Stock functions: location tracking, transfers, **electronic de-reservation** with lists of overdue reserved units, **recall and quarantine**, and blocking unsuitable units (expired, out of temperature).",
+        "**Patient record:** demographics must be **consistent across PAS, EPR, LIMS, tracking and Order Comms**. **External systems must not be able to update LIMS demographics**. When details change, the **previous details stay linked** to old samples.",
+        "Use the **NHS number** (CHI in Scotland, H&C in Northern Ireland). Support temporary numbers for **unknown patients** (NHS Patient Safety Alert 2018).",
+        "Store full history: groups, **special requirements**, antibodies and antigens (**ISBT coded**), previous names, diagnosis, and links such as **mother–infant and partner**.",
+        "**Merging** (into one record) vs **linking** (records kept but connected; easier to undo). Only **nominated staff with passwords**, a written policy and SOPs, training, and an audit trail of both original records, time and person.",
+        "The system **must alert** if records to be merged differ in **ABO/D group, antibody or antigen profiles, or special requirements**, and the difference must be resolved by a qualified person.",
+        "**External merges** (e.g. on PAS) must not automatically merge LIMS records. The LIMS should **alert** transfusion staff. **Undoing a merge is high risk** and needs a full audit trail.",
+        "Looking up an old or non-interfaced system is a **manual look-up** that **cannot support electronic issue**. Record that it was done."
+      ],
+      "numbers": [
+        ["30 years", "retention of traceability records (BSQR)"]
+      ],
+      "recs": ["ops-4", "ops-5"],
+      "pitfalls": [
+        "Units entered by keyboard (not scanned) must be excluded from electronic issue.",
+        "A PAS merge must never silently merge transfusion records. The laboratory verifies it."
+      ],
+      "hook": "Scan, don't type. Link before you merge. Never let PAS write to the LIMS.",
+      "selfTest": [
+        {
+          "q": "What must the LIMS do before two patient records are merged?",
+          "a": "Alert if the records differ in ABO/D group, antibody or antigen profile, or special requirements. Differences must be resolved or accepted by a qualified person, with password control and a full audit trail."
+        },
+        {
+          "q": "What is the difference between merging and linking records?",
+          "a": "Merging converts records into one; linking keeps separate records but gives access to all of them. Linking is generally easier to undo."
+        }
+      ]
+    },
+    {
+      "id": "lims-requests-testing",
+      "name": "Electronic requests, samples and laboratory testing",
+      "pages": [7, 8, 9, 10, 11, 12],
+      "why": "Order Comms, bedside labelling and the rules for storing and editing results feed directly into whether electronic issue is safe.",
+      "keyPoints": [
+        "Order Comms must **not compromise positive patient ID at the bedside**. The **Transfusion Laboratory Manager** must be told about all changes to interfacing systems.",
+        "**Clinical decision support (CDS)** compares Hb with guidelines and flags special requirements such as irradiation. Improvements in appropriate ordering continued for up to **4 years**.",
+        "Good Order Comms practice: **bidirectional** with the LIMS, access only for transfusion-trained staff, special requirements captured, rules for when a sample is needed, **interface failure alerts**, demographic discrepancy alerts, rejection reasons, turnaround monitoring.",
+        "**Sample labels printed by Order Comms must be printed at the bedside** at the time of phlebotomy, with time limits and locks. Printing labels away from the bedside **must be suppressed**. Electronic ID wristbands reduce errors but **do not replace positive ID**.",
+        "Prefer a unique barcoded sample number used throughout the laboratory (**'run-through labelling'**) to avoid relabelling. Record the **date and time of collection**.",
+        "Link analysers to the LIMS electronically. Manual result entry needs **double-blind entry** or a second check, **without showing historic results** on screen.",
+        "Record whether each result was **automatic or manual**, **whether edited**, date, time and audit trail. **Edited analyser results must be flagged**, because this matters for electronic issue.",
+        "**ABO/D:** derive the group from individual results. Flag any discrepancy with history (wrong sample, or a genuine change after **ABO/D-incompatible stem cell transplant**) and **investigate before issue**.",
+        "**Antibody screen:** store results per cell per technique. A positive screen should **alert** and **automatically request identification**. Classify antibodies by **clinical significance**.",
+        "**Genotype and phenotype** stored separately; cross-check for discrepancies. Suppliers should consider **extended matching algorithms** (Rh, K and beyond), but matching is guided by diagnosis, alloantibodies and transfusion dependency, **not applied to all**.",
+        "**Pregnancy:** gestation (calculated from EDD), partner phenotype, **titres or quantitation**, **anti-D dates and doses**, **cffDNA** fetal genotype; recall testing and **RAADP** prompts.",
+        "**IQC** must be linked to every test. **EQA** samples processed like patient samples but flagged.",
+        "**Auto-validation** only when results come from a **fully automated analyser**, are **unedited**, and **agree with previous results**. Otherwise a manual review."
+      ],
+      "numbers": [
+        ["4 years", "duration of continued ordering improvement after CDS"]
+      ],
+      "recs": ["ops-1", "ops-6"],
+      "pitfalls": [
+        "Order Comms labels printed away from the bedside are a wrong-blood-in-tube risk and must be suppressed.",
+        "An edited analyser result must be flagged: an edited group or screen excludes electronic issue."
+      ],
+      "hook": "Print at the bed, run one number through, flag every edit.",
+      "selfTest": [
+        {
+          "q": "When can a LIMS auto-validate transfusion results?",
+          "a": "When results come from a fully automated analyser, have not been edited, and show no discrepancy with previous results."
+        },
+        {
+          "q": "What must happen when a patient's ABO/D group differs from their historical group?",
+          "a": "The LIMS must flag it, and it must be investigated before components are issued (it may be misidentification or a genuine change after ABO/D-incompatible HSCT)."
+        }
+      ]
+    },
+    {
+      "id": "lims-issue",
+      "name": "Component selection, electronic issue and remote issue",
+      "pages": [12, 13, 14, 15],
+      "why": "The criteria that exclude electronic issue (EI) and the controls on remote issue fridges are high-yield transfusion laboratory facts.",
+      "keyPoints": [
+        "The LIMS must ensure selected components meet **all special requirements**. Overrides in emergencies need a **pre-agreed protocol and full audit trail**. **Incorrect component selection** is a common SHOT event.",
+        "Requirements come from history, the request, current testing or **demographic and clinical rules** (e.g. **haemoglobinopathy, ABO/D-incompatible HSCT**).",
+        "Red cells go by **serological crossmatch, electronic issue (EI) or emergency issue**. The LIMS **must not allow ABO-incompatible selection** or use of an **invalid sample**.",
+        "Without an authorised override the LIMS must prevent: **D-positive red cells to a D-negative female of childbearing potential**; incompatible or previously incompatible units for a patient with antibodies; **antigen-positive units** for clinically significant antibodies.",
+        "**EI must not be used:** during **LIMS downtime**; if the group or screen was **not transferred electronically** from the analyser; with units **not entered into stock electronically**; or if automated results were **manually edited**.",
+        "Validate EI **extensively** before use and after maintenance or upgrades. Ideally the LIMS tells the user **why EI is excluded**. MHRA guidance on EI applies.",
+        "**Emergency issue** must be possible: **group O D-positive red cells** and **group A high-titre-negative FFP and platelets** where appropriate, with **retrospective entry and reconciliation** and full audit trail.",
+        "**Labelling:** authorise and label **one patient at a time at one workstation**. Labels must not cover donation information. **Verify electronically** that the donation number on the compatibility tag matches the pack (scanning the same barcode twice must be detected).",
+        "**Remote electronic issue** (fridges away from the laboratory, under LIMS control): only for **EI-eligible patients**; user **positively identified**; LIMS verifies the request and **special requirements**; units scanned and labelled; **alarms** if the wrong unit is taken; an **alarmed emergency override** for group O. **Not to be used if the interface fails.**",
+        "**Reports:** state the **date of final authorisation** (EI eligibility may lapse). Issued-component reports must be **dynamic** (transfused, returned). **Correcting a report is a quality incident**: withdraw copies, inform users, follow through downstream actions, track trends."
+      ],
+      "recs": ["ops-2", "ops-3"],
+      "pitfalls": [
+        "Any manual step (keyboard stock entry, manually entered or edited group or screen, downtime) excludes electronic issue.",
+        "Emergency plasma and platelets are group A high-titre negative, not group O."
+      ],
+      "hook": "EI needs everything Electronic: results, stock, system up, nothing edited.",
+      "selfTest": [
+        {
+          "q": "List the situations in which electronic issue must not be used.",
+          "a": "LIMS downtime; group or screen results not transferred electronically from the analyser; units not entered into stock electronically; automated results that have been manually edited."
+        },
+        {
+          "q": "What components does the LIMS need to allow for emergency issue?",
+          "a": "Group O D-positive red cells, and group A high-titre-negative FFP and platelets where appropriate, with later reconciliation."
+        }
+      ]
+    },
+    {
+      "id": "lims-ebms",
+      "name": "Electronic blood tracking, bedside checks and final fate",
+      "pages": [15, 16, 17],
+      "why": "Electronic bedside checking has proven safety benefits (the only grade 1 recommendation in this guideline), and final fate traceability is a legal requirement.",
+      "keyPoints": [
+        "**Electronic blood management systems (EBMS)** extend control from the laboratory to **collection, remote issue, administration, prescription and decision support**.",
+        "General rules: **unique user ID**, training before access, **machine-readable data**, alerts where action is needed **and in the laboratory**, every transaction logged, **defined boundaries** between LIMS and EBMS, documented downtime procedures, robust back-up.",
+        "All traceability information should end up in **one system**, ideally the **LIMS**, for the legal **30 years**.",
+        "**Fridge tracking:** real-time link with the LIMS; access to **group O emergency units**; unique location codes; patient ID read electronically (ideally from the **wristband**); **electronic locks** that open only if units are available for that patient; alerts for unsuitable units; full transaction history; contingency for failure.",
+        "**Bedside tracking:** electronically captures the **wristband ID** and the unit's **donation number, component code, group and expiry**, verifies them against LIMS data, and **alerts in real time**. It **does not replace trained, competent staff**. SHOT shows it reduces transcription errors, so it **should be considered for all transfusions**.",
+        "**Electronic prescribing** ('authorisation'): minimum identifiers, component, **volume and rate**; consider indication, **consent**, prompts for **single-unit transfusion** and a **TACO assessment**. Keep it workable in ED and theatres. **CDS** should accompany it where possible.",
+        "**Final fate** must be captured for every unit: transfused, discarded, transferred or recalled. Manual entry soon after transfusion, ideally by **barcode**; otherwise **double-blind entry with check characters**.",
+        "Unused units return to the laboratory. The tracking system should **warn of cold chain breaches**, with auditable overrides."
+      ],
+      "numbers": [
+        ["30 years", "traceability retention, ideally held in the LIMS"]
+      ],
+      "recs": ["ebms-1"],
+      "pitfalls": [
+        "Bedside electronic checking supports but does not replace the trained person doing the check.",
+        "The tracking system's alerts must also reach the transfusion laboratory, not only the ward."
+      ],
+      "hook": "Scan the band, scan the bag, unlock only for the right patient.",
+      "selfTest": [
+        {
+          "q": "What must a bedside tracking system capture during pre-transfusion checks?",
+          "a": "The patient ID from the wristband, and the unit's donation number, component code, blood group and expiry, verified against LIMS data with real-time error alerts."
+        },
+        {
+          "q": "What is the grade of the recommendation on electronic blood management systems?",
+          "a": "1D: they have proven patient safety benefits, and ongoing user support and equipment maintenance must be considered at procurement."
+        }
+      ]
+    },
+    {
+      "id": "lims-information-system",
+      "name": "Information management, security, continuity and change control",
+      "pages": [17, 18, 19, 20],
+      "why": "Business continuity and back-up are the only 2A recommendations, and data integrity and audit trails come up in MHRA inspection questions.",
+      "keyPoints": [
+        "**Traceability data** kept for **30 years**: donation number, component type, supplier, date and time received, **recipient or final fate**, and its date and time. Document where it is held, how systems link, and the **audit** schedule. Update the strategy with any system change.",
+        "The LIMS must support reporting: **KPIs** (turnaround times), data for **MHRA SABRE** reports and **blood bank compliance reports**, billing, and data for **Blood Stocks Management Scheme** (England, Wales, NI), **Account for Blood** (Scotland), registries and benchmarking. Use **standard codes (e.g. SNOMED CT)**.",
+        "**Clinical data:** code the **indication and reason for transfusion**, link Hb or platelet counts to orders for audit against triggers, record **consent**, and send transfusion details to the EPR and **discharge summary**.",
+        "**Security:** **UK GDPR** and Data Protection Act 2018. A request to delete data may have to wait until the **30-year traceability period** has passed. Access by role and training; remove access promptly; **no shared or generic logins** for GxP data. Follow NHS Digital and National Cyber Security Centre guidance.",
+        "**Business continuity:** systems usually need **24/7** availability. **No single point of failure**. Plans compliant with **ISO 22301**, **tested** including the recovery phase.",
+        "**Data integrity** (MHRA GxP definition): data **complete, consistent, accurate, trustworthy and reliable** throughout its life. For example, a unit cannot be 'in stock' in the LIMS but 'issued' in the tracking system. Run integrity reviews.",
+        "**Duplicate searches** should run **automatically**, with user-defined criteria, allowance for misspellings, and **Soundex-type** matching.",
+        "**Back-up:** regular copies stored **separately**, plus a **journal** to recover data since the last back-up. Validate and test recovery: data fully retrieved, system restored to the point of failure, operations resumed.",
+        "**Change control** applies to every change, however minor, and to everyone (including hospital IT). **Vendor access must be controlled**. Keep software within the vendor support strategy.",
+        "**Audit trails:** record create, amend and delete actions with **date, time and user**, keeping the original data.",
+        "**Risk:** no IT system without a documented **risk assessment**. IT brings different risks from manual systems, not none."
+      ],
+      "numbers": [
+        ["30 years", "traceability retention, which can override a GDPR deletion request"],
+        ["ISO 22301", "business continuity management standard"],
+        ["24/7", "usual availability requirement"]
+      ],
+      "recs": ["sys-1", "sys-2", "sys-3", "sys-4"],
+      "pitfalls": [
+        "Shared or generic logins are not acceptable for systems generating or storing GxP data.",
+        "Even a 'minor' configuration change needs change control, risk assessment and the right level of validation."
+      ],
+      "hook": "Plan for failure (continuity), copy everything (back-up), change nothing without control.",
+      "selfTest": [
+        {
+          "q": "Which two recommendations in this guideline are graded 2A?",
+          "a": "Every transfusion laboratory must have an effective business continuity plan for IT failure, and all IT systems including EBMS must have an appropriate back-up strategy."
+        },
+        {
+          "q": "How does the MHRA define data integrity?",
+          "a": "The degree to which data are complete, consistent, accurate, trustworthy and reliable, maintained throughout the data lifecycle."
+        }
+      ]
+    },
+    {
+      "id": "lims-procurement",
+      "name": "Buying and implementing a new system (Appendix A)",
+      "pages": [22, 23, 24, 25, 26, 27, 28, 29],
+      "why": "Procurement steps, operational environments and implementation strategies (parallel, phased, big bang) are the kind of management detail asked in transfusion laboratory questions.",
+      "keyPoints": [
+        "**Business case:** background, benefits, options, costs, risks, **scope**, project owner and team, resources, and impact on links to other systems. IT that interprets results may be an **IVD device (Directive 98/79/EC)**.",
+        "**Project planning:** a multidisciplinary team with a project manager; **change management, risk or impact assessment** throughout (to focus validation on higher-risk areas) and defined responsibilities. Transfusion needs may differ from wider pathology.",
+        "**Process maps** of current and future processes inform the requirements.",
+        "**Operational Requirement Document (ORD)** goes to suppliers with the tender: each requirement marked **essential or desirable** (failing an essential one eliminates a bid). The **User Requirement Specification (URS)** gives detail: one numbered, testable requirement per paragraph, saying **what, not how**.",
+        "Specify interfaces and **middleware**. Decide and record whether the LIMS or the middleware interprets results (whichever does is an **IVD device**). **PAS links must never alter existing LIMS data automatically.**",
+        "**Environments:** at least **two** (live separated from validation or training). Ideal: **test, validation, live, training and disaster recovery**, each independent and version-controlled.",
+        "**Legacy data:** migrate or archive after a risk assessment. Archives must be searchable by patient, donation number and batch, with the same security, for **30 years**. Keeping operational data on an **unlinked legacy system is not acceptable**.",
+        "Before go-live: **data cleansing** (especially antibodies and special requirements) and resolving **duplicates**.",
+        "**Implementation strategies:** **parallel running** (both systems; high assurance but resource-hungry), **phased** (by function or site; each phase risk-assessed), or **big bang** (one date; needs a **fallback plan** and a defined **point of no return**).",
+        "**Validation** follows **GAMP 5**, the BSH validation guideline and ISBT guidance. **Configuration logic rules** are set by a **transfusion expert** with trained super-users. Overrides only at defined security levels, with a reason recorded.",
+        "Training: a **critical mass** trained before go-live; SOPs at least in draft first; competency signed off before live access.",
+        "**Service level agreements** with any IT provider (internal or external) whose work could affect the LIMS. **Informal user testing** before formal validation, then the system goes under change control."
+      ],
+      "numbers": [
+        ["2", "minimum number of operational environments"],
+        ["3", "implementation strategies: parallel, phased, big bang"]
+      ],
+      "recs": ["app-1"],
+      "pitfalls": [
+        "The URS says what is needed, not how to achieve it, unless the how is operationally essential.",
+        "A big bang implementation needs a fallback plan and a defined point of no return."
+      ],
+      "hook": "Case, Plan, Map, Specify, Buy, Contract, Cleanse, Go live, Validate.",
+      "selfTest": [
+        {
+          "q": "What is the minimum number of operational environments a LIMS should support, and what is ideal?",
+          "a": "At least two (live separate from validation or training). Ideally test, validation, live, training and disaster recovery."
+        },
+        {
+          "q": "Compare parallel running with big bang implementation.",
+          "a": "Parallel running puts work through both systems, giving high assurance but needing many staff. Big bang switches on a set date and needs thorough preparation, a fallback plan and a point of no return."
+        }
+      ]
+    }
+  ]
+}
