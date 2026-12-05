@@ -1,0 +1,604 @@
+{
+  "guideline": {
+    "id": "bsh_pv_2018",
+    "title": "A guideline for the diagnosis and management of polycythaemia vera. A British Society for Haematology Guideline",
+    "issuingBody": "British Society for Haematology",
+    "year": 2019,
+    "category": "Malignant Haematology",
+    "order": 5,
+    "citation": "McMullin MF, Harrison CN, Ali S, Cargo C, Chen F, Ewing J, et al. Br J Haematol. 2019;184(2):176–191. First published online 27 November 2018.",
+    "url": "https://doi.org/10.1111/bjh.15648",
+    "isVerified": true,
+    "pdf": "Br_J_Haematol_-_2019_-_McMullin_-_A_guideline_for_the_diagnosis_and_management_of_polycythaemia_vera_A_British_Society_for.pdf",
+    "overview": "Replaces the 2005 BSH guideline and its 2007 amendment. It sets out a stepwise work-up for a raised haematocrit (Hct >0·52 in men, >0·48 in women) led by peripheral blood JAK2 V617F testing, BSH diagnostic criteria for JAK2-positive and the very rare JAK2-negative PV, and risk groups based on age ≥65 and prior thrombosis. Everyone gets an Hct target of <0·45 by venesection, low dose aspirin and cardiovascular risk control. High-risk patients, and low-risk patients with specific features, also get cytoreduction: hydroxycarbamide or (pegylated) interferon first line, the other second line, and ruxolitinib for HC resistance or intolerance. An accompanying guideline covers specific situations and secondary erythrocytosis."
+  },
+  "recommendations": [
+    {
+      "id": "dx-1",
+      "group": "Diagnosis",
+      "grade": "1B",
+      "page": 7,
+      "text": "In patients with persistent, significant and unexplained erythrocytosis, testing for JAK2 V617F is recommended, using a peripheral blood sample and an assay sufficiently sensitive to detect a mutant allele burden as low as 1–3%."
+    },
+    {
+      "id": "risk-1",
+      "group": "Risk stratification",
+      "grade": "1A",
+      "page": 7,
+      "text": "Age and thrombotic history should be used to define risk groups for thrombosis in polycythaemia vera (PV)."
+    },
+    {
+      "id": "risk-2",
+      "group": "Risk stratification",
+      "grade": "1A",
+      "page": 7,
+      "text": "‘High risk’: age ≥65 years and/or prior PV-associated arterial or venous thrombosis"
+    },
+    {
+      "id": "risk-3",
+      "group": "Risk stratification",
+      "grade": "1A",
+      "page": 7,
+      "text": "‘Low risk’: age <65 years and no PV-associated thrombotic history"
+    },
+    {
+      "id": "risk-4",
+      "group": "Risk stratification",
+      "grade": "1B",
+      "page": 7,
+      "text": "Some ‘low risk patients’ may be to be considered at higher risk in the presence of cardiovascular risk factors, elevated white blood cell (WBC) count, extreme thrombocytosis or haematocrit (Hct) uncontrolled with venesection"
+    },
+    {
+      "id": "risk-5",
+      "group": "Risk stratification",
+      "grade": "2B",
+      "page": 8,
+      "text": "A number of variables including age, prior thrombosis, the presence of splenomegaly, serum lactate dehydrogenase (LDH) level, degree of reticulin staining, presence of an abnormal karyotype and JAK2 mutant allele burden may be utilised when counselling the patient on longer term prognosis including overall survival and disease transformation risk."
+    },
+    {
+      "id": "risk-6",
+      "group": "Risk stratification",
+      "grade": "2B",
+      "page": 8,
+      "text": "Deep sequencing for ‘high risk mutations’ e.g. ASXL1, SRSF2, IDH1/2 is not yet ‘standard of care’ but may be considered in selected cases where their presence may influence management."
+    },
+    {
+      "id": "all-1",
+      "group": "Management options for all PV, including low-risk patients",
+      "grade": "1A",
+      "page": 12,
+      "text": "Target haematocrit of <0·45 in all patients"
+    },
+    {
+      "id": "all-2",
+      "group": "Management options for all PV, including low-risk patients",
+      "grade": "1A",
+      "page": 12,
+      "text": "Low dose aspirin (75–100 mg) in all patients"
+    },
+    {
+      "id": "all-3",
+      "group": "Management options for all PV, including low-risk patients",
+      "grade": null,
+      "page": 12,
+      "text": "Targeted intervention to reduce cardiovascular risk factors"
+    },
+    {
+      "id": "all-4",
+      "group": "Management options for all PV, including low-risk patients",
+      "grade": "1B",
+      "page": 12,
+      "text": "Consider cytoreductive therapy in low-risk patients with: history of treated arterial hypertension, ischaemic heart disease or diabetes mellitus; persistent leucocytosis (e.g. WBC count >15 × 10⁹/l); uncontrolled haematocrit (or poor tolerability of venesection); extreme/progressive thrombocytosis (e.g. ≥1500 × 10⁹/l) and/or haemorrhagic symptoms; progressive/symptomatic splenomegaly; uncontrolled or progressive disease-related symptoms, e.g. weight loss, sweats."
+    },
+    {
+      "id": "hr-1",
+      "group": "Management options in high-risk patients",
+      "grade": "1A",
+      "page": 12,
+      "text": "First Line: hydroxycarbamide (HC) or interferon (preferably pegylated interferon)"
+    },
+    {
+      "id": "hr-2",
+      "group": "Management options in high-risk patients",
+      "grade": "1A",
+      "page": 12,
+      "text": "Second line: in patients treated with HC as first line, interferon as second line treatment, or, where treated with interferon as first line, recommend HC as second line treatment"
+    },
+    {
+      "id": "hr-3",
+      "group": "Management options in high-risk patients",
+      "grade": "1A",
+      "page": 12,
+      "text": "Consider pegylated interferon as second line in those patients who have had non-pegylated interferon first line and could not tolerate it"
+    },
+    {
+      "id": "hr-4",
+      "group": "Management options in high-risk patients",
+      "grade": "1A",
+      "page": 12,
+      "text": "Ruxolitinib second/third line in HC resistant or intolerant patients"
+    },
+    {
+      "id": "tl-1",
+      "group": "Third-line or further treatment options",
+      "grade": "1B",
+      "page": 12,
+      "text": "Busulfan or 32P or pipobroman in those with limited life expectancy."
+    },
+    {
+      "id": "tl-2",
+      "group": "Third-line or further treatment options",
+      "grade": "2C",
+      "page": 12,
+      "text": "Anagrelide in combination with HC may be helpful in those where platelet control is difficult"
+    }
+  ],
+  "topics": [
+    {
+      "id": "pv-erythrocytosis-workup",
+      "name": "Investigating an erythrocytosis",
+      "pages": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "why": "The stepwise work-up of a raised haematocrit (Figure 1) is a classic short-answer and EMQ theme: who to investigate, what goes in stage 1, and how EPO directs the next step.",
+      "keyPoints": [
+        "Investigate a **persistently raised venous haematocrit: >0·52 in men, >0·48 in women**. Hct predicts a raised red cell mass better than haemoglobin.",
+        "**Stage 1** investigations: FBC and **blood film**, renal and liver function, **serum calcium** (parathyroid tumour), **SaO₂** by pulse oximetry, carboxyhaemoglobin if smoking is suspected, **serum ferritin**, **serum EPO** and **JAK2 V617F** on peripheral blood.",
+        "Pulse oximetry is normal (unreliable) in three hypoxic causes: **carbon monoxide poisoning, high oxygen affinity haemoglobins and sleep apnoea**. An **SaO₂ <92%** is associated with an absolute erythrocytosis.",
+        "**Iron deficiency can mask PV**: it limits erythropoiesis, giving a misleadingly low Hct with hypochromic microcytosis.",
+        "EPO is typically **low in PV** and **high** in hypoxia or with exogenous or tumour EPO, but its diagnostic value is limited in the era of JAK2 testing.",
+        "**JAK2 V617F is found in over 95% of PV**, and an **exon 12** mutation in most of the rest. Peripheral blood testing is sensitive, so marrow is not needed to detect V617F.",
+        "If JAK2 V617F is negative and there is no clear secondary cause: **red cell mass** if Hct <0·60 (men) or <0·56 (women), **abdominal ultrasound**, then stratify by **EPO**. Normal or low EPO: **JAK2 exon 12** analysis and consider marrow. High EPO: look for a secondary cause, including **CT head and neck** for rare tumours.",
+        "**RCM >25% above predicted** confirms an absolute erythrocytosis. A raised Hct with normal RCM is an **apparent** erythrocytosis; normal RCM with low plasma volume is a **relative** erythrocytosis (dehydration). Neither needs further investigation.",
+        "Suspected **congenital erythrocytosis** (young onset or family history): **NGS gene panel** (EPOR, VHL, EGLN1, EPAS1, HBA1, HBA2, HBB, BPGM), which removes the need for P50 testing.",
+        "Exon 12 PV: **younger**, **higher haemoglobin**, **lower WBC and platelets**, isolated erythroid expansion. Exon 12 allele burden can differ between marrow and blood."
+      ],
+      "numbers": [
+        [
+          ">0·52 / >0·48",
+          "Hct (men / women) that triggers investigation"
+        ],
+        [
+          "≥0·60 / ≥0·56",
+          "Hct (men / women) assumed to be an absolute erythrocytosis without RCM"
+        ],
+        [
+          ">25%",
+          "RCM above predicted that confirms absolute erythrocytosis"
+        ],
+        [
+          "<92%",
+          "SaO₂ associated with absolute erythrocytosis"
+        ],
+        [
+          ">95%",
+          "PV patients with JAK2 V617F"
+        ],
+        [
+          ">12·5 × 10⁹/L",
+          "neutrophilia threshold in smokers"
+        ],
+        [
+          ">30 kg/m²",
+          "BMI that, with snoring and daytime somnolence, suggests sleep apnoea"
+        ]
+      ],
+      "tables": [
+        {
+          "title": "Table 2. Causes of erythrocytosis (selected)",
+          "page": 5,
+          "columns": [
+            "Group",
+            "Causes"
+          ],
+          "rows": [
+            [
+              "Primary congenital",
+              "EPO receptor mutations"
+            ],
+            [
+              "Primary acquired",
+              "Polycythaemia vera"
+            ],
+            [
+              "Secondary congenital",
+              "Oxygen-sensing defects (Chuvash VHL, EGLN1, EPAS1); high oxygen affinity haemoglobin; 2,3-BPG deficiency (BPGM)"
+            ],
+            [
+              "Secondary acquired: hypoxia",
+              "Chronic lung disease, right-to-left shunts, carbon monoxide, smoker’s erythrocytosis, sleep apnoea or altitude"
+            ],
+            [
+              "Secondary acquired: local renal hypoxia",
+              "Renal artery stenosis, end-stage renal disease, hydronephrosis, renal cysts"
+            ],
+            [
+              "Secondary acquired: EPO-secreting tumours",
+              "Hepatocellular carcinoma, renal cell cancer, cerebellar haemangioblastoma, parathyroid tumour, uterine leiomyoma, phaeochromocytoma, meningioma"
+            ],
+            [
+              "Secondary acquired: drugs and other",
+              "Erythropoietin, androgens, diuretics, alcohol excess, post-renal transplant erythrocytosis"
+            ],
+            [
+              "Unexplained",
+              "Idiopathic erythrocytosis"
+            ]
+          ],
+          "note": "Abridged from Table 2. Check the PDF for the full layout."
+        }
+      ],
+      "recs": [
+        "dx-1"
+      ],
+      "pitfalls": [
+        "A normal pulse oximetry reading does not exclude hypoxic erythrocytosis from carbon monoxide, a high-affinity haemoglobin or sleep apnoea.",
+        "Iron deficiency can bring the Hct below the threshold and hide PV."
+      ],
+      "hook": "Hct over 0·52 or 0·48: check JAK2 first. Negative? Measure the mass, scan the belly, then let EPO point the way.",
+      "selfTest": [
+        {
+          "q": "Which three causes of hypoxic erythrocytosis give a falsely normal pulse oximetry result?",
+          "a": "Carbon monoxide poisoning, high oxygen affinity haemoglobins and sleep apnoea."
+        },
+        {
+          "q": "How sensitive should the JAK2 V617F assay be?",
+          "a": "Sensitive enough to detect a mutant allele burden as low as 1–3%, on a peripheral blood sample (1B)."
+        }
+      ]
+    },
+    {
+      "id": "pv-diagnostic-criteria",
+      "name": "Diagnostic criteria, bone marrow and masked PV",
+      "pages": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "why": "The BSH criteria differ from WHO 2016, so knowing the BSH thresholds and the reasons is examinable.",
+      "keyPoints": [
+        "**JAK2-positive PV needs both**: A1 high Hct (**>0·52 men, >0·48 women**) or RCM >25% above predicted, and A2 a **JAK2 mutation**.",
+        "**JAK2-negative PV** is very rare. It needs **A1 to A4** (RCM >25% or Hct ≥0·60/≥0·56; no JAK2 mutation; no secondary cause; marrow consistent with PV) **plus another A or two B criteria**.",
+        "Further A criteria: **palpable splenomegaly**, **acquired genetic abnormality** (excluding BCR-ABL1). B criteria: **platelets >450**, **neutrophils >10 (non-smokers) or ≥12·5 (smokers) × 10⁹/L**, **radiological splenomegaly**, **low EPO**.",
+        "**Bone marrow biopsy is not mandatory** in uncomplicated JAK2 V617F-positive PV. Consider it with **marked splenomegaly** or **splanchnic vein thrombosis**, to assess baseline **fibrosis**, or as a baseline if a long disease course is likely.",
+        "PV presents at a **median age of 60** with a slight male predominance. All new PV patients should be **discussed at an MDT**.",
+        "**Masked PV**: an Hct threshold of 0·52 misses about **20% of men** with a raised RCM. With JAK2 V617F and a **borderline Hct (especially men 0·48 to 0·52)**, consider an **RCM study** or, pragmatically, manage with the PV Hct target.",
+        "Hct is a **poor surrogate for RCM after splanchnic vein thrombosis**; manage these high-risk patients with standard targets. Use **gestation-specific ranges** in pregnancy.",
+        "**Allele burden** is higher in PV than ET but has no validated diagnostic threshold, so it is **not recommended routinely**. A low allele burden (**<1–3%**) needs clinical context, exclusion of other causes and a **repeat test within 3–6 months**.",
+        "Other mutations (TET2, DNMT3A) are **not disease-specific** and occur in healthy people, so they are of limited diagnostic use in isolation. An acquired **SH2B3 (LNK)** mutation or an abnormal karyotype supports JAK2-negative PV."
+      ],
+      "numbers": [
+        [
+          ">450 × 10⁹/L",
+          "platelet count (B1 criterion)"
+        ],
+        [
+          "0·48 to 0·52",
+          "borderline Hct in JAK2-positive men: consider RCM"
+        ],
+        [
+          "~20%",
+          "men with raised RCM missed by an Hct threshold of 0·52"
+        ],
+        [
+          "3–6 months",
+          "repeat a low-level JAK2 V617F result"
+        ],
+        [
+          "60 years",
+          "median age at presentation"
+        ]
+      ],
+      "tables": [
+        {
+          "title": "Table 1. BSH diagnostic criteria for PV",
+          "page": 4,
+          "columns": [
+            "Criterion",
+            "JAK2-positive PV (needs both)",
+            "JAK2-negative PV (A1 to A4 plus another A or two B)"
+          ],
+          "rows": [
+            [
+              "A1",
+              "Hct >0·52 (men) or >0·48 (women), or RCM >25% above predicted",
+              "RCM >25% above predicted, or Hct ≥0·60 (men) or ≥0·56 (women)"
+            ],
+            [
+              "A2",
+              "Mutation in JAK2",
+              "No JAK2 mutation"
+            ],
+            [
+              "A3",
+              "",
+              "No cause of secondary erythrocytosis"
+            ],
+            [
+              "A4",
+              "",
+              "Bone marrow histology consistent with PV"
+            ],
+            [
+              "A5",
+              "",
+              "Palpable splenomegaly"
+            ],
+            [
+              "A6",
+              "",
+              "Acquired genetic abnormality (excluding BCR-ABL1)"
+            ],
+            [
+              "B1 to B4",
+              "",
+              "Platelets >450 × 10⁹/L; neutrophils >10 × 10⁹/L (non-smokers) or ≥12·5 × 10⁹/L (smokers); radiological splenomegaly; low serum EPO"
+            ]
+          ],
+          "note": "JAK2-negative PV is a very rare clinical entity."
+        }
+      ],
+      "recs": [
+        "dx-1"
+      ],
+      "pitfalls": [
+        "The BSH Hct threshold for men (0·52) is higher than WHO 2016 (0·49), so it misses some raised-RCM patients.",
+        "Allele burden does not diagnose PV."
+      ],
+      "hook": "JAK2 plus a high Hct is PV. Without JAK2 it is rare and needs four A criteria plus one more.",
+      "selfTest": [
+        {
+          "q": "When is a bone marrow biopsy indicated in JAK2 V617F-positive PV?",
+          "a": "It is not mandatory. Consider it for atypical features such as marked splenomegaly or splanchnic vein thrombosis, to assess baseline fibrosis, or as a baseline where a long disease history is likely."
+        },
+        {
+          "q": "What are the B criteria for JAK2-negative PV?",
+          "a": "Platelets >450 × 10⁹/L, neutrophils >10 × 10⁹/L (non-smokers) or ≥12·5 × 10⁹/L (smokers), radiological splenomegaly, and low serum EPO."
+        }
+      ]
+    },
+    {
+      "id": "pv-risk-stratification",
+      "name": "Risk stratification and prognosis",
+      "pages": [
+        7,
+        8
+      ],
+      "why": "High versus low risk decides who gets cytoreduction, and the prognostic factors are common MCQ distractors.",
+      "keyPoints": [
+        "**High risk: age ≥65 years and/or prior PV-associated arterial or venous thrombosis.** Low risk: under 65 with no PV-associated thrombosis (1A).",
+        "From **ECLAP**, the largest prospective study: **age ≥65 and prior thrombosis** are the strongest predictors of cardiovascular events.",
+        "**WBC >15 × 10⁹/L** at baseline predicts thrombosis, especially **myocardial infarction**; on treatment, events are more frequent with **WBC >11 × 10⁹/L** and less stringent Hct control.",
+        "**Platelet count is not linked to thrombosis** in PV, but **≥1500 × 10⁹/L** brings bleeding from **acquired von Willebrand disease** and is an indication for cytoreduction.",
+        "Cardiovascular risk factors (smoking, diabetes, hypertension, hypercholesterolaemia) add to thrombotic risk; some low-risk patients may need to be treated as higher risk (1B).",
+        "Survival: age **>65** (ECLAP) or **>61** (IWG-MRT), **WBC ≥15 × 10⁹/L**, and **prior venous thrombosis** are adverse. Age **>70** was linked to leukaemia and MDS.",
+        "**Raised LDH and reticulin fibrosis** at diagnosis predict **myelofibrosis but not AML**. **JAK2 allele burden >50%** is linked to MF, but not AML or thrombosis.",
+        "Splenomegaly and an **abnormal karyotype** are adverse. About **15%** have ASXL1, SRSF2 or IDH2 mutations, with worse survival; deep sequencing is not yet standard of care (2B).",
+        "Exon 12 disease has a different phenotype but **no difference in long-term prognosis**."
+      ],
+      "numbers": [
+        [
+          "≥65 years",
+          "high-risk age threshold"
+        ],
+        [
+          ">15 × 10⁹/L",
+          "baseline WBC linked to thrombosis (especially MI)"
+        ],
+        [
+          ">11 × 10⁹/L",
+          "on-treatment WBC linked to more events"
+        ],
+        [
+          "≥1500 × 10⁹/L",
+          "extreme thrombocytosis: acquired VWD bleeding risk"
+        ],
+        [
+          ">50%",
+          "JAK2 allele burden linked to MF"
+        ],
+        [
+          "~15%",
+          "PV with ASXL1, SRSF2 or IDH2 mutations"
+        ]
+      ],
+      "recs": [
+        "risk-1",
+        "risk-2",
+        "risk-3",
+        "risk-4",
+        "risk-5",
+        "risk-6"
+      ],
+      "pitfalls": [
+        "Thrombocytosis does not raise thrombotic risk in PV; extreme counts raise bleeding risk.",
+        "LDH and reticulin predict MF, not AML."
+      ],
+      "hook": "Sixty-five or a clot makes you high risk. A huge platelet count makes you bleed, not clot.",
+      "selfTest": [
+        {
+          "q": "Define high-risk PV.",
+          "a": "Age ≥65 years and/or a prior PV-associated arterial or venous thrombosis (1A)."
+        },
+        {
+          "q": "Why does a platelet count of 1600 × 10⁹/L matter in PV?",
+          "a": "Extreme thrombocytosis (≥1500 × 10⁹/L) causes acquired von Willebrand disease and bleeding, and is an indication for cytoreduction."
+        }
+      ]
+    },
+    {
+      "id": "pv-management-all",
+      "name": "Haematocrit target, venesection and aspirin",
+      "pages": [
+        8,
+        9,
+        12
+      ],
+      "why": "The Hct <0·45 target and aspirin for everyone are the most tested PV facts, backed by CYTO-PV and ECLAP.",
+      "keyPoints": [
+        "Treatment aims: reduce **thrombosis and haemorrhage**, minimise symptoms and **transformation**, manage pregnancy and surgery, and keep **Hct <0·45** (Table 3). Mortality is mainly from **thromboembolic events**.",
+        "**CYTO-PV** (randomised): Hct **<0·45** gave significantly **lower cardiovascular death and major thrombosis** than 0·45 to 0·50. **The same target applies to men and women.**",
+        "**Venesection of 200–500 ml** at intervals suited to size and tolerance, to reach and keep Hct <0·45. This is usually enough in low-risk patients.",
+        "Needing **3 or more venesections a year on HC** is linked to higher thrombosis risk; frequent venesection suggests changing treatment.",
+        "Venesection causes **iron deficiency** (restless legs, poor concentration, fatigue, headaches). **Give iron only with extreme caution** and close count monitoring.",
+        "**ECLAP**: aspirin **100 mg** daily cut the combined thrombotic and cardiovascular death end-point by **60%** without a significant rise in major bleeding. Give **low dose aspirin (75–100 mg) to all** without a contraindication.",
+        "There is **no evidence to target WBC**, no indication to monitor **allele burden** serially, and no value in serial marrows unless progression is suspected. ELN response criteria help trials more than practice.",
+        "**Consider cytoreduction in low-risk patients** with treated hypertension, ischaemic heart disease or diabetes; **WBC >15**; uncontrolled Hct or poor venesection tolerance; **platelets ≥1500** or bleeding; progressive or symptomatic splenomegaly; or uncontrolled symptoms (1B)."
+      ],
+      "numbers": [
+        [
+          "<0·45",
+          "Hct target for all patients (CYTO-PV)"
+        ],
+        [
+          "200–500 ml",
+          "volume per venesection"
+        ],
+        [
+          "≥3 per year",
+          "venesections on HC linked to thrombosis"
+        ],
+        [
+          "75–100 mg",
+          "daily aspirin dose"
+        ],
+        [
+          "60%",
+          "fall in thrombotic events and cardiovascular death with aspirin (ECLAP)"
+        ]
+      ],
+      "recs": [
+        "all-1",
+        "all-2",
+        "all-3",
+        "all-4"
+      ],
+      "pitfalls": [
+        "There is no separate, lower Hct target for women.",
+        "Iron replacement after venesection can drive the Hct back up, so use it only with close monitoring."
+      ],
+      "hook": "Everyone: Hct under 0·45, aspirin 75 to 100, fix the cardiovascular risks. High risk adds a drug.",
+      "selfTest": [
+        {
+          "q": "Which trial validated the Hct target and what did it show?",
+          "a": "CYTO-PV: Hct <0·45 gave significantly lower rates of cardiovascular death and major thrombosis than 0·45 to 0·50."
+        },
+        {
+          "q": "Name four reasons to consider cytoreduction in a low-risk patient.",
+          "a": "Any of: treated hypertension, ischaemic heart disease or diabetes; persistent WBC >15 × 10⁹/L; uncontrolled Hct or poor venesection tolerance; platelets ≥1500 × 10⁹/L or bleeding; progressive or symptomatic splenomegaly; uncontrolled disease symptoms."
+        }
+      ]
+    },
+    {
+      "id": "pv-cytoreduction",
+      "name": "Cytoreductive therapy: HC, interferon, ruxolitinib and others",
+      "pages": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "why": "First, second and third-line choices, the ELN definition of HC failure and drug toxicities are favourite essay and MCQ material.",
+      "keyPoints": [
+        "**First line (high risk): hydroxycarbamide or interferon (preferably pegylated)**. Second line: switch to the other. **Ruxolitinib second or third line** for HC resistance or intolerance (1A).",
+        "**HC** inhibits **ribonucleotide reductase**. Expect **macrocytosis**; watch for **leg (perimalleolar) ulcers**, oral ulcers, actinic keratosis and **non-melanoma skin cancer**. No conclusive evidence that HC alone raises leukaemia risk.",
+        "**Stop HC 3 months before intended conception**; use adequate contraception.",
+        "**Interferon-α** is **anti-clonal** (molecular and histological remissions), helps **pruritus**, and has **no leukaemogenic effect**. Side effects: **flu-like symptoms, mood change**, thyroid and autoimmune disease, so **monitor thyroid function**.",
+        "**PEG-IFN-α-2a**: complete responses **70–95%**, complete molecular remission **14–24%**, discontinuation only **8–10%**. **Ropeginterferon**: complete haematological response **71%**, non-inferior to HC.",
+        "**Ruxolitinib** (RESPONSE): good Hct and spleen control, though only **21%** achieved both; better symptoms; side effects **anaemia, thrombocytopenia, herpes zoster**. RELIEF showed symptom and itch benefit.",
+        "**Busulfan** (2–4 mg/day, or pulsed 25–50 mg about every 6 weeks), **³²P** (single IV dose, for self-caring patients) and **pipobroman** are leukaemogenic: use only with **limited life expectancy** (1B).",
+        "**Anagrelide with HC** may help when platelets are hard to control (2C). **Imatinib is not recommended**; HDAC inhibitors need more trials."
+      ],
+      "numbers": [
+        [
+          "3 months",
+          "stop HC before conception"
+        ],
+        [
+          "70–95%",
+          "complete response with PEG-IFN-α-2a"
+        ],
+        [
+          "8–10%",
+          "PEG-IFN-α-2a discontinuation for side effects"
+        ],
+        [
+          "71%",
+          "complete haematological response with ropeginterferon"
+        ],
+        [
+          "21%",
+          "RESPONSE patients with both Hct control and spleen response"
+        ],
+        [
+          "2 g/day for 3 months",
+          "HC dose and time used to define resistance (ELN)"
+        ],
+        [
+          "10% at 3 years",
+          "leukaemic transformation with busulfan in one study"
+        ]
+      ],
+      "tables": [
+        {
+          "title": "Table 4. ELN criteria for hydroxycarbamide resistance or intolerance (any one)",
+          "page": 11,
+          "columns": [
+            "No.",
+            "Criterion"
+          ],
+          "rows": [
+            [
+              "1",
+              "Need for phlebotomy to keep Hct <0·45 after 3 months of at least 2 g/day HC"
+            ],
+            [
+              "2",
+              "Uncontrolled myeloproliferation (platelets >400 and WBC >10 × 10⁹/L) after 3 months of at least 2 g/day HC"
+            ],
+            [
+              "3",
+              "Failure to reduce massive splenomegaly (>10 cm from the costal margin) by >50%, or to relieve splenomegaly symptoms, after 3 months of at least 2 g/day HC"
+            ],
+            [
+              "4",
+              "ANC <1·0 × 10⁹/L, platelets <100 × 10⁹/L or Hb <100 g/l at the lowest HC dose needed for a complete or partial response"
+            ],
+            [
+              "5",
+              "Leg ulcers or other unacceptable non-haematological HC toxicity (mucocutaneous, gastrointestinal, pneumonitis, fever) at any dose"
+            ]
+          ],
+          "note": "Reproduced in the guideline from Barosi et al (2010)."
+        }
+      ],
+      "recs": [
+        "hr-1",
+        "hr-2",
+        "hr-3",
+        "hr-4",
+        "tl-1",
+        "tl-2"
+      ],
+      "pitfalls": [
+        "Busulfan, ³²P and pipobroman are effective but leukaemogenic: reserve them for limited life expectancy.",
+        "HC is not safe in pregnancy; interferon is the cytoreductive option to think of."
+      ],
+      "hook": "HC or interferon first, swap if it fails, ruxolitinib when HC fails, and the old alkylators only near the end of life.",
+      "selfTest": [
+        {
+          "q": "What is the first-line cytoreductive therapy for high-risk PV?",
+          "a": "Hydroxycarbamide or interferon, preferably pegylated (1A)."
+        },
+        {
+          "q": "Give two ELN criteria for HC resistance.",
+          "a": "Any two of: phlebotomy still needed to keep Hct <0·45, or platelets >400 with WBC >10 × 10⁹/L, or massive splenomegaly not reduced by >50%, after 3 months of at least 2 g/day; or cytopenias at the lowest effective dose."
+        }
+      ]
+    }
+  ]
+}

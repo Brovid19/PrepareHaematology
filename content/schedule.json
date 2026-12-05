@@ -106,7 +106,8 @@
           "source": "BSH",
           "type": "guideline",
           "url": "https://b-s-h.org.uk/guidelines/guidelines/diagnosis-and-management-of-polycythaemia-vera",
-          "minutes": 75
+          "minutes": 75,
+          "paperId": "bsh_pv_2018"
         },
         {
           "id": "modification-of-diagnostic-criteria-for-essential-thrombocyt",
