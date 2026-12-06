@@ -145,6 +145,374 @@ window.PREPARE_CONTENT = {
    "shortRef": "McMullin et al. 2019"
   },
   {
+   "id": "bsh_pv_specific_situations_2018",
+   "title": "A guideline for the management of specific situations in polycythaemia vera and secondary erythrocytosis: A British Society for Haematology Guideline",
+   "issuingBody": "British Society for Haematology",
+   "year": 2019,
+   "domain": "Malignant Haematology",
+   "practiceDomain": "Haemato-Oncology",
+   "isVerified": true,
+   "citation": "McMullin MF, Mead AJ, Ali S, Cargo C, Chen F, Ewing J, et al. Br J Haematol. 2019;184(2):161–175. First published online 13 November 2018.",
+   "pdfUrl": "/assets/aistudio/Br_J_Haematol_-_2018_-_McMullin_-_A_guideline_for_the_management_of_specific_situations_in_polycythaemia_vera_and_secondary.pdf",
+   "onlineUrl": "https://doi.org/10.1111/bjh.15647",
+   "overview": "The companion to the BSH guideline on the diagnosis and management of PV (bjh.15648), which covers work-up, risk groups and standard treatment. This one covers **specific situations in PV**: acute thrombosis and secondary prevention, **splanchnic and cerebral vein thrombosis**, haemorrhage (including **acquired von Willebrand syndrome**), surgery, **pregnancy** (Table I risk groups, Table II gestational Hct ranges) and **pruritus**. It then covers the **secondary erythrocytoses**: idiopathic, congenital (including **Chuvash polycythaemia** and high oxygen affinity haemoglobins), hypoxic lung disease and post-transplant erythrocytosis. A key theme is that **Hct targets differ by cause**: <0·45 in PV, <0·55 (or <0·45 after thrombosis) in idiopathic erythrocytosis, 0·52 in congenital erythrocytosis, 0·50–0·52 in hypoxic lung disease, and 0·50 after transplant. Literature search 2005 to February 2017; GRADE methodology; open access (CC BY-NC-ND).",
+   "recommendations": [
+    {
+     "id": "thr-1",
+     "group": "Thrombosis",
+     "grade": "1B",
+     "text": "Patients should be screened for hypertension, hyperlipidaemia, diabetes mellitus and a smoking history.",
+     "page": 3
+    },
+    {
+     "id": "thr-2",
+     "group": "Thrombosis",
+     "grade": "2C",
+     "text": "Cardiovascular risk should be assessed at baseline and annually using a validated score such as QRISK score.",
+     "page": 3
+    },
+    {
+     "id": "thr-3",
+     "group": "Thrombosis: thrombotic event",
+     "grade": "1A",
+     "text": "Treatment of acute arterial or venous thrombosis as per specialist guidelines.",
+     "page": 3
+    },
+    {
+     "id": "thr-4",
+     "group": "Thrombosis: thrombotic event",
+     "grade": "1A",
+     "text": "Institute cytoreductive therapy to optimise count control.",
+     "page": 3
+    },
+    {
+     "id": "thr-5",
+     "group": "Thrombosis: secondary prevention",
+     "grade": "2C",
+     "text": "Indefinite anticoagulation should be initiated for unprovoked venous thromboembolism dependent on bleeding risk.",
+     "page": 3
+    },
+    {
+     "id": "thr-6",
+     "group": "Thrombosis: secondary prevention",
+     "grade": "1A",
+     "text": "Cytoreduction and venesection to keep haematocrit (Hct) <0·45.",
+     "page": 3
+    },
+    {
+     "id": "svt-1",
+     "group": "Splanchnic vein thrombosis and cerebral vein thrombosis",
+     "grade": "1A",
+     "text": "Patients presenting with splanchnic vein thrombosis (SVT) not associated with local malignancy should be tested for the presence of JAK2 V617F mutation and if negative, CALR mutation.",
+     "page": 4
+    },
+    {
+     "id": "svt-2",
+     "group": "Splanchnic vein thrombosis and cerebral vein thrombosis",
+     "grade": "1B",
+     "text": "Patients with SVT should be treated with long-term anticoagulation.",
+     "page": 4
+    },
+    {
+     "id": "svt-3",
+     "group": "Splanchnic vein thrombosis and cerebral vein thrombosis",
+     "grade": "2C",
+     "text": "Patients with CVT should be treated with long-term anticoagulation.",
+     "page": 4
+    },
+    {
+     "id": "svt-4",
+     "group": "Splanchnic vein thrombosis and cerebral vein thrombosis",
+     "grade": "1A",
+     "text": "Cytoreduction and control of blood counts should be undertaken in keeping with management of high-risk polycythaemia vera.",
+     "page": 4
+    },
+    {
+     "id": "svt-5",
+     "group": "Splanchnic vein thrombosis and cerebral vein thrombosis",
+     "grade": "1B",
+     "text": "Patients should be managed in a multidisciplinary setting in conjunction with interventional radiology and hepatology.",
+     "page": 4
+    },
+    {
+     "id": "haem-1",
+     "group": "Haemorrhage",
+     "grade": "2C",
+     "text": "Screen for acquired von Willebrand syndrome (aVWS) if a bleeding history is present. If negative, then test for platelet function defect and consult a haemostasis expert.",
+     "page": 5
+    },
+    {
+     "id": "haem-2",
+     "group": "Haemorrhage",
+     "grade": "2C",
+     "text": "Be cautious with the use of anti-platelet drugs/anticoagulants in patients with extreme thrombocytosis but balance the thrombotic and bleeding history of the patient.",
+     "page": 5
+    },
+    {
+     "id": "haem-3",
+     "group": "Haemorrhage",
+     "grade": "2C",
+     "text": "Manage significant bleeding episodes with tranexamic acid and/or platelet transfusion; cease/reduce aspirin.",
+     "page": 5
+    },
+    {
+     "id": "haem-4",
+     "group": "Haemorrhage",
+     "grade": "2B",
+     "text": "Optimise cytoreductive treatment.",
+     "page": 5
+    },
+    {
+     "id": "surg-1",
+     "group": "Surgery",
+     "grade": "1B",
+     "text": "Pre-operative planning should involve a haematologist to optimise count control and individualise peri-operative plan.",
+     "page": 5
+    },
+    {
+     "id": "surg-2",
+     "group": "Surgery",
+     "grade": "1B",
+     "text": "Use standard protocols for managing antithrombotic prophylaxis.",
+     "page": 5
+    },
+    {
+     "id": "surg-3",
+     "group": "Surgery",
+     "grade": "2C",
+     "text": "If the patient has a bleeding history, screen for coagulation tests, aVWS and platelet function tests pre-operatively.",
+     "page": 5
+    },
+    {
+     "id": "preg-1",
+     "group": "Pregnancy management",
+     "grade": "1C",
+     "text": "There should be close collaborative management between obstetrician and haematologist to formulate an individualised plan for the pregnancy, delivery and postpartum period based on the previous history of thrombosis, haemorrhage and previous pregnancies.",
+     "page": 6
+    },
+    {
+     "id": "preg-2",
+     "group": "Pregnancy management",
+     "grade": "1C",
+     "text": "Avoid cytoreductive therapy (such as hydroxycarbamide and anagrelide) for a minimum of 3 months in male and female patients prior to planned conception and in the first trimester. Commence interferon if cytoreduction is required.",
+     "page": 6
+    },
+    {
+     "id": "preg-3",
+     "group": "Pregnancy management",
+     "grade": "1C",
+     "text": "Maintain Hct within the normal range for gestation.",
+     "page": 6
+    },
+    {
+     "id": "preg-4",
+     "group": "Pregnancy management",
+     "grade": "1C",
+     "text": "Consider low molecular weight heparin (LMWH) and/or interferon in addition to aspirin for high risk pregnancies (and for 6 weeks postpartum), based on individual patient discussion.",
+     "page": 6
+    },
+    {
+     "id": "preg-5",
+     "group": "Pregnancy management",
+     "grade": "1C",
+     "text": "Commence prophylactic dose LMWH for 6 weeks postpartum for standard risk pregnancies.",
+     "page": 6
+    },
+    {
+     "id": "preg-6",
+     "group": "Pregnancy management",
+     "grade": "1C",
+     "text": "Assess growth scans regularly and mean pulsatile index with uterine Doppler scans at 20 weeks. Consider escalation of treatment to include LMWH and interferon if scans are abnormal.",
+     "page": 6
+    },
+    {
+     "id": "preg-7",
+     "group": "Pregnancy management",
+     "grade": "1C",
+     "text": "The risk of continuing interferon whilst breastfeeding is permissible and should be individually considered. There are no contraindications to breastfeeding whilst taking aspirin and LMWH.",
+     "page": 6
+    },
+    {
+     "id": "prur-1",
+     "group": "Pruritus",
+     "grade": "1C",
+     "text": "Use antihistamines which may require high doses and multiple agents.",
+     "page": 8
+    },
+    {
+     "id": "prur-2",
+     "group": "Pruritus",
+     "grade": "2C",
+     "text": "Consider addition of H2 antagonists (such as ranitidine or cimetidine) for dual-histamine blockade.",
+     "page": 8
+    },
+    {
+     "id": "prur-3",
+     "group": "Pruritus",
+     "grade": "2C",
+     "text": "Consider additional adjunctive therapies such as tricyclic antidepressants, selective serotonin reuptake inhibitors and anticonvulsants (gabapentin, pregabalin) for resistant pruritus.",
+     "page": 8
+    },
+    {
+     "id": "prur-4",
+     "group": "Pruritus",
+     "grade": "1C",
+     "text": "Consider cytoreductive therapy if pruritus fails to respond to control of Hct with venesection alone or alternative therapies.",
+     "page": 8
+    },
+    {
+     "id": "prur-5",
+     "group": "Pruritus",
+     "grade": "1B",
+     "text": "Ruxolitinib can be effective in controlling pruritus that fails to respond to hydroxycarbamide or interferon.",
+     "page": 8
+    },
+    {
+     "id": "prur-6",
+     "group": "Pruritus",
+     "grade": "2C",
+     "text": "Consider referral to a dermatologist for consideration of PUVA if pruritus is refractory to pharmacological agents.",
+     "page": 8
+    },
+    {
+     "id": "ie-1",
+     "group": "Idiopathic erythrocytosis",
+     "grade": "1B",
+     "text": "Exclude primary and secondary causes of erythrocytosis.",
+     "page": 9
+    },
+    {
+     "id": "ie-2",
+     "group": "Idiopathic erythrocytosis",
+     "grade": "1B",
+     "text": "Confirm absolute erythrocytosis.",
+     "page": 9
+    },
+    {
+     "id": "ie-3",
+     "group": "Idiopathic erythrocytosis",
+     "grade": "1B",
+     "text": "Consider more extensive genetic testing if available.",
+     "page": 9
+    },
+    {
+     "id": "ie-4",
+     "group": "Idiopathic erythrocytosis",
+     "grade": "1B",
+     "text": "Aspirin if otherwise clinically indicated for primary or secondary prevention.",
+     "page": 9
+    },
+    {
+     "id": "ie-5",
+     "group": "Idiopathic erythrocytosis",
+     "grade": "1B",
+     "text": "Cytoreductive therapy is not recommended.",
+     "page": 9
+    },
+    {
+     "id": "ie-6",
+     "group": "Idiopathic erythrocytosis",
+     "grade": "2C",
+     "text": "Control Hct with venesection in selected cases. Tailor the target Hct based on the thrombotic history and risk factors.",
+     "page": 9
+    },
+    {
+     "id": "ce-1",
+     "group": "Congenital erythrocytosis",
+     "grade": "2C",
+     "text": "Consider low-dose aspirin.",
+     "page": 9
+    },
+    {
+     "id": "ce-2",
+     "group": "Congenital erythrocytosis",
+     "grade": "2C",
+     "text": "Consider venesection, particularly if symptoms for which raised Hct might be contributory or if previous thrombotic episode or in an asymptomatic individual in whom a family member with the same genetic lesion has had thrombotic episode (particularly with high oxygen affinity haemoglobins).",
+     "page": 9
+    },
+    {
+     "id": "ce-3",
+     "group": "Congenital erythrocytosis",
+     "grade": "2C",
+     "text": "An Hct target of 0·52 is suggested (do not attempt to reduce Hct to the normal range).",
+     "page": 9
+    },
+    {
+     "id": "ce-4",
+     "group": "Congenital erythrocytosis",
+     "grade": "2C",
+     "text": "Consider screening for pulmonary hypertension and neuroendoocrine tumours in those with specific mutations e.g. EPAS1, VHL.",
+     "page": 9
+    },
+    {
+     "id": "ce-5",
+     "group": "Congenital erythrocytosis",
+     "grade": "2C",
+     "text": "Ruxolitinib should be considered in Chuvash polycythaemia.",
+     "page": 9
+    },
+    {
+     "id": "hpd-1",
+     "group": "Hypoxic pulmonary disease",
+     "grade": "1A",
+     "text": "Patients with hypoxic pulmonary disease who develop erythrocytosis should be evaluated by a respiratory physician for consideration of long-term oxygen therapy or alternative therapy.",
+     "page": 10
+    },
+    {
+     "id": "hpd-2",
+     "group": "Hypoxic pulmonary disease",
+     "grade": "2C",
+     "text": "Patients who are symptomatic as a result of hyperviscosity or have a Hct >0·56 should be considered for venesection to reduce this to 0·50–0·52.",
+     "page": 10
+    },
+    {
+     "id": "pte-1",
+     "group": "Post-transplant erythrocytosis",
+     "grade": "2B",
+     "text": "Treat hypertension and rising Hct promptly if persistent (>1 month) and otherwise unexplained.",
+     "page": 11
+    },
+    {
+     "id": "pte-2",
+     "group": "Post-transplant erythrocytosis",
+     "grade": "2B",
+     "text": "Use angiotensin-converting enzyme inhibitors (e.g. captopril, enalapril) or angiotensin receptor blockers (e.g. losartan).",
+     "page": 11
+    },
+    {
+     "id": "pte-3",
+     "group": "Post-transplant erythrocytosis",
+     "grade": "2C",
+     "text": "No benefit of aspirin.",
+     "page": 11
+    },
+    {
+     "id": "pte-4",
+     "group": "Post-transplant erythrocytosis",
+     "grade": "2C",
+     "text": "No evidence of benefit of venesection in renal transplant but consider for persistent symptoms, target Hct 0·50.",
+     "page": 11
+    },
+    {
+     "id": "pte-5",
+     "group": "Post-transplant erythrocytosis",
+     "grade": "2C",
+     "text": "Consider venesection in post- haematopoetic stem cell transplantation, aim for a Hct <0·50.",
+     "page": 11
+    }
+   ],
+   "topicIds": [
+    "pvs-thrombosis",
+    "pvs-svt-cvt",
+    "pvs-haemorrhage-surgery",
+    "pvs-pregnancy",
+    "pvs-pruritus",
+    "pvs-ie-congenital",
+    "pvs-hypoxic-post-transplant"
+   ],
+   "shortRef": "McMullin et al. 2019"
+  },
+  {
    "id": "bsh_haem_gynae_2026",
    "title": "Implementation and value of providing a multidisciplinary haematology and gynaecology service for individuals with bleeding and thrombotic disorders: A British Society for Haematology & United Kingdom Haemophilia Centre Doctors' Organisation Good Practice Paper",
    "issuingBody": "British Society for Haematology & UKHCDO",
@@ -3227,6 +3595,561 @@ window.PREPARE_CONTENT = {
     {
      "q": "Give two ELN criteria for HC resistance.",
      "a": "Any two of: phlebotomy still needed to keep Hct <0·45, or platelets >400 with WBC >10 × 10⁹/L, or massive splenomegaly not reduced by >50%, after 3 months of at least 2 g/day; or cytopenias at the lowest effective dose."
+    }
+   ]
+  },
+  {
+   "id": "pvs-thrombosis",
+   "domain": "Haemato-Oncology",
+   "name": "Thrombosis in PV: acute events and secondary prevention",
+   "sourceResourceId": "bsh_pv_specific_situations_2018",
+   "order": 0,
+   "pages": [
+    2,
+    3
+   ],
+   "why": "Thrombosis is the main cause of illness and death in PV, and preventing it is the main aim of treatment. Indefinite anticoagulation after unprovoked VTE is a key decision.",
+   "keyPoints": [
+    "About **one-third present with a thrombotic event**. Cardiovascular disease causes **45% of deaths** in PV, and younger patients have a higher risk of early cardiovascular death than the general population.",
+    "**Arterial events are commoner than venous**: about **three-quarters arterial, one-quarter venous** (Marchioli 2005).",
+    "**High risk for further thrombosis:** **age ≥65** and **previous thrombosis**. Thrombocytosis is a less clear risk factor in PV than in ET.",
+    "Screen and treat **hypertension, hyperlipidaemia, diabetes and smoking**. Assess cardiovascular risk **at baseline and annually** with a validated score such as **QRISK** (usually done in primary care).",
+    "**Routine thrombophilia testing is not recommended**: it does not change treatment. Use standard thrombophilia guidance. Factor V Leiden and prothrombin G20210A have been associated with thrombosis in PV and ET.",
+    "**Low-dose aspirin** (75–100 mg) for all. **PPI if over 75** or at high bleeding risk. **Clopidogrel** is used if aspirin is not tolerated, but is unstudied in MPN. **ACE inhibitors** may help lower the Hct.",
+    "Keep **Hct <0·45** (CYTO-PV trial).",
+    "**Acute event:** treat as per standard guidelines; start **cytoreduction**; **venesect to Hct <0·45** if not controlled. **Arterial:** aspirin and specialist advice. **VTE:** **LMWH first**, then a **VKA**. **DOACs** have limited data in MPN but appear safe and effective.",
+    "**Secondary prevention:** about **a third recur after stopping anticoagulation**. Stopping a VKA after 3 months raised recurrence. So **indefinite anticoagulation for unprovoked VTE**, depending on bleeding risk.",
+    "Many recurrences occur with **sub-optimally controlled counts**, so **review cytoreduction** after any recurrence. Recurrent arterial events: seek cardiology, stroke or vascular advice.",
+    "No recommendation on **adding aspirin to a VKA** after a recurrence on a VKA, because there is no evidence yet."
+   ],
+   "numbers": [
+    [
+     "1/3",
+     "patients presenting with thrombosis"
+    ],
+    [
+     "45%",
+     "PV deaths due to cardiovascular disease"
+    ],
+    [
+     "3/4",
+     "PV thromboses that are arterial"
+    ],
+    [
+     "<0·45",
+     "Hct target in PV (1A)"
+    ],
+    [
+     ">75 years",
+     "age at which a PPI is given with aspirin"
+    ]
+   ],
+   "recs": [
+    "thr-1",
+    "thr-2",
+    "thr-3",
+    "thr-4",
+    "thr-5",
+    "thr-6"
+   ],
+   "pitfalls": [
+    "In PV, arterial thrombosis is commoner than venous.",
+    "Thrombophilia testing is not routine in PV (unlike SVT or CVT, where it can be considered if it would change management)."
+   ],
+   "hook": "Arterial three times out of four. Hct under 0·45, aspirin for all, anticoagulate unprovoked VTE indefinitely.",
+   "selfTest": [
+    {
+     "q": "A patient with PV has an unprovoked DVT. How long should anticoagulation continue?",
+     "a": "Indefinitely, depending on bleeding risk (2C), plus cytoreduction and venesection to keep Hct <0·45 (1A)."
+    },
+    {
+     "q": "What are the two high-risk factors for further thrombosis in PV?",
+     "a": "Age 65 or over and previous thrombosis."
+    },
+    {
+     "q": "Which anticoagulant is first choice for acute VTE in PV?",
+     "a": "LMWH, followed by a vitamin K antagonist. DOACs have limited MPN-specific data."
+    }
+   ]
+  },
+  {
+   "id": "pvs-svt-cvt",
+   "domain": "Haemato-Oncology",
+   "name": "Splanchnic and cerebral vein thrombosis",
+   "sourceResourceId": "bsh_pv_specific_situations_2018",
+   "order": 1,
+   "pages": [
+    3,
+    4
+   ],
+   "why": "An MPN is a leading cause of Budd–Chiari syndrome and portal vein thrombosis, and blood counts may look normal, so JAK2 testing in every unexplained SVT is a key exam point.",
+   "keyPoints": [
+    "**SVT** includes hepatic, portal, superior mesenteric and splenic vein thrombosis. Incidence in PV is **0·8–7·8%**. **Budd–Chiari syndrome** (BCS) is especially associated with PV.",
+    "MPN-SVT mortality is **20–40% at 10 years** (index event, recurrence, bleeding, leukaemic transformation).",
+    "Blood counts can be **masked**: hypersplenism, haemodilution and iron deficiency can give a **normal Hct despite a high red cell mass**.",
+    "So test every SVT without local cause (malignancy, sepsis, pancreatitis) for **JAK2 V617F** (present in **80–90%** of MPN-SVT), and if negative, **CALR** (about **25%**).",
+    "PV is commoner in men, but PV-related SVT is commoner in **young women**. Co-existing thrombophilia in **25–30%** (especially **protein S** deficiency). Consider thrombophilia testing **if it would change management**.",
+    "**Acute phase:** **LMWH** unless contraindicated, plus **recanalisation** (thrombolysis, stents). Joint care with **hepatology and interventional radiology**. With optimal care, BCS survival is **85% at 10 years**. Liver transplant patients have high mortality.",
+    "**Recurrence:** **25–30% by 10 years**. **Long-term anticoagulation** (LMWH then **warfarin** is the standard; DOACs not studied in MPN-SVT). Add antiplatelet only for selected **BCS with stents**.",
+    "**Venesection alone is not enough**: give **cytoreduction**. Over half of recurrences happen with **high counts**. **Interferon** may suit these younger patients (no data yet).",
+    "Possible lower targets (from an ongoing interferon trial, weak evidence): **Hct ≤0·42, WBC 2–8 × 10⁹/L, platelets 100–200 × 10⁹/L**. Avoid significant thrombocytopenia while anticoagulated. **Ruxolitinib** reduced spleen volume in a third of MPN-SVT patients after 2 years.",
+    "**Bleeding** risk is high, especially **variceal**. A quarter of major bleeds are **intracranial**. Manage **varices** and give a **PPI**.",
+    "**CVT** occurs in about **1% of MPN**, mainly **JAK2-positive ET**. Test selected unexplained CVT for JAK2. A **third recur** despite treatment, often in splanchnic veins. Treat with **long-term anticoagulation and cytoreduction**."
+   ],
+   "numbers": [
+    [
+     "0·8–7·8%",
+     "SVT incidence during PV"
+    ],
+    [
+     "80–90%",
+     "MPN-SVT patients with JAK2 V617F"
+    ],
+    [
+     "25%",
+     "JAK2-negative MPN-SVT with CALR mutation"
+    ],
+    [
+     "25–30%",
+     "MPN-SVT recurrence by 10 years"
+    ],
+    [
+     "≤0·42",
+     "lower Hct target used in an MPN-SVT trial"
+    ],
+    [
+     "1%",
+     "MPN patients developing CVT"
+    ]
+   ],
+   "recs": [
+    "svt-1",
+    "svt-2",
+    "svt-3",
+    "svt-4",
+    "svt-5"
+   ],
+   "pitfalls": [
+    "A normal Hct does not exclude PV in SVT: test for JAK2 V617F, then CALR.",
+    "Venesection alone is not adequate in PV with SVT. Treat as high-risk PV with cytoreduction."
+   ],
+   "hook": "Clot in the gut? Check JAK2, then CALR, even if the counts look normal.",
+   "selfTest": [
+    {
+     "q": "What testing should a patient with portal vein thrombosis and no local cause have?",
+     "a": "JAK2 V617F, and if negative, CALR (1A). Counts may be masked by hypersplenism, haemodilution or iron deficiency."
+    },
+    {
+     "q": "How is PV-related SVT treated long term?",
+     "a": "Long-term anticoagulation (1B; LMWH then warfarin is standard), cytoreduction as for high-risk PV (1A), and multidisciplinary care with hepatology and interventional radiology (1B)."
+    }
+   ]
+  },
+  {
+   "id": "pvs-haemorrhage-surgery",
+   "domain": "Haemato-Oncology",
+   "name": "Bleeding and surgery in PV",
+   "sourceResourceId": "bsh_pv_specific_situations_2018",
+   "order": 2,
+   "pages": [
+    4,
+    5
+   ],
+   "why": "Extreme thrombocytosis paradoxically causes bleeding through acquired von Willebrand syndrome, and surgery carries both bleeding and clotting risk.",
+   "keyPoints": [
+    "Bleeding is **less frequent and usually less severe** than thrombosis. Sites: **skin, mucous membranes and GI tract**. SVT patients bleed from **varices**.",
+    "Risk factors: **extreme thrombocytosis (>1500 × 10⁹/L)** with **acquired von Willebrand syndrome** (about **12%** of PV, does not always correlate with bleeding), **combined antithrombotics**, **splenomegaly** and **high white count**.",
+    "With a bleeding history, **screen for aVWS**. If negative, test **platelet function** and ask a haemostasis expert.",
+    "Be **cautious with antiplatelets or anticoagulants in extreme thrombocytosis**, balancing thrombotic and bleeding history.",
+    "**Significant bleeding:** **tranexamic acid and/or platelet transfusion** (paradoxically), **stop or reduce aspirin**, and **optimise cytoreduction**. rFVIIa is of unknown value.",
+    "**Surgery:** both haemorrhage and thrombosis risks are raised, even with controlled counts. Patients needed **more transfusion**, and **VTE was 5-fold higher despite prophylaxis**.",
+    "**Pre-operative haematology input** to optimise counts and plan. **Standard antithrombotic prophylaxis** protocols. If there is a bleeding history, check **coagulation, aVWS and platelet function** before surgery.",
+    "Cytotoxic drugs may slightly **impair wound healing**: weigh their use in the **4–6 weeks after surgery**. Venesection alone may be enough."
+   ],
+   "numbers": [
+    [
+     ">1500 × 10⁹/L",
+     "extreme thrombocytosis associated with bleeding"
+    ],
+    [
+     "12%",
+     "PV patients with acquired von Willebrand syndrome"
+    ],
+    [
+     "5-fold",
+     "higher post-operative VTE in PV despite prophylaxis"
+    ],
+    [
+     "4–6 weeks",
+     "post-operative period to weigh cytotoxic use"
+    ]
+   ],
+   "recs": [
+    "haem-1",
+    "haem-2",
+    "haem-3",
+    "haem-4",
+    "surg-1",
+    "surg-2",
+    "surg-3"
+   ],
+   "pitfalls": [
+    "Bleeding with very high platelets is often due to acquired VWS: check VWF activity before blaming aspirin alone.",
+    "Platelet transfusion can be appropriate in a bleeding PV patient despite high platelet counts, because the platelets are dysfunctional."
+   ],
+   "hook": "Platelets over 1500: von Willebrand goes missing.",
+   "selfTest": [
+    {
+     "q": "A patient with PV and platelets of 1800 × 10⁹/L has recurrent epistaxis. What test is recommended first?",
+     "a": "A screen for acquired von Willebrand syndrome; if negative, platelet function testing with haemostasis advice (2C)."
+    },
+    {
+     "q": "How should significant bleeding in PV be managed?",
+     "a": "Tranexamic acid and/or platelet transfusion, stop or reduce aspirin (2C), and optimise cytoreduction (2B)."
+    }
+   ]
+  },
+  {
+   "id": "pvs-pregnancy",
+   "domain": "Haemato-Oncology",
+   "name": "Pregnancy in PV (Tables I and II)",
+   "sourceResourceId": "bsh_pv_specific_situations_2018",
+   "order": 3,
+   "pages": [
+    5,
+    6,
+    7,
+    8
+   ],
+   "why": "Pregnancy risk stratification (Table I), the gestational Hct ranges and the rule to stop hydroxycarbamide 3 months before conception are classic exam questions.",
+   "keyPoints": [
+    "PV is rare in women of reproductive age (**<0·3 per 100 000**). The guidance draws on small PV series, larger ET and MPN cohorts, and expert practice.",
+    "Risks: **fetal loss in all trimesters**, growth restriction, prematurity, maternal thrombosis and haemorrhage. A UK prospective MPN cohort showed **no maternal deaths or thromboses**, credited to protocol-based, multidisciplinary care.",
+    "**Joint care** by a high-risk obstetrician and an MPN haematologist, with **pre-conception planning for men and women**.",
+    "**Stop hydroxycarbamide at least 3 months before conception (men and women)**, and **anagrelide** 3 months before in women. If cytoreduction is needed, use **interferon** (counsel that it may reduce fertility).",
+    "**Low-dose aspirin for all** throughout pregnancy and postpartum unless contraindicated.",
+    "**High risk (Table I):** previous **arterial or venous thrombosis** or **haemorrhage** due to PV; previous pregnancy complications (**>3 first-trimester losses, >1 second- or third-trimester loss, birthweight <5th centile, intrauterine death or stillbirth, pre-eclampsia**); **platelets >1500 × 10⁹/L**; **diabetes or hypertension needing drugs**.",
+    "**Previous venous thrombosis or pregnancy morbidity:** interferon plus **prophylactic LMWH once daily** (e.g. enoxaparin 40 mg) from confirmation of pregnancy, **increasing to twice daily at 16–20 weeks**.",
+    "**Previous arterial thrombosis:** interferon plus **LMWH twice daily throughout** pregnancy.",
+    "**Previous haemorrhage, extreme thrombocytosis, or diabetes or hypertension needing drugs:** start **interferon**.",
+    "**Standard risk:** aspirin in pregnancy plus **prophylactic LMWH for 6 weeks postpartum**.",
+    "Keep **Hct within the normal range for gestation** by venesection (interferon if not tolerated). **Avoid iron** unless deficiency is proven.",
+    "**Monitoring:** FBC, BP and urinalysis **every 4 weeks to 24 weeks, then every 2 weeks**; serial growth scans; **uterine artery Doppler at 20 weeks**. If the **mean pulsatility index is >1·4**, scan more often and consider adding LMWH and interferon.",
+    "**Delivery:** avoid dehydration; **actively manage the third stage**; TED stockings. Stop LMWH and aspirin before elective caesarean or at onset of labour. Restart LMWH (once daily) as soon as safe, for **6 weeks**.",
+    "**Postpartum:** keep Hct **<0·45**; watch for **rebound thrombocytosis**. **Breastfeeding is safe** with aspirin and LMWH, and permissible with interferon. **IVF** (ovarian hyperstimulation): consider interferon and LMWH."
+   ],
+   "numbers": [
+    [
+     "3 months",
+     "stop hydroxycarbamide (men and women) and anagrelide (women) before conception"
+    ],
+    [
+     "16–20 weeks",
+     "increase LMWH to twice daily after previous VTE or pregnancy morbidity"
+    ],
+    [
+     "20 weeks",
+     "uterine artery Doppler"
+    ],
+    [
+     ">1·4",
+     "mean pulsatility index prompting escalation"
+    ],
+    [
+     "6 weeks",
+     "postpartum LMWH, including standard-risk pregnancies"
+    ]
+   ],
+   "tables": [
+    {
+     "title": "Table I (condensed): management of risk factors in pregnancy",
+     "page": 7,
+     "columns": [
+      "Risk group",
+      "During pregnancy",
+      "6 weeks postpartum"
+     ],
+     "rows": [
+      [
+       "Previous arterial thrombosis due to PV",
+       "Interferon; LMWH prophylactic dose twice daily; aspirin",
+       "LMWH once daily; aspirin; interferon by discussion"
+      ],
+      [
+       "Previous venous thrombosis or pregnancy complications",
+       "Interferon; LMWH once daily, twice daily from 16–20 weeks; aspirin",
+       "LMWH once daily; aspirin; interferon by discussion"
+      ],
+      [
+       "Previous haemorrhage due to PV or PPH needing transfusion",
+       "Interferon; aspirin decided case by case",
+       "Aspirin; LMWH case by case; interferon by discussion"
+      ],
+      [
+       "Platelets >1500 × 10⁹/L, or diabetes or hypertension needing drugs",
+       "Interferon; aspirin",
+       "LMWH once daily; aspirin; interferon by discussion"
+      ],
+      [
+       "Standard risk (all others)",
+       "Aspirin",
+       "LMWH once daily; aspirin"
+      ]
+     ]
+    },
+    {
+     "title": "Table II: 95% range for haematocrit in pregnancy (Bain 2015)",
+     "page": 8,
+     "columns": [
+      "Trimester",
+      "Haematocrit"
+     ],
+     "rows": [
+      [
+       "1st",
+       "0·31–0·41"
+      ],
+      [
+       "2nd",
+       "0·30–0·38"
+      ],
+      [
+       "3rd",
+       "0·28–0·39"
+      ]
+     ]
+    }
+   ],
+   "recs": [
+    "preg-1",
+    "preg-2",
+    "preg-3",
+    "preg-4",
+    "preg-5",
+    "preg-6",
+    "preg-7"
+   ],
+   "pitfalls": [
+    "Hydroxycarbamide must be stopped 3 months before conception in men as well as women.",
+    "The Hct target in pregnancy is the normal range for gestation (lower than 0·45), not the standard PV target.",
+    "Even standard-risk pregnancies get 6 weeks of postpartum LMWH."
+   ],
+   "hook": "Plan 3 months ahead, interferon not hydroxy, aspirin for all, LMWH for 6 weeks after.",
+   "selfTest": [
+    {
+     "q": "A woman with PV and a previous DVT becomes pregnant. What is the plan?",
+     "a": "High-risk pregnancy: start interferon, aspirin, and once-daily prophylactic LMWH from confirmation, increasing to twice daily at 16–20 weeks; once-daily LMWH and aspirin for 6 weeks postpartum."
+    },
+    {
+     "q": "What Hct should be maintained during pregnancy in PV?",
+     "a": "Within the normal range for gestation (95% ranges: 0·31–0·41, 0·30–0·38 and 0·28–0·39 by trimester) (1C)."
+    },
+    {
+     "q": "What does an abnormal uterine artery Doppler at 20 weeks trigger?",
+     "a": "If the mean pulsatility index is >1·4, more frequent growth scans and consideration of adding LMWH and interferon (1C)."
+    }
+   ]
+  },
+  {
+   "id": "pvs-pruritus",
+   "domain": "Haemato-Oncology",
+   "name": "Pruritus",
+   "sourceResourceId": "bsh_pv_specific_situations_2018",
+   "order": 4,
+   "pages": [
+    6,
+    8
+   ],
+   "why": "Aquagenic pruritus is a hallmark PV symptom with a stepwise treatment ladder ending in ruxolitinib.",
+   "keyPoints": [
+    "Occurs in **up to 85%** of PV. Can precede diagnosis. Often triggered by **water or temperature change**. It can badly affect quality of life, causing depression, anxiety and even suicidal thoughts.",
+    "Mechanisms may involve **basophils and mast cells**. Linked to **JAK2 V617F homozygosity and allele burden**, and to **iron deficiency** from venesection.",
+    "It may improve with **count control** (venesection or cytoreduction), but can **persist after counts normalise**.",
+    "**Antihistamines:** may need **high doses and several agents** (1C). Consider adding an **H2 antagonist** for dual blockade (2C).",
+    "**Adjuncts** for resistant itch: **SSRIs**, **tricyclics**, **gabapentin or pregabalin** (2C). Also reported: thalidomide, naltrexone, menthol creams. Keep **nails short**.",
+    "**Cytoreduction** if itch fails to respond to venesection or other treatments (1C). It improves with hydroxycarbamide, interferon (which can also **worsen** it), busulfan and ³²P.",
+    "**Ruxolitinib** works for pruritus that has **failed hydroxycarbamide or interferon** (1B; RELIEF, RESPONSE-2).",
+    "If severely **iron deficient** from venesection, cautious iron replacement may help, with close count monitoring.",
+    "Refractory: **dermatology** referral for **narrow-band UVB, UVA or PUVA** (2C).",
+    "If cytoreduction is not otherwise needed, try the other options **before** starting cytoreduction just for itch."
+   ],
+   "numbers": [
+    [
+     "85%",
+     "PV patients with pruritus"
+    ]
+   ],
+   "recs": [
+    "prur-1",
+    "prur-2",
+    "prur-3",
+    "prur-4",
+    "prur-5",
+    "prur-6"
+   ],
+   "pitfalls": [
+    "Interferon can improve or worsen pruritus.",
+    "Ruxolitinib for itch is second line, after hydroxycarbamide or interferon failure."
+   ],
+   "hook": "Itch after a bath: antihistamines (H1 + H2), then SSRI or gabapentin, then cytoreduce, then ruxolitinib.",
+   "selfTest": [
+    {
+     "q": "What is recommended for PV pruritus that has failed hydroxycarbamide?",
+     "a": "Ruxolitinib (1B)."
+    },
+    {
+     "q": "Name three adjunctive treatments for resistant PV pruritus.",
+     "a": "Any three of: SSRIs, tricyclic antidepressants, gabapentin or pregabalin, H2 antagonists, UV therapy (dermatology)."
+    }
+   ]
+  },
+  {
+   "id": "pvs-ie-congenital",
+   "domain": "Haemato-Oncology",
+   "name": "Idiopathic and congenital erythrocytosis",
+   "sourceResourceId": "bsh_pv_specific_situations_2018",
+   "order": 5,
+   "pages": [
+    8,
+    9
+   ],
+   "why": "The different Hct targets (0·55 in idiopathic, 0·52 in congenital) and ruxolitinib for Chuvash polycythaemia are high-yield.",
+   "keyPoints": [
+    "**Idiopathic erythrocytosis (IE)** is a **diagnosis of exclusion**: absolute erythrocytosis with no cause, more common in **men**. Exclude PV, secondary causes and congenital erythrocytosis first.",
+    "**EPO is unhelpful** in IE: **low in a third**, **raised in two-thirds**. Gene panels find mutations in some, so consider **extended genetic testing**.",
+    "Older data suggesting high thrombosis risk probably included undiagnosed PV. **Modern data show low risk.**",
+    "IE management: **no cytoreduction**; **aspirin only if otherwise indicated**; rigorous control of vascular risk factors. **Venesection in selected cases** to an arbitrary **Hct <0·55**, or **<0·45** after erythrocytosis-related thrombosis.",
+    "**Congenital erythrocytosis:** germline defects, usually found in children or young adults, often with a **family history**. Includes **high oxygen affinity haemoglobins** and oxygen-sensing pathway defects (**VHL, EPAS1/HIF2A**).",
+    "**Chuvash polycythaemia** (homozygous **VHL**) has more thrombosis and **pulmonary hypertension**. **EPAS1** gain-of-function is linked to **neuroendocrine tumours** (paraganglioma), so screen carriers.",
+    "Consider **low-dose aspirin** (extrapolated from MPN).",
+    "The raised Hct is a **physiological compensation**, and venesection may **harm** in Chuvash. Consider venesection only with **symptoms**, **previous thrombosis**, or an **affected relative with thrombosis** (particularly high-affinity Hb). **Target Hct 0·52**: do not reduce to normal.",
+    "**Ruxolitinib** should be considered in **Chuvash polycythaemia** (VHL regulates JAK2 via SOCS1)."
+   ],
+   "numbers": [
+    [
+     "<0·55",
+     "pragmatic Hct target in idiopathic erythrocytosis"
+    ],
+    [
+     "<0·45",
+     "IE target after erythrocytosis-related thrombosis"
+    ],
+    [
+     "0·52",
+     "Hct target in congenital erythrocytosis"
+    ],
+    [
+     "1/3 vs 2/3",
+     "IE patients with low vs raised EPO"
+    ]
+   ],
+   "recs": [
+    "ie-1",
+    "ie-2",
+    "ie-3",
+    "ie-4",
+    "ie-5",
+    "ie-6",
+    "ce-1",
+    "ce-2",
+    "ce-3",
+    "ce-4",
+    "ce-5"
+   ],
+   "pitfalls": [
+    "Never venesect a congenital erythrocytosis to a normal Hct. The target is 0·52.",
+    "Cytoreductive therapy is not recommended in idiopathic erythrocytosis (1B)."
+   ],
+   "hook": "Idiopathic: 55. Congenital: 52. PV: 45.",
+   "selfTest": [
+    {
+     "q": "What Hct target is suggested in congenital erythrocytosis?",
+     "a": "0·52; do not try to reduce it to the normal range (2C)."
+    },
+    {
+     "q": "Which congenital erythrocytosis may respond to ruxolitinib?",
+     "a": "Chuvash polycythaemia (homozygous VHL mutation) (2C)."
+    },
+    {
+     "q": "Why are EPO levels unhelpful in idiopathic erythrocytosis?",
+     "a": "They are low in a third (suggesting primary) and raised in two-thirds (suggesting secondary) of patients."
+    }
+   ]
+  },
+  {
+   "id": "pvs-hypoxic-post-transplant",
+   "domain": "Haemato-Oncology",
+   "name": "Hypoxic lung disease, post-transplant and cyanotic heart disease",
+   "sourceResourceId": "bsh_pv_specific_situations_2018",
+   "order": 6,
+   "pages": [
+    9,
+    10,
+    11
+   ],
+   "why": "Secondary erythrocytosis is managed by treating the cause (oxygen, CPAP, ACE inhibitors), and over-venesection is harmful.",
+   "keyPoints": [
+    "Erythrocytosis is relatively rare in hypoxic lung disease: **COPD 6–8%** (Hct >0·55); **obstructive sleep apnoea 1·7–8%**.",
+    "In hypoxic lung disease it is linked to **cor pulmonale** and poor survival. But in severe COPD on oxygen, **Hct ≥0·55 had a better prognosis than anaemia**. It may raise PE risk.",
+    "**Treat the hypoxia:** respiratory review for **long-term oxygen therapy** (improves survival in COPD with **PaO2 <7·3 kPa**, or **<8·0 kPa** with nocturnal hypoventilation), non-invasive ventilation, **stopping smoking**. **CPAP** reduces erythrocytosis in OSA.",
+    "**Venesection** if symptomatic hyperviscosity or **Hct >0·56**, to **0·50–0·52**. This improved exercise tolerance. Going down to 0·45 added nothing, and **Hct below 0·45 is harmful**. ACE inhibitors can lower the Hct.",
+    "**Post-transplant erythrocytosis (PTE):** commonly defined as **Hct >0·51 for more than 1 month** after renal transplant. Incidence **5–20%** after kidney transplant and falling (more ACE inhibitor use); about **1% after HSCT**; **16%** after pancreas–kidney transplant.",
+    "Renal PTE is **benign and often self-limiting**, usually in the **first year**, resolving over **1–4 years**. Risks: **male**, **retained native kidneys**, hypertension, renal artery stenosis, short pre-transplant dialysis, good graft function, ciclosporin. Mycophenolate lowers risk.",
+    "Mechanism: **EPO-driven**, via the renin–angiotensin system and **IGF-1**. **ACE inhibitors or ARBs** lower IGF-1 and EPO, reaching a nadir at about **3 months**. Recurs on stopping, but **20–30%** stay normal. Venesection raises EPO and causes iron deficiency.",
+    "**Treatment:** treat hypertension and a rising Hct if persistent (**>1 month**) using **ACE inhibitors or ARBs** (2B). **Aspirin has no benefit.** Venesection only for persistent symptoms, **target 0·50**.",
+    "**Post-HSCT erythrocytosis:** about 1%, mostly men without TBI, starting about **11 months** after transplant and lasting about **6 months**. Venesect to **Hct <0·50**.",
+    "PTE not responding to ACE inhibitor, ARB or venesection needs investigation, **including JAK2 V617F**.",
+    "**Cyanotic congenital heart disease:** venesection decisions belong to **specialist cardiology**, not the haematology clinic."
+   ],
+   "numbers": [
+    [
+     "6–8%",
+     "erythrocytosis in COPD"
+    ],
+    [
+     ">0·56 → 0·50–0·52",
+     "venesection threshold and target in hypoxic lung disease"
+    ],
+    [
+     "<7·3 kPa",
+     "PaO2 at which long-term oxygen improves COPD survival"
+    ],
+    [
+     ">0·51 for >1 month",
+     "common definition of post-renal-transplant erythrocytosis"
+    ],
+    [
+     "5–20%",
+     "incidence after renal transplant"
+    ],
+    [
+     "0·50",
+     "venesection target after transplant"
+    ]
+   ],
+   "recs": [
+    "hpd-1",
+    "hpd-2",
+    "pte-1",
+    "pte-2",
+    "pte-3",
+    "pte-4",
+    "pte-5"
+   ],
+   "pitfalls": [
+    "Venesecting a COPD patient below 0·45 worsens outcome.",
+    "First-line treatment for post-renal-transplant erythrocytosis is an ACE inhibitor or ARB, not venesection.",
+    "Venesection decisions in cyanotic congenital heart disease should not be made in a haematology clinic."
+   ],
+   "hook": "Lungs: oxygen first, venesect only above 56 to 50–52. Kidney: ACE it, don't bleed it.",
+   "selfTest": [
+    {
+     "q": "When should a patient with COPD and erythrocytosis be venesected, and to what level?",
+     "a": "If symptomatic from hyperviscosity or Hct >0·56, to 0·50–0·52 (2C), after respiratory review for oxygen (1A)."
+    },
+    {
+     "q": "What is the treatment of post-renal-transplant erythrocytosis?",
+     "a": "ACE inhibitors or ARBs if Hct rises persistently (>1 month) (2B); aspirin has no benefit; venesection only for persistent symptoms, target 0·50."
     }
    ]
   },
@@ -10972,6 +11895,69 @@ window.PREPARE_CONTENT = {
    "sourceResourceId": "bsh_transfusion_it_systems_2024",
    "topicId": "lims-issue",
    "recId": "ops-2"
+  },
+  {
+   "id": "q_pvs_01",
+   "domain": "Haemato-Oncology",
+   "questionType": "MCQ",
+   "title": "McMullin 2018: Post-Transplant Erythrocytosis",
+   "stem": "Eight months after a kidney transplant, a 45-year-old man has a persistent haematocrit of 0·54 (normal JAK2 V617F) and mild hypertension. His native kidneys are still in place. What is the most appropriate first-line treatment?",
+   "options": [
+    "An ACE inhibitor or angiotensin receptor blocker",
+    "Venesection to a haematocrit below 0·45",
+    "Hydroxycarbamide",
+    "Low-dose aspirin alone",
+    "No treatment; it is always self-limiting"
+   ],
+   "correct": 0,
+   "explanation": "Post-renal-transplant erythrocytosis (Hct >0·51 for over a month) is EPO-driven through the renin–angiotensin system and IGF-1. Hypertension and a persistently rising Hct should be treated promptly (2B) with an ACE inhibitor or ARB (2B), which reduces the Hct in most patients, with a nadir at about 3 months. Aspirin has no benefit (2C). Venesection has no proven benefit in renal transplant patients, is only for persistent symptoms with a target of 0·50 (2C), and raises EPO and causes iron deficiency. Cytoreduction has no role.",
+   "ref": "Post-transplant erythrocytosis",
+   "evidenceGrade": "Grade 2B",
+   "sourceResourceId": "bsh_pv_specific_situations_2018",
+   "topicId": "pvs-hypoxic-post-transplant",
+   "recId": "pte-2"
+  },
+  {
+   "id": "q_pvs_02",
+   "domain": "Haemato-Oncology",
+   "questionType": "MCQ",
+   "title": "McMullin 2018: Congenital Erythrocytosis",
+   "stem": "A 24-year-old man has a haematocrit of 0·58. His father has the same high oxygen affinity haemoglobin variant and had a stroke at 50. He is asymptomatic. What does the BSH guideline suggest?",
+   "options": [
+    "Consider low-dose aspirin and venesection to a haematocrit target of 0·52",
+    "Venesection to a haematocrit below 0·45, as in PV",
+    "Start hydroxycarbamide",
+    "No intervention under any circumstances, as the erythrocytosis is physiological",
+    "Ruxolitinib"
+   ],
+   "correct": 0,
+   "explanation": "In congenital erythrocytosis the raised Hct is a physiological response to the defect, so it should not be reduced to normal. Venesection is suggested for symptoms, a previous thrombosis, or an asymptomatic person whose relative with the same lesion has had a thrombosis, particularly with high oxygen affinity haemoglobins (2C). The suggested target is 0·52 (2C), and low-dose aspirin should be considered (2C). Ruxolitinib is suggested specifically for Chuvash polycythaemia.",
+   "ref": "Congenital erythrocytosis",
+   "evidenceGrade": "Grade 2C",
+   "sourceResourceId": "bsh_pv_specific_situations_2018",
+   "topicId": "pvs-ie-congenital",
+   "recId": "ce-3"
+  },
+  {
+   "id": "q_pvs_03",
+   "domain": "Haemato-Oncology",
+   "questionType": "MCQ",
+   "title": "McMullin 2018: Planning Pregnancy in PV",
+   "stem": "A 32-year-old woman with PV on hydroxycarbamide and aspirin wants to conceive. She had a pulmonary embolism 3 years ago. Which plan best follows the BSH guideline?",
+   "options": [
+    "Stop hydroxycarbamide at least 3 months before conception and switch to interferon; aspirin plus once-daily prophylactic LMWH from confirmation, increasing to twice daily at 16–20 weeks",
+    "Continue hydroxycarbamide until pregnancy is confirmed, then stop",
+    "Stop all treatment including aspirin during pregnancy",
+    "Aspirin only during pregnancy with LMWH for 6 weeks postpartum",
+    "Switch to anagrelide, which is safe in pregnancy"
+   ],
+   "correct": 0,
+   "explanation": "Cytoreduction such as hydroxycarbamide and anagrelide should be avoided for at least 3 months before planned conception and in the first trimester, with interferon used if cytoreduction is needed (1C). Previous venous thrombosis makes this a high-risk pregnancy (Table I): interferon, aspirin, and once-daily prophylactic LMWH from confirmation, increasing to twice daily at 16–20 weeks, then LMWH and aspirin for 6 weeks postpartum. Aspirin alone with postpartum LMWH is the standard-risk plan.",
+   "ref": "Pregnancy; Table I",
+   "evidenceGrade": "Grade 1C",
+   "sourceResourceId": "bsh_pv_specific_situations_2018",
+   "topicId": "pvs-pregnancy",
+   "recId": "preg-2"
   }
  ],
  "flashcards": [
@@ -11942,6 +12928,50 @@ window.PREPARE_CONTENT = {
    "back": "1. All transfusion laboratories must have an effective business continuity plan allowing safe service if IT fails (2A).\n2. All IT systems including EBMS must have an appropriate back-up strategy that protects data and supports recovery (2A).\n\nRelated: continuity plans should meet ISO 22301 and be tested, including recovery; no single point of failure.",
    "sourceResourceId": "bsh_transfusion_it_systems_2024",
    "recId": "sys-1"
+  },
+  {
+   "id": "fc_pvs_01",
+   "domain": "Haemato-Oncology",
+   "topicId": "pvs-ie-congenital",
+   "topic": "Idiopathic and congenital erythrocytosis",
+   "ref": "McMullin 2018 (specific situations)",
+   "front": "Haematocrit targets across the erythrocytoses (BSH 2018/19)?",
+   "back": "• PV: <0·45 (1A)\n• PV in pregnancy: normal range for gestation (1C)\n• Idiopathic erythrocytosis: <0·55 if venesected; <0·45 after related thrombosis (2C)\n• Congenital erythrocytosis: 0·52, never down to normal (2C)\n• Hypoxic lung disease: venesect if >0·56, to 0·50–0·52; below 0·45 is harmful (2C)\n• Post-transplant: 0·50 (renal, symptoms only); <0·50 after HSCT (2C)",
+   "sourceResourceId": "bsh_pv_specific_situations_2018",
+   "recId": "ce-3"
+  },
+  {
+   "id": "fc_pvs_02",
+   "domain": "Haemato-Oncology",
+   "topicId": "pvs-svt-cvt",
+   "topic": "Splanchnic and cerebral vein thrombosis",
+   "ref": "McMullin 2018 (Grades 1A/1B)",
+   "front": "How should splanchnic vein thrombosis without a local cause be investigated and treated in suspected MPN?",
+   "back": "• Test JAK2 V617F (80–90% of MPN-SVT); if negative, CALR (about 25%) (1A). Counts may be masked (hypersplenism, haemodilution, iron deficiency)\n• Acute: LMWH plus recanalisation (thrombolysis, stents), jointly with hepatology and interventional radiology (1B)\n• Long-term anticoagulation (1B); LMWH then warfarin is standard (DOACs unstudied)\n• Cytoreduction as for high-risk PV (1A); venesection alone is not enough\n• Recurrence 25–30% by 10 years; watch for variceal bleeding",
+   "sourceResourceId": "bsh_pv_specific_situations_2018",
+   "recId": "svt-1"
+  },
+  {
+   "id": "fc_pvs_03",
+   "domain": "Haemato-Oncology",
+   "topicId": "pvs-pregnancy",
+   "topic": "Pregnancy in PV (Tables I and II)",
+   "ref": "McMullin 2018, Table I (Grade 1C)",
+   "front": "Pre-conception and pregnancy plan for PV: key rules?",
+   "back": "• Stop hydroxycarbamide ≥3 months before conception (men AND women); anagrelide ≥3 months before (women)\n• Interferon if cytoreduction is needed\n• Aspirin for all, throughout pregnancy and postpartum\n• Hct in normal range for gestation (venesection)\n• Previous VTE or pregnancy morbidity: interferon + LMWH once daily → twice daily at 16–20 weeks\n• Previous arterial thrombosis: LMWH twice daily throughout\n• Standard risk: aspirin + 6 weeks postpartum LMWH\n• Uterine Doppler at 20 weeks; PI >1·4 → escalate",
+   "sourceResourceId": "bsh_pv_specific_situations_2018",
+   "recId": "preg-2"
+  },
+  {
+   "id": "fc_pvs_04",
+   "domain": "Haemato-Oncology",
+   "topicId": "pvs-haemorrhage-surgery",
+   "topic": "Bleeding and surgery in PV",
+   "ref": "McMullin 2018 (Grade 2C)",
+   "front": "A PV patient with platelets >1500 × 10⁹/L is bleeding. Mechanism and management?",
+   "back": "Extreme thrombocytosis causes acquired von Willebrand syndrome (about 12% of PV).\n• Screen for aVWS; if negative, platelet function tests and haemostasis advice (2C)\n• Tranexamic acid and/or platelet transfusion; stop or reduce aspirin (2C)\n• Optimise cytoreduction (2B)\n• Caution with antiplatelets or anticoagulants in extreme thrombocytosis (2C)",
+   "sourceResourceId": "bsh_pv_specific_situations_2018",
+   "recId": "haem-1"
   }
  ],
  "schedule": {
@@ -12054,6 +13084,15 @@ window.PREPARE_CONTENT = {
       "url": "https://b-s-h.org.uk/guidelines/guidelines/diagnosis-and-management-of-polycythaemia-vera",
       "minutes": 75,
       "paperId": "bsh_pv_2018"
+     },
+     {
+      "id": "management-of-specific-situations-in-polycythaemia-vera",
+      "title": "PV specific situations and secondary erythrocytosis",
+      "source": "BSH",
+      "type": "guideline",
+      "url": "https://b-s-h.org.uk/guidelines/guidelines/management-of-specific-situations-in-polycythaemia-vera-and-secondary-erythrocytosis",
+      "minutes": 60,
+      "paperId": "bsh_pv_specific_situations_2018"
      },
      {
       "id": "modification-of-diagnostic-criteria-for-essential-thrombocyt",

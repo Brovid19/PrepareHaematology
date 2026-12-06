@@ -839,5 +839,45 @@
     "back": "1. All transfusion laboratories must have an effective business continuity plan allowing safe service if IT fails (2A).\n2. All IT systems including EBMS must have an appropriate back-up strategy that protects data and supports recovery (2A).\n\nRelated: continuity plans should meet ISO 22301 and be tested, including recovery; no single point of failure.",
     "guidelineRef": "Staves 2024 (Grade 2A)",
     "domain": "Transfusion Medicine"
+  },
+  {
+    "id": "fc_pvs_01",
+    "topicId": "pvs-ie-congenital",
+    "recId": "ce-3",
+    "front": "Haematocrit targets across the erythrocytoses (BSH 2018/19)?",
+    "back": "• PV: <0·45 (1A)\n• PV in pregnancy: normal range for gestation (1C)\n• Idiopathic erythrocytosis: <0·55 if venesected; <0·45 after related thrombosis (2C)\n• Congenital erythrocytosis: 0·52, never down to normal (2C)\n• Hypoxic lung disease: venesect if >0·56, to 0·50–0·52; below 0·45 is harmful (2C)\n• Post-transplant: 0·50 (renal, symptoms only); <0·50 after HSCT (2C)",
+    "guidelineRef": "McMullin 2018 (specific situations)",
+    "domain": "Haemato-Oncology",
+    "sourceResourceId": "bsh_pv_specific_situations_2018"
+  },
+  {
+    "id": "fc_pvs_02",
+    "topicId": "pvs-svt-cvt",
+    "recId": "svt-1",
+    "front": "How should splanchnic vein thrombosis without a local cause be investigated and treated in suspected MPN?",
+    "back": "• Test JAK2 V617F (80–90% of MPN-SVT); if negative, CALR (about 25%) (1A). Counts may be masked (hypersplenism, haemodilution, iron deficiency)\n• Acute: LMWH plus recanalisation (thrombolysis, stents), jointly with hepatology and interventional radiology (1B)\n• Long-term anticoagulation (1B); LMWH then warfarin is standard (DOACs unstudied)\n• Cytoreduction as for high-risk PV (1A); venesection alone is not enough\n• Recurrence 25–30% by 10 years; watch for variceal bleeding",
+    "guidelineRef": "McMullin 2018 (Grades 1A/1B)",
+    "domain": "Haemato-Oncology",
+    "sourceResourceId": "bsh_pv_specific_situations_2018"
+  },
+  {
+    "id": "fc_pvs_03",
+    "topicId": "pvs-pregnancy",
+    "recId": "preg-2",
+    "front": "Pre-conception and pregnancy plan for PV: key rules?",
+    "back": "• Stop hydroxycarbamide ≥3 months before conception (men AND women); anagrelide ≥3 months before (women)\n• Interferon if cytoreduction is needed\n• Aspirin for all, throughout pregnancy and postpartum\n• Hct in normal range for gestation (venesection)\n• Previous VTE or pregnancy morbidity: interferon + LMWH once daily → twice daily at 16–20 weeks\n• Previous arterial thrombosis: LMWH twice daily throughout\n• Standard risk: aspirin + 6 weeks postpartum LMWH\n• Uterine Doppler at 20 weeks; PI >1·4 → escalate",
+    "guidelineRef": "McMullin 2018, Table I (Grade 1C)",
+    "domain": "Haemato-Oncology",
+    "sourceResourceId": "bsh_pv_specific_situations_2018"
+  },
+  {
+    "id": "fc_pvs_04",
+    "topicId": "pvs-haemorrhage-surgery",
+    "recId": "haem-1",
+    "front": "A PV patient with platelets >1500 × 10⁹/L is bleeding. Mechanism and management?",
+    "back": "Extreme thrombocytosis causes acquired von Willebrand syndrome (about 12% of PV).\n• Screen for aVWS; if negative, platelet function tests and haemostasis advice (2C)\n• Tranexamic acid and/or platelet transfusion; stop or reduce aspirin (2C)\n• Optimise cytoreduction (2B)\n• Caution with antiplatelets or anticoagulants in extreme thrombocytosis (2C)",
+    "guidelineRef": "McMullin 2018 (Grade 2C)",
+    "domain": "Haemato-Oncology",
+    "sourceResourceId": "bsh_pv_specific_situations_2018"
   }
 ]

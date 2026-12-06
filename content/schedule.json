@@ -110,6 +110,15 @@
           "paperId": "bsh_pv_2018"
         },
         {
+          "id": "management-of-specific-situations-in-polycythaemia-vera",
+          "title": "PV specific situations and secondary erythrocytosis",
+          "source": "BSH",
+          "type": "guideline",
+          "url": "https://b-s-h.org.uk/guidelines/guidelines/management-of-specific-situations-in-polycythaemia-vera-and-secondary-erythrocytosis",
+          "minutes": 60,
+          "paperId": "bsh_pv_specific_situations_2018"
+        },
+        {
           "id": "modification-of-diagnostic-criteria-for-essential-thrombocyt",
           "title": "ET diagnostic criteria",
           "source": "BSH",
