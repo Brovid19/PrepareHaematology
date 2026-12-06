@@ -1059,5 +1059,68 @@
     "guidelineSection": "Remote electronic issue",
     "evidenceGrade": "Grade 2B",
     "domain": "Transfusion Medicine"
+  },
+  {
+    "id": "q_pvs_01",
+    "type": "MCQ",
+    "title": "McMullin 2018: Post-Transplant Erythrocytosis",
+    "stem": "Eight months after a kidney transplant, a 45-year-old man has a persistent haematocrit of 0·54 (normal JAK2 V617F) and mild hypertension. His native kidneys are still in place. What is the most appropriate first-line treatment?",
+    "options": [
+      "An ACE inhibitor or angiotensin receptor blocker",
+      "Venesection to a haematocrit below 0·45",
+      "Hydroxycarbamide",
+      "Low-dose aspirin alone",
+      "No treatment; it is always self-limiting"
+    ],
+    "correctIndex": 0,
+    "rationale": "Post-renal-transplant erythrocytosis (Hct >0·51 for over a month) is EPO-driven through the renin–angiotensin system and IGF-1. Hypertension and a persistently rising Hct should be treated promptly (2B) with an ACE inhibitor or ARB (2B), which reduces the Hct in most patients, with a nadir at about 3 months. Aspirin has no benefit (2C). Venesection has no proven benefit in renal transplant patients, is only for persistent symptoms with a target of 0·50 (2C), and raises EPO and causes iron deficiency. Cytoreduction has no role.",
+    "recId": "pte-2",
+    "topicId": "pvs-hypoxic-post-transplant",
+    "guidelineSection": "Post-transplant erythrocytosis",
+    "evidenceGrade": "Grade 2B",
+    "domain": "Haemato-Oncology",
+    "sourceResourceId": "bsh_pv_specific_situations_2018"
+  },
+  {
+    "id": "q_pvs_02",
+    "type": "MCQ",
+    "title": "McMullin 2018: Congenital Erythrocytosis",
+    "stem": "A 24-year-old man has a haematocrit of 0·58. His father has the same high oxygen affinity haemoglobin variant and had a stroke at 50. He is asymptomatic. What does the BSH guideline suggest?",
+    "options": [
+      "Consider low-dose aspirin and venesection to a haematocrit target of 0·52",
+      "Venesection to a haematocrit below 0·45, as in PV",
+      "Start hydroxycarbamide",
+      "No intervention under any circumstances, as the erythrocytosis is physiological",
+      "Ruxolitinib"
+    ],
+    "correctIndex": 0,
+    "rationale": "In congenital erythrocytosis the raised Hct is a physiological response to the defect, so it should not be reduced to normal. Venesection is suggested for symptoms, a previous thrombosis, or an asymptomatic person whose relative with the same lesion has had a thrombosis, particularly with high oxygen affinity haemoglobins (2C). The suggested target is 0·52 (2C), and low-dose aspirin should be considered (2C). Ruxolitinib is suggested specifically for Chuvash polycythaemia.",
+    "recId": "ce-3",
+    "topicId": "pvs-ie-congenital",
+    "guidelineSection": "Congenital erythrocytosis",
+    "evidenceGrade": "Grade 2C",
+    "domain": "Haemato-Oncology",
+    "sourceResourceId": "bsh_pv_specific_situations_2018"
+  },
+  {
+    "id": "q_pvs_03",
+    "type": "MCQ",
+    "title": "McMullin 2018: Planning Pregnancy in PV",
+    "stem": "A 32-year-old woman with PV on hydroxycarbamide and aspirin wants to conceive. She had a pulmonary embolism 3 years ago. Which plan best follows the BSH guideline?",
+    "options": [
+      "Stop hydroxycarbamide at least 3 months before conception and switch to interferon; aspirin plus once-daily prophylactic LMWH from confirmation, increasing to twice daily at 16–20 weeks",
+      "Continue hydroxycarbamide until pregnancy is confirmed, then stop",
+      "Stop all treatment including aspirin during pregnancy",
+      "Aspirin only during pregnancy with LMWH for 6 weeks postpartum",
+      "Switch to anagrelide, which is safe in pregnancy"
+    ],
+    "correctIndex": 0,
+    "rationale": "Cytoreduction such as hydroxycarbamide and anagrelide should be avoided for at least 3 months before planned conception and in the first trimester, with interferon used if cytoreduction is needed (1C). Previous venous thrombosis makes this a high-risk pregnancy (Table I): interferon, aspirin, and once-daily prophylactic LMWH from confirmation, increasing to twice daily at 16–20 weeks, then LMWH and aspirin for 6 weeks postpartum. Aspirin alone with postpartum LMWH is the standard-risk plan.",
+    "recId": "preg-2",
+    "topicId": "pvs-pregnancy",
+    "guidelineSection": "Pregnancy; Table I",
+    "evidenceGrade": "Grade 1C",
+    "domain": "Haemato-Oncology",
+    "sourceResourceId": "bsh_pv_specific_situations_2018"
   }
 ]
