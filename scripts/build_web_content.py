@@ -359,7 +359,7 @@ def build():
 
     # BUILD_ID changes whenever the app shell or content changes, so installed PWAs update.
     digest = hashlib.sha256()
-    for path in sorted(list(PUBLIC.glob("*.html")) + list(PUBLIC.glob("*.webmanifest")) + list((PUBLIC / "icons").glob("*")) + list((PUBLIC / "fonts").glob("*"))):
+    for path in sorted(list(PUBLIC.glob("*.html")) + list(PUBLIC.glob("*.webmanifest")) + [p for p in PUBLIC.glob("*.js") if p.name not in ("content.js", "sw.js")] + list((PUBLIC / "icons").glob("*")) + list((PUBLIC / "fonts").glob("*"))):
         digest.update(path.read_bytes())
     digest.update(js.encode("utf-8"))
     build_id = digest.hexdigest()[:12]
