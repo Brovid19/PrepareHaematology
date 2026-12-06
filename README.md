@@ -31,6 +31,7 @@ tests/                    server tests (npm test)
 worker.js                 Cloudflare Worker: /api/synthesise, then static assets
 public/                   ← the deployed site
   index.html                the app (single page)
+  speech.js                 turns symbols, decimals and units into words for read-aloud
   content.js                GENERATED from content/ (do not edit)
   sw.js                     service worker (offline cache, update flow)
   site.webmanifest          PWA manifest (icons, shortcuts)
@@ -45,6 +46,7 @@ docs/AUDIT_AND_DESIGN_PLAN.md  audit, content accuracy review and roadmap
    - **Papers** (`content/papers/<name>.json`) have three parts. `guideline` holds the bibliographic details and `overview`. `recommendations` lists every recommendation as `{id, group, grade, text, page}`: text verbatim, `grade` like `"1B"` or `null`, `page` = PDF page counting from 1. `topics` is ordered and becomes the topic pages. Each topic has `id, name, pages, why, keyPoints, numbers [[value, meaning]], tables [{title, page, columns, rows, note}], recs [recommendation ids], pitfalls, hook, selfTest [{q, a}]`. Use `**double asterisks**` to bold the most testable phrase. A topic takes its domain from the paper's category. `guideline.order` sets where a paper sits within its domain (lower first). Recommendations may be `[]` for consensus papers without graded statements, such as ELN. To rename a topic id without breaking learners' cards, list the old id in `aliases`.
    - **Questions and flashcards** need a `sourceResourceId` (the paper), a `topicId` from that paper, and optionally a `recId`. With a `recId`, the "Read the recommendation" link opens the topic and highlights that recommendation.
    - The build fails if a recommendation is not shown on any topic page, a topic references an unknown recommendation, a card's paper or domain doesn't match its topic, or there are unbalanced `**` markers.
+   - **Read-aloud:** every audio track passes through `speechText()` in `public/speech.js`, which turns symbols into words (`0·45` → "0 point 4 5", `10⁹/L` → "10 to the 9 per litre", `1–2 °C` → "1 to 2 degrees", `µg/kg/day`, `1:1000`, `Hct`, `CD34+` and so on). When new content uses a symbol, unit or abbreviation that a voice would misread, add a rule there and a case to `tests/speech.test.mjs`. `npm test` also fails if any known symbol is left unspoken anywhere in the content.
 2. Run `npm run build` (or `python3 scripts/build_web_content.py`).
 3. Commit both `content/` and the regenerated `public/content.js` and `public/sw.js`.
 
